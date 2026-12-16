@@ -1,0 +1,35 @@
+# 产物与数据：AI 生成 / 不可复现，一律不入库（仓库零数据）
+outputs/
+data/
+media/
+logs/
+tmp/
+
+# 密钥
+.env
+.env.*
+!.env.example
+
+# 媒体成品（哪怕被误放在仓库根也不入库）
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.srt
+*.vtt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# 部署副本备份（install_project_skills.sh 生成）
+*.bak_*
+
+# 杂项
+.DS_Store

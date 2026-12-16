@@ -1,0 +1,19 @@
+{
+  "topics": [
+    {
+      "title": "给独立开发者的 5 个 AI 编程习惯",
+      "scores": {"demand": 70, "monetization": 60, "originality": 80, "feasibility": 75, "competition": 55, "policy_risk": 10},
+      "evidence": {"demand": "示例证据：未核实", "originality": "示例：自己的踩坑经历"}
+    },
+    {
+      "title": "AI 编程工具横评",
+      "scores": {"demand": 85, "monetization": 65, "originality": 35, "feasibility": 60, "competition": 80, "policy_risk": 15},
+      "evidence": {"originality": "示例：同质化严重"}
+    },
+    {
+      "title": "用 AI 做医疗建议",
+      "scores": {"demand": 80, "monetization": 70, "originality": 70, "feasibility": 60, "competition": 40, "policy_risk": 85},
+      "evidence": {"policy_risk": "示例：敏感话题"}
+    }
+  ]
+}

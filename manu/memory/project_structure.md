@@ -1,0 +1,88 @@
+# manu/memory/project_structure.md — 工程结构与约定（事实）
+
+> **版本**：2026-12-16 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
+> 「怎么做」在 `manu/skills/yt-video-producer/SKILL.md`；本文件**不写操作步骤**。
+
+---
+
+## 1. 定位
+
+`workspace/tubeforge/` —— **AI YouTube 视频创作工程**，独立 git 仓库（`git init`，**已有首个 commit / 无远端**）。
+参考 `ultralytics/manu/`（yolo）与 `qlib/manu/`（qlib）的工程约定建立，**沿用同一套 memory / skill / AGENTS / CMDS 机制**。
+
+## 2. 目录结构（2026-12-16 实测）
+
+| 路径 | 作用 | 入库 |
+|:--|:--|:--|
+| `AGENTS.md` | 工程级规约（继承全局 `~/.codex/AGENTS.md`） | ✅ |
+| `CMDS.md` | 全部可跑命令 | ✅ |
+| `README.md` | 工程说明 | ✅ |
+| `pyproject.toml` | 打包元数据（**零第三方依赖**；dev extra 仅 ruff） | ✅ |
+| `.gitignore` | 产物 / 数据 / 媒体 / 密钥 / 缓存一律排除 | ✅ |
+| `.env.example` | 环境变量**占位符**（绝无真 key） | ✅ |
+| `configs/channel.toml` | 频道定位（**全部未确定**） | ✅ |
+| `configs/pipeline.toml` | 流水线参数（语速 / 打分 / 合规 / 元数据限额 / 预算） | ✅ |
+| `configs/youtube.toml` | 发布默认值（默认 `private`；分类未确定） | ✅ |
+| `tubeforge/` | 核心包（纯标准库） | ✅ |
+| `tubeforge/config.py` | 配置加载（`tomllib`） | ✅ |
+| `tubeforge/models.py` | 数据模型（Topic / Script / Storyboard / Metadata / Asset / Finding / CheckContext） | ✅ |
+| `tubeforge/niche.py` | 选题打分（红线否决 → 帕累托前沿 → 前沿内加权） | ✅ |
+| `tubeforge/script.py` | 脚本载入 / 草稿骨架 / 脚本→分镜 | ✅ |
+| `tubeforge/metadata.py` | 标题 / 描述 / 章节 / 标签 / AI 披露判定 | ✅ |
+| `tubeforge/compliance.py` | 合规闸门（blocker / warning） | ✅ |
+| `tubeforge/budget.py` | 成本估算与预算护栏 | ✅ |
+| `tubeforge/ledger.py` | 花费台账（append-only） | ✅ |
+| `tubeforge/providers.py` | 外部能力**接口 + dry-run stub**（提示词 / 生成计划） | ✅ |
+| `tubeforge/publish.py` | 发布闸门（待审清单 + 请求体预览） | ✅ |
+| `tubeforge/pipeline.py` | 端到端编排与产物落盘 | ✅ |
+| `tubeforge/cli.py` | CLI（`plan` / `score` / `publish-check` / `register` / `ledger`） | ✅ |
+| `tests/` | 纯 `unittest` 单测（本机零安装可跑） | ✅ |
+| `examples/` | 示例输入（脚本 / 素材清单 / 打分输入） | ✅ |
+| `docs/` | 流水线说明 + 变现与合规 | ✅ |
+| `manu/AGENTS.md` | 自研层规约 | ✅ |
+| `manu/memory/` | 事实层（四层 + 专题档 + `records/`） | ✅ |
+| `manu/skills/` | 方法层（`REGISTRY.md` + `install_project_skills.sh` + `yt-video-producer/`） | ✅ |
+| `manu/tools/` | 工具脚本（`check_memory.py`） | ✅ |
+| `.codex/skills/yt-video-producer/` | skill **部署副本**（repo 级） | ✅（由安装脚本生成） |
+| `outputs/` | 运行产物 / 台账 / 登记（**gitignored**） | ❌ |
+
+## 3. 目录约定
+
+- **源 vs 产物**：能重跑出来的（产物 / 媒体 / 台账 / 数据）一律落 `outputs/` 并 gitignore；版本库只放源。
+- **事实 vs 方法**：事实进 `manu/memory/`，方法进 `manu/skills/`。
+- **skill 源 vs 部署**：唯一编辑源 `manu/skills/<name>/`；部署副本 `tubeforge/.codex/skills/<name>/` +
+  `~/.codex/skills/<name>/`，由 `manu/skills/install_project_skills.sh` 复制 + 逐文件 md5 校验。
+- **新增目录前先问**：是事实还是方法？是源还是产物？
+
+## 4. 能力边界（已实现 / 未实现）
+
+| 能力 | 状态 | 说明 |
+|:--|:--|:--|
+| 配置加载 / 数据模型 / CLI | ✅ 已实现 | 纯标准库 |
+| 选题打分（含变现潜力维度） | ✅ 已实现 | 红线否决 → 帕累托前沿 → 前沿内加权 |
+| 脚本 → 分镜 / 元数据 / 章节 / AI 披露标记 | ✅ 已实现 | 文本与 JSON 产物 |
+| 合规闸门 / 发布闸门 / 成本护栏 / 台账 | ✅ 已实现 | 只出 `blocked` / `ready_for_review` |
+| LLM 扩写 / TTS 配音 / 图像 / 视频生成 | ❌ **未实现** | 只有提示词文本 + 生成计划；`providers.execute` 抛 `NoBackendImplemented` |
+| 媒体合成（ffmpeg 等） | ❌ **未实现** | 本工程不渲染、不出片 |
+| 真实上传 | ❌ **未实现** | `publish.execute_upload` 恒抛 `PublishNotAuthorized` |
+| 数据分析 / 复盘取数 | ❌ **未实现** | 无后端；复盘靠人工记录进 `manu/memory/records/` |
+
+## 5. 外部依赖（只读引用，2026-12-16 实测 md5）
+
+| 文件 | md5 | 本工程怎么用 |
+|:--|:--|:--|
+| `~/.codex/skills/ai-video-gen/SKILL.md` | `cdbe673c6dca19521648855ff2352a00` | 人物视频生成 / 换配乐规程；**只引用**，不复制不改 |
+| `~/.codex/skills/ai-image-edit/SKILL.md` | `c9568a4eebd833bbb292a16371c89e75` | AI 改图 / 出图规程；**只引用** |
+| `~/.agents/skills/mmx-cli/SKILL.md` | `e29b9002bf94217179d476e0ecf0a59b` | MiniMax CLI（文本 / 图像 / 视频 / 语音）；**只引用** |
+| `~/.agents/skills/mmx-cli/h3-video/SKILL.md` | `37b289ad79898b690293210204815a06` | H3 视频生成；**只引用** |
+| `workspace/duanju/cost_model.py` | `f55b4a9d70c1031827926a612d257808` | 短剧成本测算；**只读参考**，本工程只取其第 93 行「中文约 4.5 字/秒」假设 |
+
+🔴 `duanju/cost_model.py` 自述其单价来源为 MiniMax 官方 Pay-as-you-go 定价页；**本工程未核实**，因此**不引用其任何单价**
+（`configs/pipeline.toml` 的 `[budget.prices]` 一律留空）。功能上也不重复它：duanju 是「短剧成本测算」，
+tubeforge 是「YouTube 视频创作流水线 + 发布闸门」。
+
+## 6. 与其它工程的关系
+
+- `ultralytics/`（yolo）、`qlib/`：**只读**。本工程沿用其 memory / skill / AGENTS 约定，不改其任何文件。
+- `duanju/`：**只读**。仅引用一条语速假设。
+- workspace 根、其它 skill、`~/.codex/config.toml`、`~/.codex/AGENTS.md`：**只读**。

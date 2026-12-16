@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "music",
+    "name": "示例背景音乐",
+    "license": "示例：YouTube Audio Library（须实际确认曲目授权）",
+    "source": "示例：https://www.youtube.com/audiolibrary （未核实具体曲目）",
+    "real_person": false,
+    "consent_evidence": ""
+  },
+  {
+    "kind": "voice",
+    "name": "旁白",
+    "license": "自录 / 自有",
+    "source": "用户自己录（本示例未提供音频）",
+    "real_person": false,
+    "consent_evidence": ""
+  }
+]

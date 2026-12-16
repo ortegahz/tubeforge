@@ -1,0 +1,57 @@
+# 流水线参数（可调参数；「怎么跑」在 manu/skills/yt-video-producer/SKILL.md）
+
+[script]
+# 中文语速假设：约 4.5 字/秒。
+# 来源：workspace/duanju/cost_model.py（md5 f55b4a9d70c1031827926a612d257808）第 93 行注释，
+#      该文件自述依据 platform.minimax.io 定价页 —— **本工程未实测**，换成真实配音时长后应回写本值。
+chars_per_second = 4.5
+# 单个分镜段的最短时长（秒）：估算不足时补足，避免出现 0.5 秒的镜头
+min_scene_seconds = 4.0
+# 单个镜头的最大字数：超过就再切一个镜头
+max_shot_chars = 60
+# 估算总时长与目标时长的允许相对偏差（0.15 = ±15%），超出给 warning
+target_tolerance = 0.15
+
+[scoring]
+# 选题打分：红线否决 → 帕累托前沿 → 前沿内加权排序。
+# 权重**只用于前沿内部排序**，不作为跨轨判决（沿用 yolo「绝不加权求和」）。
+# 维度取值 0–100：demand / monetization / originality / feasibility 越高越好；
+# competition（竞争强度）/ policy_risk（政策风险）越低越好。
+weights = { demand = 0.30, monetization = 0.30, originality = 0.25, feasibility = 0.15 }
+# 红线：政策风险高于此值 ⇒ 直接否决
+max_policy_risk = 40.0
+# 红线：原创度低于此值 ⇒ 直接否决
+min_originality = 60.0
+
+[compliance]
+# 敏感话题关键词（命中只给 warning，最终由人判断）；与「AI 人格 + 敏感话题」blocker 组合使用
+sensitive_keywords = ["医疗", "诊断", "用药", "法律", "诉讼", "理财", "投资", "荐股", "政治", "选举"]
+# 与已登记视频的骨架相似度 ≥ 此值 ⇒ warning（重复 / 模板化内容风险）
+template_similarity_threshold = 0.85
+
+[metadata]
+# 以下限额**未直连核实**（2026-12-16 仅有第三方转述 Google 参考），按保守值取用：
+#   标题 ≤100 字符、描述 ≤5000 字节、标签合计 ≤500 字符、
+#   章节首条须 0:00 且 ≥3 条且每条 ≥10 秒。
+#   官方口径确认前，超限一律当 blocker，不静默截断。
+max_title_chars = 100
+max_description_bytes = 5000
+min_chapters = 3
+min_chapter_seconds = 10.0
+max_tags_total_chars = 500
+# 默认标签（空 = 不替用户编标签；用 CLI --tag 传）
+tags = []
+
+[budget]
+# 币种未定（用户未确认结算币种）⇒ 留空；估算结果里会标 unknown
+currency = ""
+# 单条视频预算上限；0 = **未设上限** ⇒ 只要计划里有付费调用就 blocker
+per_video_cap = 0.0
+# 单次运行允许计划的付费调用条数上限
+max_paid_calls_per_run = 20
+
+[budget.prices]
+# 单价一律留空：**不凭记忆写价**。填之前先核实官方定价页并把来源写进
+# manu/memory/platform_rules.md。缺单价 ⇒ 估算标 unknown + warning。
+# 键名 = providers 里的 price_key：
+#   tts_per_1k_chars / image_per_image / video_per_second / llm_per_1k_tokens

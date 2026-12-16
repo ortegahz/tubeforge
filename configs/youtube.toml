@@ -1,0 +1,15 @@
+# YouTube 发布默认值（**本工程不联网、不上传**；这里只决定「待审计划」里的请求体预览）
+
+# 预览请求体里**总是显式**写 privacyStatus（不依赖服务端默认值）。
+# 来源：YouTube Data API revision history —— 2026-11-02 起未指定 privacyStatus 默认 public
+# （2026-12-16 web_search 核实，见 manu/memory/platform_rules.md）。
+# 因此默认取最保守的 private：先私享自查，人工确认后再改。
+default_privacy = "private"
+
+# videoCategories.list 才是权威来源；此处留空 = 未确定。
+# 示例值 28（Science & Technology）**须用 videoCategories.list 核实后**才能填进正式请求。
+category_id = ""
+
+[disclosure]
+# 四类触发项有任一「未评估」时的默认动作：disclose（保守披露）| ask（待人工确认）
+default_when_unknown = "disclose"

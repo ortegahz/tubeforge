@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tubeforge"
+version = "0.1.0"
+description = "AI YouTube 视频创作流水线：选题 → 脚本 → 分镜 → 元数据 → 发布闸门（默认 dry-run，纯标准库）"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+# 核心**零第三方依赖**（tomllib / argparse / dataclasses / unittest 全是标准库）
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6"]
+
+[project.scripts]
+tubeforge = "tubeforge.cli:main"
+
+[tool.setuptools]
+packages = ["tubeforge"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM"]
