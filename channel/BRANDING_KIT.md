@@ -76,9 +76,11 @@ python3 src/generate_channel_art.py --name "Your Channel Name" --initials "" --o
 python3 src/generate_channel_art.py --name "Your Channel Name" --tagline "Your tagline" --outdir ../cache/tubeforge/channel_art/final
 ```
 
-## 6. 还没做完 / 需要你确认
+## 6. 收尾状态（2026-12-17 用户回报：已全部完成）
 
-- **播放列表 `Math of Money: Visual Simulations` 还没建**：上次上传在封面 403 处中断，播放列表步骤没跑到。你说一声我就补建并把 EP01 加进去。
-- **EP01 封面 `thumbnail_v2.jpg` 还没传**：`thumbnails.set` 仍需手机号验证（否则再报 403）。
-- EP01 视频仍是 `private`；上线前按计划先切「不公开」抽查画质 / 音轨 / 章节。
-- 频道名定下来后，我可以把 `channel_branding.json` 的 `description` 同步成你选的变体（`--apply-channel-branding` 默认只打印 diff，不写线上）。
+- **播放列表 `Math of Money: Visual Simulations`**：已建并设为**公开**，EP01 已加入（由用户在 Studio 手工完成；`playlist_id` 脚本侧未知，见 `cache/ep01_sequence_risk/upload_state.json` 的 `manual_studio` 注记）。
+- **EP01 封面**：手机号验证完成后，已在 Studio 手工上传 `thumbnail_v2.jpg`（脚本 `thumbnails.set` 未再调用，避免重复写线上）。
+- **EP01 可见性**：已切「公开」。
+- **频道包装**：名称 `Math of Money` / 标识名 `@MathOfMoneySim` / 纯图形头像 + 横幅（`01_math_of_money_logo/`）/ 简介变体 A / 关键词已保存 / 联系信息留空 —— 均已发布。
+- 仍**未核实**：MP4 内 1 条 `mov_text` 软字幕轨是否被 YouTube 自动导入；`categoryId=28` 的分区映射（未用 `videoCategories.list` 核实）；播放列表 id。
+- 如需改线上简介：`--apply-channel-branding` 默认只打印 diff，不写线上；写线上需 `--confirm-channel-write` 且当轮授权。
