@@ -1,0 +1,19 @@
+{
+  "_note": "机器可读版频道包装字段；与 channel/channel_profile.md 保持一致。写入线上需 --apply-channel-branding + --confirm-channel-write，且本机无本地 discovery schema 时拒绝写入。",
+  "description": "Visual simulations of the math behind money. Each episode rebuilds one counter-intuitive financial mechanism from first principles — sequence of returns, volatility drag, withdrawal rates, inflation — and renders it as a step-by-step animated model you can check line by line. No predictions, no stock picks, no hype: just arithmetic, historical data with cited sources, and the code that draws the curves. Episodes are in English. Educational content only — not financial advice. Past performance does not predict future results. Narration is AI-generated (synthetic voice); all visuals are rendered by code.",
+  "keywords": [
+    "data simulation",
+    "visual quant",
+    "personal finance math",
+    "sequence of returns risk",
+    "compound interest",
+    "retirement planning math",
+    "quantitative finance explained",
+    "animated math",
+    "financial literacy",
+    "counter-intuitive finance"
+  ],
+  "defaultLanguage": "en",
+  "country": "US",
+  "country_note": "建议值（英文受众 + S&P 500 / CPI-U 数据），待用户确认；Agent 不替用户决定。"
+}

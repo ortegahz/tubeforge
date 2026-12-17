@@ -10,13 +10,35 @@ tmp/
 .env.*
 !.env.example
 
-# 媒体成品（哪怕被误放在仓库根也不入库）
+# OAuth 凭证 / token（YouTube 上传用；默认在 ~/.config/tubeforge/，误放进仓库也不入库）
+*client_secret*.json
+*token*.json
+secrets/
+*.pem
+
+# 图片 / 视频 / 音频等二进制产物：一律不入库，放 cache/（见 manu/memory/rules.md 六）
+# 图片内容提炼成 md 或保留生成命令 / prompt（见 channel/ASSETS.md），不保存图片本身
+cache/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.bmp
+*.tiff
+*.ico
 *.mp4
 *.mov
 *.webm
+*.mkv
+*.avi
 *.mp3
 *.wav
+*.flac
 *.m4a
+*.aac
+*.ogg
 *.srt
 *.vtt
 
@@ -24,6 +46,7 @@ tmp/
 __pycache__/
 *.py[cod]
 .venv/
+.venv-upload/
 venv/
 .pytest_cache/
 .ruff_cache/

@@ -1,13 +1,15 @@
 # manu/memory/project_structure.md — 工程结构与约定（事实）
 
-> **版本**：2026-12-16 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
+> **版本**：2026-12-17 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
 > 「怎么做」在 `manu/skills/yt-video-producer/SKILL.md`；本文件**不写操作步骤**。
 
 ---
 
 ## 1. 定位
 
-`workspace/tubeforge/` —— **AI YouTube 视频创作工程**，独立 git 仓库（`git init`，**已有首个 commit / 无远端**）。
+`workspace/tubeforge/` —— **AI YouTube 视频创作工程**，独立 git 仓库（`git init`，**已有首个 commit `d44bd7c`；已有远端** `ortegahz` → `github.com/ortegahz/tubeforge.git`，首个 commit 之后由用户或其 IDE 添加（推断，未确认））。
+EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓库**，本仓库不含任何渲染 / TTS 代码）。
+EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓库**，本仓库不含任何渲染 / TTS 代码）；该目录 2026-12-17 起是**独立 git 仓库**（首个 commit `175674c`，无远端）。
 参考 `ultralytics/manu/`（yolo）与 `qlib/manu/`（qlib）的工程约定建立，**沿用同一套 memory / skill / AGENTS / CMDS 机制**。
 
 ## 2. 目录结构（2026-12-16 实测）
@@ -43,12 +45,20 @@
 | `manu/memory/` | 事实层（四层 + 专题档 + `records/`） | ✅ |
 | `manu/skills/` | 方法层（`REGISTRY.md` + `install_project_skills.sh` + `yt-video-producer/`） | ✅ |
 | `manu/tools/` | 工具脚本（`check_memory.py`） | ✅ |
+| `src/publish_youtube.py` | **真实上传脚本**（独立于 `tubeforge/` 包）：manifest 强校验 / `--dry-run` / `--auth` / `--upload` / `--update-metadata-only` / 幂等 / 默认 `private` | ✅ |
+| `src/generate_channel_art.py` | 频道头像 / 横幅纯代码渲染（`--name` / `--initials` / `--tagline` / `--outdir`） | ✅ |
+| `tests/test_publish_youtube.py` | 上传脚本单测（59 条） | ✅ |
+| `requirements-upload.txt` | 上传依赖清单（`google-api-python-client` / `google-auth-oauthlib` / `google-auth` / `PySocks`） | ✅ |
+| `channel/` | 频道包装**文本源**：`channel_profile.md` / `MANUAL_STUDIO_STEPS.md` / `BRANDING_KIT.md` / `ASSETS.md` / `channel_branding.json`；**图片不入库**，现存 `<workspace>/cache/tubeforge/channel_art/`（占位套 + 6 套候选） | ✅ |
+| `manu/skills/youtube-upload/` | 上传方法 skill 源（2026-12-17 新增） | ✅ |
+| `.venv-upload/` | 上传依赖虚拟环境（**gitignored**） | ❌ |
 | `.codex/skills/yt-video-producer/` | skill **部署副本**（repo 级） | ✅（由安装脚本生成） |
 | `outputs/` | 运行产物 / 台账 / 登记（**gitignored**） | ❌ |
 
 ## 3. 目录约定
 
 - **源 vs 产物**：能重跑出来的（产物 / 媒体 / 台账 / 数据）一律落 `outputs/` 并 gitignore；版本库只放源。
+- **二进制不入库**（rules 六）：图片 / 视频 / 音频放 `cache/`（本工程 `<workspace>/cache/tubeforge/`），仓库内只留 md / py / json / toml / sh；图片内容提炼成 md（`channel/ASSETS.md`）或留生成命令 / prompt。
 - **事实 vs 方法**：事实进 `manu/memory/`，方法进 `manu/skills/`。
 - **skill 源 vs 部署**：唯一编辑源 `manu/skills/<name>/`；部署副本 `tubeforge/.codex/skills/<name>/` +
   `~/.codex/skills/<name>/`，由 `manu/skills/install_project_skills.sh` 复制 + 逐文件 md5 校验。
@@ -64,7 +74,7 @@
 | 合规闸门 / 发布闸门 / 成本护栏 / 台账 | ✅ 已实现 | 只出 `blocked` / `ready_for_review` |
 | LLM 扩写 / TTS 配音 / 图像 / 视频生成 | ❌ **未实现** | 只有提示词文本 + 生成计划；`providers.execute` 抛 `NoBackendImplemented` |
 | 媒体合成（ffmpeg 等） | ❌ **未实现** | 本工程不渲染、不出片 |
-| 真实上传 | ❌ **未实现** | `publish.execute_upload` 恒抛 `PublishNotAuthorized` |
+| 真实上传 | ✅ **已实现（独立脚本）** | `src/publish_youtube.py`（2026-12-17）；`tubeforge/publish.execute_upload` 仍恒抛 `PublishNotAuthorized`（包内闸门未放宽） |
 | 数据分析 / 复盘取数 | ❌ **未实现** | 无后端；复盘靠人工记录进 `manu/memory/records/` |
 
 ## 5. 外部依赖（只读引用，2026-12-16 实测 md5）

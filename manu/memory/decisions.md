@@ -10,6 +10,7 @@
 - **理由**：用户要求「新建工程」，未授权提交或远端；workspace 根不是 git 仓库，每个子目录是独立 repo。
 - **备选**：`tubeforge-ai/`（仅当 `tubeforge/` 已存在时用；本轮 `tubeforge/` 不存在，未启用）。
 - **影响**：收工用 `git status --porcelain` 证明「未 commit、无数据 / 媒体 / key 入库」。
+- 2026-12-16 追加（不改正文）：远端已由用户或其 IDE 事后添加（推断，未确认），本条「不建远端」的**状态描述已作废**（见 D13）；「Agent 不建远端 / 不 push」的禁令本身仍有效。
 
 ## D2 · 2026-12-16 · 沿用 yolo / qlib 的 memory 机制，不发明新体系
 
@@ -91,6 +92,46 @@
 - **备选**：把身份写进仓库本地 git 配置（放弃：本轮约束禁止写任何 git 配置）；编造身份（放弃：绝不编造）。
 - **影响**：D1 的「本轮不 commit」只对建工程那一轮成立；入库范围 = 全部「源」＋ repo 级 skill 部署副本
   `.codex/skills/yt-video-producer/`；`outputs/` / `__pycache__/` / `.idea/` 仍被 ignore。
+- 2026-12-16 追加（不改正文）：远端已由用户或其 IDE 事后添加（推断，未确认），本条「仍无远端」的**状态描述已作废**（见 D13）；仍未 push。
+
+## D12 · 2026-12-16 · EP01 第 3 幕旁白 "year fifteen" → "year sixteen"，只重出第 3 幕并重装成片
+
+- **决策**：规格书旁白说 Alice 峰值在 "year fifteen"，模拟峰值 $4,728,130 在第 16 年（第 15 年 $4,564,885），
+  画面标注已是 `Peak $4.73M · Year 16` ⇒ 音画打架。只改这一个词（fifteen → sixteen），重新合成第 3 幕并重渲染该幕，
+  然后重装成片；其余 7 幕旁白与全部画面设计一字不动。**主线程决定，已向用户明示。**
+- **理由**：画面与模拟一致，旁白才是与事实不符的一方；改动面最小、可复现（覆盖写在 EP01 的抽取脚本里，锚点必须恰好出现一次）。
+- **备选**：改画面标注为 Year 15（放弃：会把正确的模拟结果改错）；整片 8 幕重新合成（放弃：其余 7 幕未变，只会引入不必要差异与花费）。
+- **影响**：成片 528.533 s → 527.800 s；第 3 幕 ASR 词级比对 150/150 = 1.000，转写含 "sixteen"、不含 "fifteen"；
+  多花 1 次 TTS ＋ 1 次 ASR（金额未核实）；旧成片保留为 `ep01_sequence_risk_final_v1.mp4` 供对照 / 回退。
+
+## D13 · 2026-12-16 · 远端口径修正：仓库已有远端 `ortegahz`（用户或其 IDE 添加，推断）
+
+- **决策**：memory 中所有「无远端」的状态描述改为与事实一致：远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`，
+  首个 commit `d44bd7c` 之后由用户添加。**Agent 仍不 commit / 不 push / 不改 git 配置。**
+- **理由**：口径与事实不符会误导后续会话；远端 URL 内含明文 PAT ⇒ 不把 PAT 写进任何文件（memory / 文档 / 日志一律不写）。
+- **备选**：把 URL 里的凭据换掉（放弃：属用户侧凭据管理，未经授权不动）；改用 SSH / credential helper（**建议，待用户决定，未执行**）。
+- **影响**：D1 / D11 的「无远端」状态描述作废（正文保留，追加作废标注）；本轮 memory 回写后工作区有未提交改动。
+
+## D14 · 2026-12-17 · 真实上传走独立脚本 `src/publish_youtube.py`，默认 private ＋ 人工放行 ＋ 幂等
+
+- **决策**：真实上传不进 `tubeforge/` 包（包内 `publish.execute_upload` 继续抛 `PublishNotAuthorized`），而是独立脚本 `src/publish_youtube.py`；默认 `privacyStatus=private`（只接受 `private|unlisted`）；黑名单拦截 `_nobgm` / `_v1` / `draft` / `tmp`；同 MD5 已有 `video_id` 即拒绝新建（`--force-new-video` 才新建），允许断点续跑补封面 / 字幕 / 播放列表；`--build-manifest` / `--dry-run` 不写 `upload_state.json`；无凭证即停在离线校验，不伪造成功。
+- **理由**：把「会真的写线上」的能力与 dry-run 包隔离，闸门更硬；幂等 ＋ 状态文件让中断可续跑而不重复上传。
+- **备选**：把上传塞进 `tubeforge/publish.py`（放弃：会削弱包内「只出待审清单」的闸门）；允许默认 `public`（放弃：未审核 API 项目本来也会被锁私享，且违背默认不公开）。
+- **影响**：新增 `src/` `tests/test_publish_youtube.py` `requirements-upload.txt` `.venv-upload/`（gitignored）；方法进 `manu/skills/youtube-upload/SKILL.md`；EP01 上线由该脚本完成（`video_id = vCGjysGKpcQ`）。
+
+## D15 · 2026-12-17 · 频道名定为 Math of Money / @MathOfMoneySim；头像用纯图形版
+
+- **决策**：频道名 `Math of Money`、标识名 `@MathOfMoneySim`（首选 `@MathOfMoney` 被占用，由用户在 Studio 现场处理）；头像 / 横幅用 `<workspace>/cache/tubeforge/channel_art/candidates/01_math_of_money_logo/` **纯图形**套（不印首字母）。
+- **理由**：频道名与旗舰播放列表 `Math of Money: Visual Simulations` 同名；无暴富 / 预测暗示；`Math of Money` 首字母为 **MOM**，印在头像上会读成「妈妈」，故改纯图形。
+- **备选**：Quant Canvas / Curve & Cash / Paradox Ledger / Drawdown Lab（均已渲好备选套，未选用）；头像印 `MoM`（放弃：与 finance 的 month-over-month 撞义）。
+- **影响**：频道名 / 标识名 14 天内各只能改 2 次 ⇒ 定名前不发布；`configs/channel.toml` 仍未同步（待用户确认后改）。
+
+## D16 · 2026-12-17 · 封面 v2 高对比大字版；封面 / 播放列表 / 公开由用户在 Studio 手工完成
+
+- **决策**：重做封面 `thumbnail_v2.jpg`（1920×1080，283 KB；标题与两个结果数字放大、条件行改亮青蓝、右下留空给时长角标）；`thumbnails.set` 首次 403（需手机号验证）后，封面 / 播放列表 / 视频公开改由用户在 Studio 手工完成，脚本不再调用相关 API；`upload_state.json` 按用户回报标记 thumbnail / playlist done 并加 `manual_studio` 注记（`playlist_id` 脚本未知）。
+- **理由**：脚本无法绕过手机号验证；手工完成后若不标记，后续 `--upload` 会重复把视频加入播放列表。
+- **备选**：等脚本重试（放弃：403 与权限相关，重试无效）；把封面 / 播放列表步骤做成可跳过（放弃：仍需人工执行）。
+- **影响**：EP01 已公开上线；`upload_state.json` 与 Studio 现状一致（后续 `--upload` 会拒绝新建且无剩余步骤）；封面脚本 `cache/ep01_sequence_risk/src/make_thumbnail_v2.py` 可重跑。
 
 ---
 

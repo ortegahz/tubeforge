@@ -7,7 +7,7 @@
 
 ## 0. 这是什么
 
-`tubeforge` ＝ **AI 辅助的 YouTube 视频创作流水线**（独立 git 仓库，**无远端 / 已有首个 commit**）。
+`tubeforge` ＝ **AI 辅助的 YouTube 视频创作流水线**（独立 git 仓库；首个 commit `d44bd7c`；远端 `ortegahz` 由用户或其 IDE 添加）。
 核心**纯标准库**；**默认 dry-run**：不联网、不调付费 API、不生成媒体、不上传。
 外部能力（LLM / TTS / 图像 / 视频 / 上传 / 分析）**只有接口 ＋ stub**，调用即抛异常。
 

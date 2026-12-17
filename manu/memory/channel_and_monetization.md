@@ -1,6 +1,6 @@
 # manu/memory/channel_and_monetization.md — 频道定位与变现（事实）
 
-> **版本**：2026-12-16 · 🔴 **本文件当前全部为「未确定，待用户确认」**。
+> **版本**：2026-12-17 · 🔴 **除「赛道」与「频道名」外，本文件其余项仍全部为「未确定，待用户确认」**。
 > **不许替用户编造**赛道 / 频道名 / 受众 / 收益 / 单价 / 币种。改动本文件的任何定位项，必须由用户当轮确认。
 
 ---
@@ -9,11 +9,11 @@
 
 | 项 | 当前值 | 来源 |
 |:--|:--|:--|
-| 频道名 | **未确定，待用户确认** | `configs/channel.toml` |
-| 赛道 / 主题 | **未确定，待用户确认** | `configs/channel.toml` |
-| 目标受众 | **未确定，待用户确认** | `configs/channel.toml` |
-| 语言 | `zh-CN`（**默认值，用户未确认**） | `configs/channel.toml` |
-| 定位是否已确认 | `false` | `configs/channel.toml` 的 `confirmed` |
+| 频道名 | **`Math of Money`**（标识名 `@MathOfMoneySim`；2026-12-17 用户在 YouTube Studio 设定） | 用户 2026-12-17（Studio）；`configs/channel.toml` 仍未同步 |
+| 赛道 / 主题 | **英文数据科普 / 量化金融解说长视频（8.5~9.5 分钟）**；EP01 = sequence of returns risk | 用户 2026-12-16 规格书 |
+| 目标受众 | **未确定，待用户确认**（细分未定） | `configs/channel.toml` |
+| 语言 | EP01 旁白为**英文**（规格书）；频道简介为英文（变体 A，2026-12-17）；`configs/channel.toml` 仍是默认值 `zh-CN`，**未改配置** ⇒ 与规格书不一致，待用户确认 | `configs/channel.toml` |
+| 定位是否已确认 | `false`（配置文件未改；赛道口径来自用户规格书） | `configs/channel.toml` 的 `confirmed` |
 
 ⇒ `confirmed = false` 时，流水线只出「待审包」，发布闸门给 `channel_profile_unset` warning。
 
@@ -45,8 +45,8 @@
 
 ## 5. 待用户确认清单
 
-1. 频道名 / 赛道 / 受众 / 语言。
+1. 受众细分 / 语言（赛道已由 2026-12-16 规格书确定；频道名已定 = `Math of Money` / `@MathOfMoneySim`；`configs/channel.toml` 待同步）。
 2. 变现路径（可多选）。
 3. 结算币种与单条预算上限。
 4. 各生成服务的单价来源（官方定价页 URL）与是否允许付费生成。
-5. 是否允许真实上传，以及由谁持有频道 OAuth 凭据。
+5. 真实上传：**已允许**（2026-12-17 用户当轮放行 EP01 上传，默认 `private`）；OAuth 凭证由用户持有，放在 `~/.config/tubeforge/`（不入库）。

@@ -1,7 +1,7 @@
 # manu/memory/rules.md — 铁律正文（tubeforge）
 
 > **定位**：**不可协商约束**。动手前必读；`memory.md` §0 是速览，本文件是正文。
-> **版本**：2026-12-16 · **工程**：`workspace/tubeforge/`
+> **版本**：2026-12-17 · **工程**：`workspace/tubeforge/`
 > 🔴 本文件**不写操作步骤**（「怎么做」在 `manu/skills/yt-video-producer/SKILL.md`）。
 
 ---
@@ -56,9 +56,13 @@
 
 **版本库只放「源」。** 判定问句：「这文件丢了，明天能重跑出来吗？」——不能就 gitignore。
 
-- `outputs/` `data/` `media/` `logs/` `tmp/` 一律 gitignore；`*.mp4` `*.mp3` `*.srt` 等媒体成品不入库。
+- `outputs/` `data/` `media/` `logs/` `tmp/` `cache/` 一律 gitignore；`*.mp4` `*.mp3` `*.srt` 等媒体成品不入库。
 - 花费台账 / 已发布登记 / 产物包都在 `outputs/` 下 ⇒ 天然不入库。
 - memory 只留结论与口径，**不贴产物全文、不贴媒体**。
+- 🔴 **图片 / 视频 / 音频等二进制一律不入库**（2026-12-17 用户定规）：放 `cache/`（gitignored；本工程用 `<workspace>/cache/tubeforge/`），
+  **git 只管 md / py / json / toml / sh 等文本源**。
+- 图片内容**提炼成 md**（尺寸 / 用途 / 校验数值 / 现存路径）或**保留生成命令 / prompt**（本工程图片为代码渲染 ⇒ 记完整重渲命令，
+  见 `channel/ASSETS.md`），**不保存图片本身**；视频同理（只留脚本 + 产物路径 + 校验数值）。
 
 ## 七、密钥
 

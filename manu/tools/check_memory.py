@@ -49,10 +49,16 @@ TOPIC_FILES = (
 )
 FOUR_LAYERS = ('memory.md', 'memory_compact.md', '.slim_memory.md', 'rules.md')
 
-SKIP_DIRS = {'.git', 'outputs', '__pycache__', '.codex', 'node_modules', '.ruff_cache'}
+# 虚拟环境是 gitignored 的第三方依赖（不是「源码」），其库代码里的 PRIVATE KEY / sk- 标记属误报
+SKIP_DIRS = {'.git', 'outputs', '__pycache__', '.codex', 'node_modules', '.ruff_cache',
+             '.venv', '.venv-upload', 'venv'}
 TEXT_SUFFIXES = ('.md', '.py', '.toml', '.sh', '.json', '.txt', '.cfg', '.yml', '.yaml', '.example')
-MEDIA_SUFFIXES = ('.mp4', '.mov', '.webm', '.mp3', '.wav', '.m4a', '.srt', '.vtt')
-ZERO_DATA_PREFIXES = ('outputs/', 'data/', 'media/', 'logs/', 'tmp/')
+MEDIA_SUFFIXES = (
+    '.mp4', '.mov', '.webm', '.mkv', '.avi', '.mp3', '.wav', '.flac', '.m4a', '.aac', '.ogg',
+    '.srt', '.vtt',
+    '.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.bmp', '.tiff', '.ico',
+)
+ZERO_DATA_PREFIXES = ('outputs/', 'data/', 'media/', 'logs/', 'tmp/', 'cache/')
 KEY_MARKERS = (('AIza', 20), ('ya29.', 10), ('sk-', 20))
 
 problems: list[str] = []

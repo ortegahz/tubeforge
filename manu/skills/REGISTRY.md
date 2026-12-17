@@ -11,6 +11,7 @@
 | # | Skill | 一句话能力 | 典型触发语 |
 |:--|:--|:--|:--|
 | 1 | **`yt-video-producer`** | **AI YouTube 视频创作全流程**（选题打分 → 脚本 → 分镜 → 配音 / 画面 / 合成 / 封面 → 元数据 → 发布闸门 → 复盘；每步可复制命令 ＋ 付费 / 上传硬闸门 ＋ 产物落点 ＋ 常见坑） | 做一条视频 · 选题怎么选 · 脚本写好了出分镜 · 生成发布清单 · 这条能不能发 · 预算怎么控 · dry-run 跑一遍 · 复盘上一条 |
+| 2 | **`youtube-upload`** | **YouTube Data API v3 真实上传**（manifest 强校验 → `--dry-run` → OAuth → resumable 断点续传 → 封面 / 播放列表 / 字幕 → 幂等 ＋ 人工放行；代理 / 403 / AI 披露字段等坑） | 上传到 YouTube · 传视频 · 补封面 · 建播放列表 · OAuth 授权 · 为什么被 403 · 会不会重复上传 |
 
 > **后续新增 Skill 时**，在本表登记：名称 / 一句话能力 / 典型触发语 / 正文路径。
 
@@ -31,6 +32,8 @@
 | 任务形态 | 调用链 |
 |:--|:--|
 | 把一条视频从选题做到待审发布清单 | `yt-video-producer` §3（一条命令端到端 dry-run） |
+| 把一期成片**真正**传上 YouTube | `youtube-upload` §3（先 `--dry-run`，用户放行再 `--upload`） |
+| 频道头像 / 横幅重渲 | `youtube-upload` §7（`src/generate_channel_art.py`） |
 | 为什么是 blocked | `yt-video-producer` §5（blocker 对照表） |
 | 改完配置重新判一次 | `yt-video-producer` §4（`publish-check`） |
 | 登记花费 / 登记已发布视频 | `yt-video-producer` §8（`ledger` / `register`） |

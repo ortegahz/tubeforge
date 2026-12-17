@@ -1,0 +1,12 @@
+# 仅 --auth / --upload / --update-metadata-only / --apply-channel-branding 需要。
+# 离线校验（--build-manifest / --dry-run）与频道包装图**不需要**这些包。
+#
+# 2026-12-17：已装进独立环境 `.venv-upload`（不动系统解释器 / 渲染依赖）。
+# 复现：python3 -m venv .venv-upload && .venv-upload/bin/pip install -r requirements-upload.txt
+#
+# 版本下限为**未核实**的保守值（离线环境无法查最新版本），安装时请以 pip 解析结果为准。
+google-api-python-client>=2.0
+google-auth-oauthlib>=1.0
+google-auth>=2.0
+# httplib2 走 http(s)_proxy 必须：ProxyInfo.isgood() 依赖 socks 模块，缺它会静默直连并超时
+PySocks>=1.7

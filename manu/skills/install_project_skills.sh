@@ -10,7 +10,7 @@
 #     不生效：cwd=workspace 时嵌套 repo 的 .codex/skills
 #   => 所以工程专属 skill **双部署**：tubeforge/.codex/skills + ~/.codex/skills
 #
-# 白名单只含**工程专属** skill（yt-video-producer）。其它工程的 skill
+# 白名单只含**工程专属** skill（yt-video-producer / youtube-upload）。其它工程的 skill
 # （ai-video-gen / ai-image-edit / mmx-cli / mmx-h3-video 等）**只引用、不部署**，
 # 绝不许被本脚本装出去覆盖它们的真值。
 #
@@ -28,7 +28,7 @@ REPO_SKILLS="$REPO_ROOT/.codex/skills"
 CODEX_SKILLS="${CODEX_HOME:-$HOME/.codex}/skills"
 
 # 🔴 白名单：只有工程专属 skill
-SKILLS=(yt-video-producer)
+SKILLS=(yt-video-producer youtube-upload)
 
 MODE=sync
 case "${1:-}" in
