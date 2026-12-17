@@ -139,4 +139,4 @@
 - **EP01 已上线**：`video_id = vCGjysGKpcQ`；上传时 `private` ＋ `containsSyntheticMedia=true`；`thumbnails.set` 首次 403（需手机号验证）⇒ 封面 / 播放列表 / 公开由用户在 Studio 手工完成。
 - **频道包装已发布**：名称 `Math of Money`、标识名 `@MathOfMoneySim`、纯图形头像 + 横幅、简介变体 A、关键词已保存、联系信息留空；播放列表 `Math of Money: Visual Simulations` 公开。
 - **方法**：`manu/skills/youtube-upload/SKILL.md`（2026-12-17 新增并双部署）；事实明细见 `records/20261217.md`。
-- **未 commit / 未 push**：本轮回写后工作区有未提交改动（memory 层 ＋ 新增 `src/` `channel/` `tests/` `manu/skills/youtube-upload/`）；未触碰 `ultralytics/` `qlib/` `duanju/` 及其它 skill。
+- **已 commit（2026-12-17 用户授权）**：`4a6304a`（memory 层 ＋ `src/` `channel/` `tests/` `manu/skills/youtube-upload/` ＋ `.gitignore` / `check_memory.py` 闸门）；**未 push**（远端跟踪 `refs/remotes/ortegahz/master` 仍指向 `d44bd7c`）；未触碰 `ultralytics/` `qlib/` `duanju/` 及其它 skill。
