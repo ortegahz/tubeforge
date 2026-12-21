@@ -241,6 +241,9 @@
   回归：EP01 用新代码生成的简介与历史 `publish_manifest.json` **逐字节一致**；单测 **139** 条全绿。
 - **字幕生成**：新增 `ep02_coin_paradox/scripts/build_subtitles.py`（按逐字旁白稿 + 时间轴**比例**对齐生成 105 条 cue；
   ⚠️ 不是 ASR 对齐，本轮无 ASR 授权）⇒ 交付前建议人工抽查。
+- **已 commit（2026-12-21 用户当轮授权「commit吧」）**：`4278b77`（26 个文件 / +5,075）——EP02 工程源码 + 上传脚本按期化改造 +
+  skill 与四层 memory；**未 push**（无 push 授权；远端 master 仍是 `0671835`）。作者沿用 `manu <zxthz@126.com>`（仅 `git -c` 传参）。
+  《龙舟》交付件（`dragonboat/`）**仍未跟踪**，未并入本次 commit。
 
 ### 2026-12-17 · EP01 BGM 铺底 ＋ 上传管线落地 ＋ EP01 上线 ＋ 频道包装发布
 
