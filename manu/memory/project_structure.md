@@ -1,6 +1,6 @@
 # manu/memory/project_structure.md — 工程结构与约定（事实）
 
-> **版本**：2026-12-17 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
+> **版本**：2026-12-21 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
 > 「怎么做」在 `manu/skills/yt-video-producer/SKILL.md`；本文件**不写操作步骤**。
 
 ---
@@ -12,7 +12,7 @@ EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓
 EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓库**，本仓库不含任何渲染 / TTS 代码）；该目录 2026-12-17 起是**独立 git 仓库**（首个 commit `175674c`，无远端）。
 参考 `ultralytics/manu/`（yolo）与 `qlib/manu/`（qlib）的工程约定建立，**沿用同一套 memory / skill / AGENTS / CMDS 机制**。
 
-## 2. 目录结构（2026-12-16 实测）
+## 2. 目录结构（2026-12-21 实测）
 
 | 路径 | 作用 | 入库 |
 |:--|:--|:--|
@@ -54,6 +54,20 @@ EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓
 | `.venv-upload/` | 上传依赖虚拟环境（**gitignored**） | ❌ |
 | `.codex/skills/yt-video-producer/` | skill **部署副本**（repo 级） | ✅（由安装脚本生成） |
 | `outputs/` | 运行产物 / 台账 / 登记（**gitignored**） | ❌ |
+| `ep02_coin_paradox/` | **EP02 视频工程**（2026-12-21 新增）：`math_verify.py`（数学核验 + 断言 + 导出 `data/sim_data.json`）+ `web/`（`index.html` / `styles.css` / `engine.js` / `thumbnail.html`，确定性 `window.__setTime(t)`）+ `scripts/`（`render_video.py` / `render_thumb.py` / `build_voiceover.py` / `check_determinism.py` / `check_motion.py` 运动度自检（抽帧 `psnr`，`--mp4` 可查成片）/ `qa_report.py` 汇总自检）+ `audio/`（`build_audio.py` 程序化音效 + `cue_sheet.json` **幕内局部时刻** + `timeline.json` **时间轴唯一真值**）+ `voiceover/script.txt`（逐字旁白稿） | ✅（纯文本源） |
+| `ep02_coin_paradox/data/sim_data.json` | EP02 片中数字的**唯一真值**（由 `math_verify.py` 生成，49 项断言） | ❌（`data/` 被 gitignore；可重跑再生） |
+| `dragonboat/` | **《龙舟》双语短视频口播 / 转写交付件**（2026-12-21 新增，来源未提供口播稿，稿件为本次自拟）：`script_bilingual.md` / `script_bilingual.json` / `timing.json` / `TTS_TIMING.md` + 4 个 Python 脚本；30 句 edge-tts 逐句实测，总长 241.816 s | ✅（文本源；`*.srt`/`*.vtt` 不入库） |
+
+## 2.1 外部工具链事实（2026-12-21 实测，本机）
+
+| 工具 | 位置 / 版本 | 用途 |
+|:--|:--|:--|
+| 系统 Chrome | `/usr/bin/google-chrome` 158.0.8127.36 | Playwright 用 `channel="chrome"` 驱动，**免下 Chromium** |
+| venv（EP02） | `workspace/cache/tubeforge/venv-ep02`（python 3.14.6 / numpy 2.5.5 / playwright 1.66.1） | 音频合成 + 抓帧渲染（gitignored，在 `cache/` 下） |
+| edge-tts | `workspace/cache/dragonboat/venv-tts/bin/edge-tts` 7.4.2 | **免费**英文 TTS（无 key / 无付费），复用 dragonboat 工程的 venv |
+| ffmpeg / ffprobe | 系统自带 | 编码 / 混音 / 时长核验 |
+| 可用字体 | Liberation Sans / DejaVu Sans / DejaVu Sans Mono / Noto Sans（**无** Space Grotesk / Inter） | 视觉系统走文档允许的 fallback 栈 |
+| Python（系统） | `/usr/bin/python3` 3.14.4，**无 pip / 无 numpy** | 纯标准库脚本（`math_verify.py`）可直接跑 |
 
 ## 3. 目录约定
 

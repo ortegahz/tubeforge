@@ -2,7 +2,7 @@
 
 > **新会话第一眼读这个。** 完整上下文在 `manu/memory/memory.md`，铁律正文在 `manu/memory/rules.md`。
 > 🔴 **要贴给别的模型 / 换模型接手 ⇒ 先给 `manu/memory/.slim_memory.md`（精简档）**。
-> **版本**：2026-12-17 · **四层 memory**（精简档 `.slim_memory.md` → 速览卡（本文件）→ 主档 `memory.md` → 铁律 `rules.md`）
+> **版本**：2026-12-21 · **四层 memory**（精简档 `.slim_memory.md` → 速览卡（本文件）→ 主档 `memory.md` → 铁律 `rules.md`）
 
 ---
 
@@ -14,6 +14,11 @@
 - **赛道已定**（用户 2026-12-16 规格书）：英文数据科普 / 量化金融解说长视频（8.5~9.5 分钟），EP01 = sequence of returns risk；
   **频道名已定**（`Math of Money` / `@MathOfMoneySim`，2026-12-17 用户在 Studio 设定）；受众细分 / 变现路径 / 预算 / 单价仍未确定 —— 等用户确认，**不许替用户编造**。
 - 平台事实（YPP 门槛、AI 披露、Data API 配额等）**只写带来源 URL + 核实日期的**，其余标「未核实」。
+- **EP02 视频工程已建成（2026-12-21）**：`tubeforge/ep02_coin_paradox/` —— 11 幕 / 550 s / 16,500 帧 @30fps / 1920×1080，
+  **全代码渲染**（纯 HTML/CSS/SVG + Canvas 2D，零外部素材）；数学核验 **49 项断言全绿**（浏览器只画不算）；
+  **左上角无场景标签**（去 PPT/AI 味）＋ **全片旁白统一 150 wpm**（极差 1.0），时间轴按旁白长度重排。
+  程序化 SFX + 98 BPM 音乐床 + 127 条 cue 混音；edge-tts 旁白**全片统一 150 wpm**（极差 1.0）；产物在 `cache/` 下。
+- **每幕不许死静**（2026-12-21 补做）：11 幕接确定性微动效 + `scripts/check_motion.py`（`psnr` 自检，可直接查成片）。
 
 ## 当前状态（2026-12-16 实测）
 
@@ -28,12 +33,16 @@
 | EP01 发布 | `video_id = vCGjysGKpcQ`，2026-12-17 已公开；封面 `thumbnail_v2.jpg`；播放列表 `Math of Money: Visual Simulations`（公开） |
 | 频道包装 | 名称 `Math of Money` / `@MathOfMoneySim` / 纯图形头像 + 横幅 / 简介变体 A / 关键词已保存 / 联系信息留空（用户在 Studio 手工完成） |
 | 上传管线 | `src/publish_youtube.py` ＋ `src/generate_channel_art.py` ＋ `tests/test_publish_youtube.py` ＋ `channel/`；dry-run 22 ok / 0 error / 0 warn；方法 `manu/skills/youtube-upload/SKILL.md`；凭证 `~/.config/tubeforge/`（不入库） |
-| 远端 | `ortegahz` → `github.com/ortegahz/tubeforge.git`（首个 commit 之后由用户或其 IDE 添加（推断，未确认）；URL 内含明文 PAT ⇒ 不写入任何文件，建议改 SSH / credential helper） |
+| 远端 | `ortegahz` → `github.com/ortegahz/tubeforge.git`（首个 commit 之后由用户或其 IDE 添加（推断，未确认）；URL 内含明文 PAT ⇒ 不写入任何文件，建议改 SSH / credential helper）；**2026-12-21 实测远端 master = `0671835`** |
+| EP02（2026-12-21） | 11 幕 / 550 s / 16,500 帧 @30fps / 1920×1080 代码渲染成片；`math_verify.py` 49 项断言全绿；
+  `ep02_visuals.mp4`（无声）+ `ep02_final.mp4`（混音终版）+ 封面 1280×720 / 168×94；旁白 edge-tts **统一 150 wpm**（149.4~150.3）；**逐幕微动效消除死静尾段**（`check_motion.py` 抽帧 `psnr` 自检，最小 18.05 dB（S1）～ 22.38 dB（S10））；产物全在 `cache/tubeforge/ep02_coin_paradox/` |
+| EP02 上传（2026-12-21，用户授权） | `video_id = 8K1k8j5uHB4`，**private 未公开**，`uploadStatus=processed`；categoryId 28 / 15 tags / en；**封面 API 已设**（ytimg 回读是占位图，只能以 Studio 为准）；已入播放列表 `Math of Money: Visual Simulations`；**字幕已传**（en）（captions.insert 需 `youtube.force-ssl` scope，已补授权） |
+| 《龙舟》（2026-12-21） | `tubeforge/dragonboat/`：4 分钟中英双语口播+转写交付件，15 段 ×2 语 = 30 句，总长 241.816 s；转写按 TTS 实测时长对齐，**未跑 ASR 回环** |
 
-## 十二条铁律（速览，正文见 `rules.md`）
+## 十五条铁律（速览，正文见 `rules.md`）
 
 授权闸门 · 花钱闸门 · 发布闸门 · 原创与合规 · 数字纪律 · 零数据（**图片 / 视频 / 音频不入库，放 `cache/`；内容提炼成 md 或留生成命令 / prompt**）· 密钥 · 事实进 memory 方法进 skill ·
-可复现 · 资源闸门 · 非破坏 · 外部 skill 只引用。
+可复现 · 资源闸门 · 非破坏 · 外部 skill 只引用 · **画面闸门（不许死静尾段）** · **语速一致（全片统一 wpm）** · **去模板感（不许场景标签）**。
 
 ## 关键真值
 
@@ -55,4 +64,4 @@
 
 ## 未决
 
-受众细分 / 语言 / 变现路径 / 预算币种与上限 / 各服务单价 / 平台未核实项（`platform_rules.md` §8）/ 真实后端（TTS / 图像 / 视频 / LLM / 分析仍未实现；上传已由 `src/publish_youtube.py` 实现）/ EP01 上线后未核实项（`containsSyntheticMedia` 是否生效、软字幕轨是否被自动导入、`categoryId=28` 映射、quota 单价、播放列表 id）。
+受众细分 / 语言 / 变现路径 / 预算币种与上限 / 各服务单价 / 平台未核实项（`platform_rules.md` §8）/ 真实后端（TTS / 图像 / 视频 / LLM / 分析仍未实现；上传已由 `src/publish_youtube.py` 实现）/ EP01 上线后未核实项（`containsSyntheticMedia` 是否生效、软字幕轨是否被自动导入、`categoryId=28` 映射、quota 单价、播放列表 id）/ **EP02 未上传未发布、旁白未人耳试听、TTS 换引擎需重跑** / **《龙舟》转写未跑 ASR 回环**。

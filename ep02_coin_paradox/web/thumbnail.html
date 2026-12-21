@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EP02 Thumbnail</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    background: #050a08; overflow: hidden;
+    font-family: "Space Grotesk", "Inter", "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  #viewport { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; transform-origin: 0 0; }
+  #frame {
+    position: relative; width: 1280px; height: 720px; overflow: hidden;
+    background: radial-gradient(1150px 720px at 28% 44%, #10261e 0%, #0a1a14 46%, #050a08 100%);
+  }
+  .grid { position: absolute; inset: 0; opacity: 0.08; }
+  .coin {
+    position: absolute; left: 92px; top: 168px; width: 372px; height: 372px;
+    perspective: 1400px;
+  }
+  .coin-inner {
+    position: absolute; inset: 0; transform-style: preserve-3d;
+    transform: rotateX(-19deg) rotateY(-27deg) rotateZ(-6deg);
+  }
+  .face {
+    position: absolute; inset: 0; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    backface-visibility: hidden; overflow: hidden;
+    border: 15px solid #c8b169;
+    box-shadow: 0 0 0 5px #6d5c2a, 0 34px 80px rgba(0,0,0,0.75), inset 0 0 70px rgba(0,0,0,0.55);
+    font: 800 56px/1 "DejaVu Sans Mono", "Liberation Mono", monospace;
+    letter-spacing: -0.02em;
+  }
+  .face.front { transform: translateZ(18px); background: linear-gradient(90deg, #0b2b20 0 50%, #2a0d12 50% 100%); }
+  .face.back { transform: rotateY(180deg) translateZ(18px); background: linear-gradient(90deg, #2a0d12 0 50%, #0b2b20 50% 100%); }
+  .up { color: #00ff9d; text-shadow: 0 0 30px rgba(0,255,157,0.65); }
+  .down { color: #ff3355; text-shadow: 0 0 30px rgba(255,51,85,0.65); }
+  .rim { position: absolute; inset: -15px; pointer-events: none; }
+  .stack {
+    position: absolute; left: 520px; top: 118px; width: 700px;
+  }
+  .from { font: 800 62px/1 "DejaVu Sans Mono", monospace; color: #f1f7f5; letter-spacing: -0.01em; }
+  .hero {
+    position: relative; font: 800 232px/0.92 "DejaVu Sans Mono", monospace;
+    color: #ff3355; letter-spacing: -0.035em;
+    text-shadow: 0 0 46px rgba(255,51,85,0.55), 0 10px 40px rgba(0,0,0,0.7);
+    margin-top: 6px;
+  }
+  .crack { position: absolute; left: 0; top: 0; pointer-events: none; }
+  .badge {
+    position: absolute; right: 6px; bottom: -78px;
+    font: 800 40px/1 "DejaVu Sans Mono", monospace; letter-spacing: 0.04em;
+    color: #00ff9d; border: 3px solid #00ff9d; border-radius: 10px;
+    padding: 12px 22px; background: rgba(6,16,13,0.88);
+    box-shadow: 0 0 30px rgba(0,255,157,0.25);
+  }
+</style>
+</head>
+<body>
+<div id="viewport">
+  <div id="frame">
+    <svg class="grid" width="1280" height="720" viewBox="0 0 1280 720">
+      <g stroke="#8ff0cc" stroke-width="1.6">
+        <path d="M-200 760 L420 -140"/><path d="M60 760 L560 -140"/><path d="M320 760 L700 -140"/>
+        <path d="M580 760 L840 -140"/><path d="M840 760 L980 -140"/><path d="M1100 760 L1120 -140"/>
+        <path d="M1360 760 L1260 -140"/>
+        <path d="M-120 120 H1400"/><path d="M-120 280 H1400"/><path d="M-120 470 H1400"/>
+      </g>
+    </svg>
+
+    <div class="coin">
+      <div class="coin-inner">
+        <div class="face front"><span class="up">+50%</span><span class="down">-40%</span></div>
+        <div class="face back"><span class="up">+50%</span><span class="down">-40%</span></div>
+        <svg class="rim" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="#c8b169" stroke-width="5"/>
+          <g stroke="#8a7434" stroke-width="3">
+            <line x1="50" y1="5" x2="50" y2="12"/><line x1="95" y1="50" x2="88" y2="50"/>
+            <line x1="50" y1="95" x2="50" y2="88"/><line x1="5" y1="50" x2="12" y2="50"/>
+            <line x1="82" y1="18" x2="77" y2="23"/><line x1="82" y1="82" x2="77" y2="77"/>
+            <line x1="18" y1="82" x2="23" y2="77"/><line x1="18" y1="18" x2="23" y2="23"/>
+            <line x1="68" y1="11" x2="65" y2="18"/><line x1="89" y1="32" x2="82" y2="35"/>
+            <line x1="89" y1="68" x2="82" y2="65"/><line x1="68" y1="89" x2="65" y2="82"/>
+            <line x1="32" y1="89" x2="35" y2="82"/><line x1="11" y1="68" x2="18" y2="65"/>
+            <line x1="11" y1="32" x2="18" y2="35"/><line x1="32" y1="11" x2="35" y2="18"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="stack">
+      <div class="from">$10,000 &rarr;</div>
+      <div class="hero">
+        $52
+        <svg class="crack" width="360" height="230" viewBox="0 0 360 230">
+          <path d="M214 12 L196 66 L232 84 L198 140 L236 168 L206 218" fill="none"
+                stroke="rgba(0,0,0,0.55)" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M214 12 L196 66 L232 84 L198 140 L236 168 L206 218" fill="none"
+                stroke="rgba(255,209,102,0.30)" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="badge">+5% EDGE</div>
+    </div>
+  </div>
+</div>
+<script>
+/* 视口自适应缩放：1280x720 设计稿等比缩放到任意抓帧尺寸 */
+(function () {
+  var vp = document.getElementById('viewport');
+  function fit() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    vp.style.transform = 'scale(' + s + ')';
+    vp.style.left = ((window.innerWidth - 1280 * s) / 2) + 'px';
+    vp.style.top = ((window.innerHeight - 720 * s) / 2) + 'px';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>

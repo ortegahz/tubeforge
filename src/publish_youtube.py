@@ -56,6 +56,9 @@ DEFAULT_EXPECT = {"width": 1920, "height": 1080, "vcodec": "h264", "acodec": "aa
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube",
+    # captions.insert 只接受 force-ssl / youtubepartner（见 youtube.v3 discovery）：
+    # 没有它，传视频 / 设封面 / 加播放列表都正常，但传字幕会 403 insufficientScopes。
+    "https://www.googleapis.com/auth/youtube.force-ssl",
 ]
 
 # quota 单位：离线环境未核实，上传前请用官方计算器核对。
@@ -397,6 +400,13 @@ def parse_publish_kit_text(text: str) -> dict[str, Any]:
     kit["ai_disclosure"] = " ".join(
         line.strip() for line in sections.get("ai disclosure", []) if line.strip()
     )
+    # 可选小节：按期定制简介里「如实说明」与「画面工具链」两句
+    kit["chart_note"] = " ".join(
+        line.strip() for line in sections.get("chart note", []) if line.strip()
+    )
+    kit["visuals_note"] = " ".join(
+        line.strip() for line in sections.get("visuals", []) if line.strip()
+    )
     kit["music_section"] = " ".join(
         line.strip() for line in sections.get("music", []) if line.strip()
     )
@@ -599,21 +609,18 @@ def compose_description(kit: dict[str, Any], bgm: dict[str, Any]) -> str:
     hook_source = paragraphs[0] if paragraphs else ""
     line1, line2 = split_hook(hook_source)
     sources = next((p for p in paragraphs if p.lower().startswith("sources")), "")
-    honesty = (
-        "Chart note: the History segment plots the S&P 500 annual total return including "
-        "dividends only (no bond series is plotted), while the narration refers to a "
-        "stock-and-bond portfolio."
-    )
+    honesty = kit.get("chart_note", "").strip() or EP01_CHART_NOTE
     music = (
         f'Music: "{bgm.get("title", "")}" by {bgm.get("artist", "")} — '
         f'{bgm.get("license", "")} ({bgm.get("license_url", "")}). '
         f'Source: {bgm.get("track_page_url", "")}'
     )
+    visuals_note = kit.get("visuals_note", "").strip() or EP01_VISUALS_NOTE
     disclaimer = (
         "This video is an educational mathematical simulation only — not financial advice. "
         "Past performance does not predict future results. "
         "Narration: AI-generated voice (synthetic speech). "
-        "Visuals: code-rendered (Python + Cairo); no AI-generated images or video."
+        f"{visuals_note}"
     )
     chapters = "\n".join(
         format_chapter(c["start_s"], c["label"]) for c in kit.get("chapters", [])
@@ -624,20 +631,58 @@ def compose_description(kit: dict[str, Any], bgm: dict[str, Any]) -> str:
     return "\n".join(parts).strip() + "\n"
 
 
-DESCRIPTION_REQUIRED_PATTERNS = (
-    (r"(?i)s&p 500", "第 6 幕 S&P 500 数据来源"),
-    (r"(?i)damodaran", "Damodaran / NYU Stern 来源"),
-    (r"(?i)minneapolis", "Minneapolis Fed CPI-U 来源"),
-    (r"(?i)(s&p 500[^\n]*only|only[^\n]*s&p 500)", "如实标注画面只画了 S&P 500"),
+EP01_CHART_NOTE = (
+    "Chart note: the History segment plots the S&P 500 annual total return including "
+    "dividends only (no bond series is plotted), while the narration refers to a "
+    "stock-and-bond portfolio."
+)
+EP01_VISUALS_NOTE = (
+    "Visuals: code-rendered (Python + Cairo); no AI-generated images or video."
+)
+
+# 通用要求：任何一期都必须有
+DESCRIPTION_REQUIRED_PATTERNS_GENERIC = (
     (r"(?i)educational", "educational 声明"),
     (r"(?i)simulation", "simulation 声明"),
     (r"(?i)not financial advice", "not financial advice 免责声明"),
     (r"(?i)(ai-generated|synthetic (voice|speech))", "合成语音 / AI 披露"),
 )
+# EP01 专属要求：只有该期确实引用了历史行情数据（Damodaran / Minneapolis Fed）时才生效
+DESCRIPTION_REQUIRED_PATTERNS_EP01 = (
+    (r"(?i)s&p 500", "第 6 幕 S&P 500 数据来源"),
+    (r"(?i)damodaran", "Damodaran / NYU Stern 来源"),
+    (r"(?i)minneapolis", "Minneapolis Fed CPI-U 来源"),
+    (r"(?i)(s&p 500[^\n]*only|only[^\n]*s&p 500)",
+     "如实标注画面只画了 S&P 500"),
+)
+DESCRIPTION_REQUIRED_PATTERNS = (
+    DESCRIPTION_REQUIRED_PATTERNS_EP01 + DESCRIPTION_REQUIRED_PATTERNS_GENERIC
+)
+
+
+def required_description_patterns(
+    kit: dict[str, Any] | None,
+) -> tuple[tuple[str, str], ...]:
+    """按期决定简介里必须出现的内容。
+
+    EP01 引用了 Damodaran / Minneapolis Fed 的历史数据 => 额外要求标注数据来源与「只画了 S&P 500」；
+    不引用历史行情的一期（如纯数学模拟的 EP02）不套用这组要求，避免逼出假声明。
+    kit=None 时按最严的一组（EP01）处理，保持历史行为。
+    """
+    if kit is None:
+        return DESCRIPTION_REQUIRED_PATTERNS
+    probe = " ".join(kit.get("description_paragraphs", []))
+    probe += " " + kit.get("chart_note", "")
+    if re.search(r"(?i)s&p 500|damodaran|minneapolis", probe):
+        return DESCRIPTION_REQUIRED_PATTERNS
+    return DESCRIPTION_REQUIRED_PATTERNS_GENERIC
 
 
 def validate_description(
-    description: str, duration_s: float, bgm: dict[str, Any] | None = None
+    description: str,
+    duration_s: float,
+    bgm: dict[str, Any] | None = None,
+    kit: dict[str, Any] | None = None,
 ) -> list[str]:
     errors: list[str] = []
     encoded = description.encode("utf-8")
@@ -652,7 +697,7 @@ def validate_description(
                 errors.append(f"第 {idx + 1} 行是章节时间戳，不是钩子摘要")
             elif len(lines[idx].strip()) < 40:
                 errors.append(f"第 {idx + 1} 行钩子信息密度过低（< 40 字符）")
-    for pattern, label in DESCRIPTION_REQUIRED_PATTERNS:
+    for pattern, label in required_description_patterns(kit):
         if not re.search(pattern, description):
             errors.append(f"简介缺少必需内容：{label}")
     if bgm:
@@ -1021,7 +1066,7 @@ def build_manifest(
         )
 
     description = compose_description(kit, bgm)
-    desc_errors = validate_description(description, duration_s, bgm=bgm)
+    desc_errors = validate_description(description, duration_s, bgm=bgm, kit=kit)
     if desc_errors:
         for err in desc_errors:
             report.fail("description", err)

@@ -1,0 +1,896 @@
+{
+ "duration": 550.0,
+ "fps": 30,
+ "cues": [
+  {
+   "scene": 1,
+   "t": 1.0,
+   "file": "coin_flip",
+   "gain": 0.7,
+   "note": "S1 spin"
+  },
+  {
+   "scene": 1,
+   "t": 2.4,
+   "file": "coin_flip",
+   "gain": 0.7,
+   "note": "S1 spin"
+  },
+  {
+   "scene": 1,
+   "t": 3.8,
+   "file": "coin_flip",
+   "gain": 0.7,
+   "note": "S1 spin"
+  },
+  {
+   "scene": 1,
+   "t": 5.2,
+   "file": "coin_flip",
+   "gain": 0.7,
+   "note": "S1 spin"
+  },
+  {
+   "scene": 1,
+   "t": 10.0,
+   "file": "coin_win",
+   "gain": 0.8,
+   "note": "S1 +5% EDGE stamp"
+  },
+  {
+   "scene": 1,
+   "t": 16.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 16.4,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 16.8,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 17.2,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 17.6,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 18.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 18.4,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 18.8,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 19.2,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 19.6,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 20.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 20.4,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 20.8,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 21.2,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 21.6,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 22.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 22.4,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 22.8,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 23.2,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 23.6,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 24.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S1 flip blitz"
+  },
+  {
+   "scene": 1,
+   "t": 24.0,
+   "file": "bust_alarm",
+   "gain": 0.85,
+   "note": "S1 bust"
+  },
+  {
+   "scene": 1,
+   "t": 24.05,
+   "file": "bass_drop",
+   "gain": 0.9,
+   "note": "S1 bust"
+  },
+  {
+   "scene": 1,
+   "t": 25.2,
+   "file": "coin_lose",
+   "gain": 0.7,
+   "note": "S1 $51.54"
+  },
+  {
+   "scene": 1,
+   "t": 27.0,
+   "file": "whoosh_cut",
+   "gain": 0.5,
+   "note": "S1 cut"
+  },
+  {
+   "scene": 2,
+   "t": 4.0,
+   "file": "coin_flip",
+   "gain": 0.7,
+   "note": "S2 order A"
+  },
+  {
+   "scene": 2,
+   "t": 6.0,
+   "file": "coin_win",
+   "gain": 0.6,
+   "note": "S2 order A"
+  },
+  {
+   "scene": 2,
+   "t": 8.0,
+   "file": "coin_flip",
+   "gain": 0.7,
+   "note": "S2 order B"
+  },
+  {
+   "scene": 2,
+   "t": 10.0,
+   "file": "coin_lose",
+   "gain": 0.6,
+   "note": "S2 order B"
+  },
+  {
+   "scene": 2,
+   "t": 13.0,
+   "file": "whoosh_cut",
+   "gain": 0.55,
+   "note": "S2 formula"
+  },
+  {
+   "scene": 2,
+   "t": 21.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 21.84,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 22.68,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 23.52,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 24.36,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 25.2,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 26.04,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 26.88,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 27.72,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 28.56,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 29.4,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 30.24,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 31.08,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 31.92,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 32.76,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 33.6,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 34.44,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 35.28,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 36.12,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 36.96,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 37.8,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 38.64,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 39.48,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 40.32,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S2 domino"
+  },
+  {
+   "scene": 2,
+   "t": 45.0,
+   "file": "bass_drop",
+   "gain": 0.85,
+   "note": "S2 $51.54"
+  },
+  {
+   "scene": 3,
+   "t": 3.0,
+   "file": "coin_flip",
+   "gain": 0.6,
+   "note": "S3 setup"
+  },
+  {
+   "scene": 3,
+   "t": 6.0,
+   "file": "coin_win",
+   "gain": 0.6,
+   "note": "S3 +5%"
+  },
+  {
+   "scene": 3,
+   "t": 14.0,
+   "file": "coin_lose",
+   "gain": 0.6,
+   "note": "S3 variance tax"
+  },
+  {
+   "scene": 3,
+   "t": 19.0,
+   "file": "whoosh_cut",
+   "gain": 0.5,
+   "note": "S3 needle"
+  },
+  {
+   "scene": 3,
+   "t": 27.0,
+   "file": "alarm_amber",
+   "gain": 0.6,
+   "note": "S3 -5.13%"
+  },
+  {
+   "scene": 3,
+   "t": 37.0,
+   "file": "bass_drop",
+   "gain": 0.8,
+   "note": "S3 verdict"
+  },
+  {
+   "scene": 4,
+   "t": 4.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 7.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 10.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 13.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 16.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 19.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 22.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 25.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 28.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 31.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 34.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 37.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 40.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 43.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 46.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 49.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 52.0,
+   "file": "tick_fast",
+   "gain": 0.3,
+   "note": "S4 arena"
+  },
+  {
+   "scene": 4,
+   "t": 57.0,
+   "file": "coin_lose",
+   "gain": 0.5,
+   "note": "S4 scoreboard"
+  },
+  {
+   "scene": 4,
+   "t": 58.0,
+   "file": "bass_drop",
+   "gain": 0.7,
+   "note": "S4 scoreboard"
+  },
+  {
+   "scene": 4,
+   "t": 61.0,
+   "file": "whoosh_cut",
+   "gain": 0.45,
+   "note": "S4 cut"
+  },
+  {
+   "scene": 5,
+   "t": 3.0,
+   "file": "whoosh_cut",
+   "gain": 0.6,
+   "note": "S5 camera up"
+  },
+  {
+   "scene": 5,
+   "t": 12.0,
+   "file": "coin_win",
+   "gain": 0.6,
+   "note": "S5 ensemble avg"
+  },
+  {
+   "scene": 5,
+   "t": 34.0,
+   "file": "bass_drop",
+   "gain": 0.8,
+   "note": "S5 NON-ERGODIC"
+  },
+  {
+   "scene": 5,
+   "t": 40.0,
+   "file": "jackpot_chime",
+   "gain": 0.5,
+   "note": "S5 stamp"
+  },
+  {
+   "scene": 6,
+   "t": 4.0,
+   "file": "coin_flip",
+   "gain": 0.6,
+   "note": "S6 dial"
+  },
+  {
+   "scene": 6,
+   "t": 6.0,
+   "file": "coin_lose",
+   "gain": 0.7,
+   "note": "S6 all-in"
+  },
+  {
+   "scene": 6,
+   "t": 14.0,
+   "file": "coin_lose",
+   "gain": 0.7,
+   "note": "S6 75%"
+  },
+  {
+   "scene": 6,
+   "t": 22.0,
+   "file": "coin_win",
+   "gain": 0.6,
+   "note": "S6 50%"
+  },
+  {
+   "scene": 6,
+   "t": 30.0,
+   "file": "coin_win",
+   "gain": 0.85,
+   "note": "S6 25%"
+  },
+  {
+   "scene": 6,
+   "t": 32.0,
+   "file": "jackpot_chime",
+   "gain": 0.6,
+   "note": "S6 Kelly peak"
+  },
+  {
+   "scene": 6,
+   "t": 45.0,
+   "file": "whoosh_cut",
+   "gain": 0.5,
+   "note": "S6 cut"
+  },
+  {
+   "scene": 7,
+   "t": 3.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S7 lane"
+  },
+  {
+   "scene": 7,
+   "t": 8.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S7 lane"
+  },
+  {
+   "scene": 7,
+   "t": 13.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S7 lane"
+  },
+  {
+   "scene": 7,
+   "t": 18.0,
+   "file": "tick_fast",
+   "gain": 0.35,
+   "note": "S7 lane"
+  },
+  {
+   "scene": 7,
+   "t": 27.0,
+   "file": "coin_flip",
+   "gain": 0.6,
+   "note": "S7 time skip"
+  },
+  {
+   "scene": 7,
+   "t": 31.0,
+   "file": "bass_drop",
+   "gain": 0.85,
+   "note": "S7 1000 flips"
+  },
+  {
+   "scene": 7,
+   "t": 33.5,
+   "file": "coin_win",
+   "gain": 0.75,
+   "note": "S7 $4.98M"
+  },
+  {
+   "scene": 7,
+   "t": 35.0,
+   "file": "jackpot_chime",
+   "gain": 0.55,
+   "note": "S7 results"
+  },
+  {
+   "scene": 8,
+   "t": 4.0,
+   "file": "coin_win",
+   "gain": 0.6,
+   "note": "S8 half kelly"
+  },
+  {
+   "scene": 8,
+   "t": 15.0,
+   "file": "alarm_amber",
+   "gain": 0.7,
+   "note": "S8 47% error"
+  },
+  {
+   "scene": 8,
+   "t": 18.0,
+   "file": "alarm_amber",
+   "gain": 0.5,
+   "note": "S8 47% error"
+  },
+  {
+   "scene": 8,
+   "t": 26.0,
+   "file": "coin_lose",
+   "gain": 0.75,
+   "note": "S8 full kelly bust"
+  },
+  {
+   "scene": 8,
+   "t": 28.0,
+   "file": "coin_win",
+   "gain": 0.75,
+   "note": "S8 half kelly win"
+  },
+  {
+   "scene": 8,
+   "t": 36.0,
+   "file": "jackpot_chime",
+   "gain": 0.5,
+   "note": "S8 conclusion"
+  },
+  {
+   "scene": 9,
+   "t": 3.0,
+   "file": "tick_fast",
+   "gain": 0.4,
+   "note": "S9 step"
+  },
+  {
+   "scene": 9,
+   "t": 6.0,
+   "file": "tick_fast",
+   "gain": 0.4,
+   "note": "S9 step"
+  },
+  {
+   "scene": 9,
+   "t": 9.0,
+   "file": "tick_fast",
+   "gain": 0.4,
+   "note": "S9 step"
+  },
+  {
+   "scene": 9,
+   "t": 12.0,
+   "file": "tick_fast",
+   "gain": 0.4,
+   "note": "S9 step"
+  },
+  {
+   "scene": 9,
+   "t": 15.0,
+   "file": "tick_fast",
+   "gain": 0.4,
+   "note": "S9 step"
+  },
+  {
+   "scene": 9,
+   "t": 21.0,
+   "file": "bass_drop",
+   "gain": 0.8,
+   "note": "S9 ladder"
+  },
+  {
+   "scene": 9,
+   "t": 26.0,
+   "file": "alarm_amber",
+   "gain": 0.6,
+   "note": "S9 burst"
+  },
+  {
+   "scene": 9,
+   "t": 30.0,
+   "file": "coin_lose",
+   "gain": 0.6,
+   "note": "S9 $51.54"
+  },
+  {
+   "scene": 10,
+   "t": 4.0,
+   "file": "coin_flip",
+   "gain": 0.6,
+   "note": "S10 setup"
+  },
+  {
+   "scene": 10,
+   "t": 12.0,
+   "file": "coin_lose",
+   "gain": 0.7,
+   "note": "S10 3x -36%"
+  },
+  {
+   "scene": 10,
+   "t": 23.0,
+   "file": "whoosh_cut",
+   "gain": 0.5,
+   "note": "S10 phase 2"
+  },
+  {
+   "scene": 10,
+   "t": 32.0,
+   "file": "coin_lose",
+   "gain": 0.8,
+   "note": "S10 3x -99.1%"
+  },
+  {
+   "scene": 10,
+   "t": 39.0,
+   "file": "alarm_amber",
+   "gain": 0.6,
+   "note": "S10 stress"
+  },
+  {
+   "scene": 11,
+   "t": 3.0,
+   "file": "coin_win",
+   "gain": 0.6,
+   "note": "S11 takeaway"
+  },
+  {
+   "scene": 11,
+   "t": 14.0,
+   "file": "whoosh_cut",
+   "gain": 0.45,
+   "note": "S11 teaser"
+  },
+  {
+   "scene": 11,
+   "t": 20.0,
+   "file": "jackpot_chime",
+   "gain": 0.55,
+   "note": "S11 end"
+  }
+ ],
+ "timebase": "scene-local seconds (t = 该幕内的秒数)；绝对时刻由 audio/timeline.json 换算"
+}

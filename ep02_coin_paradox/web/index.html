@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EP02 - Why a Winning Coin Flip Bankrupts Almost Everyone</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage" id="stage">
+
+  <!-- 8% 透视网格 -->
+  <svg class="grid-bg" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <g stroke="#7fe8c4" stroke-width="1.5">
+      <path d="M960 210 L-260 1080"/><path d="M960 210 L120 1080"/>
+      <path d="M960 210 L420 1080"/><path d="M960 210 L640 1080"/>
+      <path d="M960 210 L800 1080"/><path d="M960 210 L960 1080"/>
+      <path d="M960 210 L1120 1080"/><path d="M960 210 L1280 1080"/>
+      <path d="M960 210 L1500 1080"/><path d="M960 210 L1800 1080"/>
+      <path d="M960 210 L2180 1080"/>
+      <path d="M0 640 H1920"/><path d="M0 712 H1920"/>
+      <path d="M0 800 H1920"/><path d="M0 906 H1920"/>
+      <path d="M0 1032 H1920"/><path d="M0 1076 H1920"/>
+    </g>
+  </svg>
+
+  <div id="shake"><div id="scenes"></div></div>
+
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+  <div class="flash" id="flash"></div>
+  <div class="bust-border" id="bustBorder"></div>
+
+  <div class="watermark">MATH <span>OF</span> MONEY</div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div id="preview">
+  <span id="pvTime">0.00s</span>
+  <input id="pvRange" type="range" min="0" max="550" step="0.01" value="0">
+  <span id="pvScene">S1</span>
+  <button id="pvPlay">play</button>
+</div>
+
+<script src="engine.js"></script>
+<script>
+/* 仅 ?preview=1 生效的预览条；无头抓帧时不加载任何随机源。 */
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (q.get('preview') !== '1') { return; }
+  document.body.classList.add('preview');
+  var range = document.getElementById('pvRange');
+  var tEl = document.getElementById('pvTime');
+  var sEl = document.getElementById('pvScene');
+  function sync() {
+    var t = parseFloat(range.value);
+    if (window.__setTime) { window.__setTime(t); }
+    tEl.textContent = t.toFixed(2) + 's';
+    sEl.textContent = 'S' + (window.__sceneAt ? window.__sceneAt(t) : 1);
+  }
+  range.addEventListener('input', sync);
+  document.getElementById('pvPlay').addEventListener('click', function () {
+    var playing = this.dataset.on === '1';
+    this.dataset.on = playing ? '0' : '1';
+    this.textContent = playing ? 'play' : 'pause';
+    if (!playing) {
+      var last = performance.now();
+      function step(now) {
+        var dt = (now - last) / 1000;
+        last = now;
+        var t = parseFloat(range.value) + dt;
+        if (t > 550) { t = 0; }
+        range.value = t;
+        sync();
+        if (document.getElementById('pvPlay').dataset.on === '1') { requestAnimationFrame(step); }
+      }
+      requestAnimationFrame(step);
+    }
+  });
+  window.addEventListener('load', function () { setTimeout(sync, 250); });
+})();
+</script>
+</body>
+</html>

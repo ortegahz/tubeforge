@@ -4,7 +4,7 @@
 > **怎么用**：① 日常先读本文件；② 动手前读 `manu/memory/rules.md`；③ 单一主题跳 §3 导航表的专题档；
 > ④ 需要「怎么做」而非「做过什么」时用 `manu/skills/`。
 >
-> **版本**：2026-12-17 · **工程**：`workspace/tubeforge/`（独立 git 仓库；首个 commit `d44bd7c`；远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`，由用户或其 IDE 事后添加（推断，未确认））
+> **版本**：2026-12-21 · **工程**：`workspace/tubeforge/`（独立 git 仓库；首个 commit `d44bd7c`；远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`，由用户或其 IDE 事后添加（推断，未确认））
 
 ---
 
@@ -24,10 +24,13 @@
 | 十 | **资源闸门** | 动手前量 `free -m` / `uptime` / `nproc`；重活需授权；本工程默认零重活 |
 | 十一 | **非破坏** | 只改本工程；`ultralytics/` `qlib/` `duanju/` 及其它 skill 只读；不 commit / push / 建远端 |
 | 十二 | **外部 skill 只引用** | `ai-video-gen` / `ai-image-edit` / `mmx-cli` / `mmx-h3-video` 只引用，不复制、不修改 |
+| 十三 | **画面闸门** | 长视频每幕须持续有可见变化，不许死静尾段（`psnr` 自检钉住） |
+| 十四 | **语速一致** | 全片旁白统一 wpm（不许逐幕自适应），时间轴按旁白长度重排 |
+| 十五 | **去模板感** | 画面不许出现「SCENE NN · …」页眉式场景标签 |
 
 ---
 
-## 1. 当前状态快照（2026-12-17）
+## 1. 当前状态快照（2026-12-21）
 
 - **工程已建**：`workspace/tubeforge/`，独立 git 仓库（`git init`，**已有首个 commit `d44bd7c`；已有远端** `ortegahz` → `github.com/ortegahz/tubeforge.git`，首个 commit 之后由用户或其 IDE 添加（推断，未确认））。
 - **EP01 已制作（2026-12-16，2026-12-17 起成片为含 BGM 版）**：成片 / 封面 / 字幕 / 发布包在 `cache/ep01_sequence_risk/`（**不在本仓库内**），制作管线在 `cache/ep01_sequence_risk/src/`；明细见 §5 活章与 `records/20261216.md`。
@@ -40,6 +43,37 @@
 - **验收事实（2026-12-17 实测）**：单测 **139** 条全绿（`unittest`，含上传脚本 59 条；2026-12-16 时为 80 条）；dry-run 端到端跑通（草稿态 = blocked；补齐人工确认项后 = ready_for_review）；
   单次 run 产物 13（草稿态）/ 14（补齐确认态）个文件，**零媒体、零联网**；上传脚本 `--dry-run` 22 ok / 0 error / 0 warn。
 - **memory / 专属 skill / 文档**：本轮一并落盘（见 §3 导航表）。
+- **EP02 视频工程已建成（2026-12-21）**：`tubeforge/ep02_coin_paradox/` ——《Why a Winning Coin Flip Bankrupts Almost Everyone》，
+  **11 幕 / 550 s（9:10）/ 16,500 帧 @30fps / 1920×1080**，**全代码渲染**（纯 HTML/CSS/SVG + Canvas 2D，零外部图片视频素材）；
+  产物在 `workspace/cache/tubeforge/ep02_coin_paradox/`（仓库零数据，源码只进仓库）。
+  - **数学核验**：`math_verify.py` **49 项断言全绿**（2026-12-21 实测），导出 `data/sim_data.json`；**浏览器只画不算**。
+  - **确定性渲染**：唯一时钟 `window.__setTime(t)`（无 rAF / Date.now / Math.random）；Playwright 驱动**系统 Chrome**
+    （`channel="chrome"`，免下 Chromium）；`--workers N` 分片并行编码后 concat。
+  - **音频**：程序化 SFX 9 个（numpy 合成，各 −6 dBFS）+ 98 BPM 音乐床 550 s（RMS −25.5 dBFS）+ **127 条 cue**（存**幕内局部时刻**，绝对时刻由时间轴换算）音效混音（峰值 **−3.00 dBFS** ≤ −3）。
+  - **旁白**：`voiceover/script.txt` 逐字保存（1,300 词 / 11 幕）；TTS 用 **edge-tts（免费、无 key）**，
+    **全片统一 150 wpm**（实测 149.4 ~ 150.3，极差 1.0）；幕窗口按旁白长度重排（每幕 = 旁白时长 + 2.73 s 间隔，合计 550 s）；
+    实际发声 356.6 s / 550 s（语音密度每幕 55.9% ~ 62.0%）。
+    ⚠️ 旧口径「逐幕自适应 rate（+0% ~ +32%）把旁白塞进固定窗口」已作废（各幕 128.8 ~ 183.0 wpm，用户听着忽快忽慢）。
+  - **封面**：`output/thumbnail.png` 1280×720 + `output/thumbnail_mobile_168x94.png` 168×94（纯 CSS/SVG，零外部素材）。
+  - **语速统一 + 去场景标签（2026-12-21 第二轮）**：用户指出「左上角的 SCENE 标签像 AI 做的 PPT」＋「有的幕很拖、有的幕很赶」⇒ ① 删掉 11 幕左上角场景眉标；② 旁白改为**全片统一 150 wpm**（实测 149.4~150.3，极差 1.0；旧版 128.8~183.0，极差 54.2），**时间轴按旁白长度重排**（每幕窗口 = 旁白实测时长 + 统一间隔 2.73 s，合计 550 s），画面 / 音效 / 旁白共用 `audio/timeline.json`；③ 顺带修掉 `build_audio.py` 把 dB 当线性比值导致**音效混合被反相**的缺陷。
+  - **逐幕微动效 + 运动度自检（2026-12-21 补做）**：目标文档要求「每 2~4 秒画面必须变化一次」，审计发现 **11 幕全部有死静尾段**（最长 S8 31 s / S6 27 s / S5 24 s）⇒ `web/engine.js` 每幕接入**由唯一时钟 `t` 驱动的确定性微动效**（脉动 / 光晕 / 环形 / 扫光 / 流动虚线），新增 `scripts/check_motion.py`（抽帧 + ffmpeg `psnr` 判相邻帧是否完全相同，**最小 PSNR 最小 17.18 dB（S1）～ 22.54 dB（S7）**），支持 `--mp4` 直接查成片。
+  - ⚠️ **本轮踩坑并已固化**：凯利公式 `f* = p/a − q/b` 的 a/b 口径极易写反（写成「p/盈利 − q/亏损」会得 −25%）；
+    正确口径是 **p/亏损比例 − q/盈利比例**（由 E[ln(1+f·g)] 导数为 0 推出），已写进脚本注释与断言。
+- **EP02 已上传 YouTube（2026-12-21，用户当轮授权「帮我上传吧」＋「帮我添加封面」）**：
+  `video_id = 8K1k8j5uHB4`，**隐私 = private**（未公开：工程铁律默认 private，人工过清单后再改）；
+  标题《Why a Winning Coin Flip Bankrupts Almost Everyone》、categoryId 28、15 个 tags、language en、
+  publishedAt 2026-12-21T06:52:09Z、duration PT9M11S、definition hd；
+  **自定义封面 `thumbnails.set` 成功**（EP01 当年 403 只能手工做，这次 API 接受了）；
+  已加入播放列表 `Math of Money: Visual Simulations`（PLVPkNHECUS4A，与 EP01 同列）。
+  **字幕已传**（`captions.list` 回读 = `('en', 'English')`）：`captions.insert` 只接受 `youtube.force-ssl` scope，
+  原 token 只有 upload+youtube ⇒ 403 insufficientScopes；已把 `youtube.force-ssl` 加进脚本 `SCOPES`，
+  用户在浏览器重新授权后拿到 `~/.config/tubeforge/youtube_token_v2.json`，重跑（幂等，只补字幕）即成功。
+  ⚠️ **封面只能确认「API 接受」**：ytimg 取回的 maxresdefault 对 EP01（本就有封面）与 EP02 返回**同一个占位图**，
+  该路径无法独立验证；最终以 Studio 里看到的封面为准。
+- **《龙舟》双语短视频交付件已入库未提交（2026-12-21 新增，此前未进 memory）**：`tubeforge/dragonboat/`
+  —— 4 分钟中英双语 AIGC 短视频的**口播与转写交付件**：15 段 × 中英各 1 句 = 30 句，edge-tts 逐句实测，
+  总长 **241.816 s（4:01.8，目标 240 s，偏差 +0.8%）**；音频/混音等二进制在 `workspace/cache/dragonboat/`，
+  `*.srt` / `*.vtt` 命中 `.gitignore` **不入库**；转写口径 = **按 TTS 实测时长对齐**，**未跑独立 ASR 回环**（未授权下模型）。
 
 ---
 
@@ -64,6 +98,10 @@
 | 默认隐私 | `private`（预览请求体里**总是显式**写 `privacyStatus`） |
 | 中文语速假设 | 4.5 字/秒，来源 `workspace/duanju/cost_model.py`（**本工程未实测**） |
 | 外部依赖 md5 | 见 `project_structure.md` |
+| EP02 工程 | `tubeforge/ep02_coin_paradox/`（源码）· 产物 `workspace/cache/tubeforge/ep02_coin_paradox/` |
+| EP02 成片 | `cache/tubeforge/ep02_coin_paradox/ep02_final.mp4`（550 s，H.264 + AAC；渲染件 `ep02_visuals.mp4` 无声） |
+| EP02 数学真值 | `ep02_coin_paradox/data/sim_data.json`（由 `math_verify.py` 生成，49 项断言） |
+| EP02 工具链 | venv `cache/tubeforge/venv-ep02`（numpy 2.5.5 + playwright 1.66.1）· 系统 Chrome 158 · edge-tts 复用 `cache/dragonboat/venv-tts` |
 
 ---
 
@@ -75,6 +113,7 @@
 | 工程结构与约定 / 能力边界 / 外部依赖 md5 | `project_structure.md` |
 | 频道定位与变现（**全部待用户确认**） | `channel_and_monetization.md` |
 | 决策日志 | `decisions.md` |
+| EP02 视频工程结构 / 复现命令 | `tubeforge/ep02_coin_paradox/README.md`（工程内文档，非 memory 专题档） |
 | 外部平台规则与合规（来源 + 核实日期 + 核实方式） | `platform_rules.md` |
 | 逐次事实记录载体 | `records/README.md` |
 
@@ -92,6 +131,11 @@
    EP01 **不是** tubeforge 流水线产出：它由 `cache/ep01_sequence_risk/src/` 下的独立脚本完成，本工程包本身仍是 dry-run。
 6. **EP01 上线后未核实项** —— `status.containsSyntheticMedia` 是否生效（API 不回显，以 Studio 为准）；MP4 内 `mov_text` 软字幕轨是否被 YouTube 自动导入；`categoryId=28` 映射；quota 单价；播放列表 id（Studio 手工创建，脚本未记录）。
 7. **复盘数据** —— 未取数（无 analytics 授权）。
+8. **EP02 已上传但仍为 private**（2026-12-21，用户当轮授权）：`8K1k8j5uHB4` 已传 + 封面已设 + 已入播放列表；
+   **未公开**（默认 private，须人工过 publish_kit 的 human checklist 后再改可见性）、**未取数**、**字幕待补传**（scope 待授权）。
+9. **EP02 旁白未经人耳试听** —— 只做客观检查（逐幕时长装得下、峰值 −0.50 dBFS、无重叠）；
+   TTS 引擎若换 MiniMax（EP01 用的 `speech-2.8-hd`）需重跑逐幕适配。
+10. **《龙舟》转写未经 ASR 回环** —— 转写按 TTS 实测时长对齐，未跑独立 ASR（未授权下模型）。
 
 ---
 
@@ -131,6 +175,72 @@
 - **远端口径修正**：仓库现有远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`（首个 commit 之后由用户或其 IDE 添加（推断，未确认））。
   该 URL 内含明文 PAT ⇒ ⛔ **不把 PAT 写进任何文件**；建议改用 SSH 或 credential helper（未执行，待用户决定）。
 - **未 commit / 未 push**：本轮回写后工作区有未提交改动（仅 memory 层）；未触碰代码 / 配置 / skill / 规则条文。
+
+### 2026-12-21 · EP02 视频工程建成（代码渲染 9:10 成片）＋ 四层 memory 回写
+
+- **新增**：`tubeforge/ep02_coin_paradox/`（11 幕 / 550 s / 16,500 帧 @30fps / 1920×1080，纯 HTML/CSS/SVG + Canvas 2D）；
+  数学核验脚本 49 项断言全绿；确定性渲染（唯一时钟 `__setTime(t)`）；程序化 SFX + 98 BPM 音乐床 + 127 条 cue 混音；
+  edge-tts 旁白（**本轮语速口径「逐幕自适应 +0%~+32%」已于同日第二轮作废**，见下条）；封面 1280×720 + 168×94。
+  产物全部落在 `cache/`（仓库零数据）。
+- **修正旧事实**：`memory.md` 原记「远端 `ortegahz/master` = `57fdd71`」已被 **2026-12-21 实测的 `0671835`** 超越。
+- **补记**：`tubeforge/dragonboat/`（《龙舟》中英双语短视频口播/转写交付件，241.816 s）此前不在 memory，本轮补入。
+- **未 commit / 未 push**（本工程规则：不 commit / 不 push）；产物与缓存均在 `cache/` 下，仓库工作区新增
+  `ep02_coin_paradox/`（文本源）与未跟踪的 `dragonboat/`。
+- **方法留在工程 README**（`ep02_coin_paradox/README.md`），**未**新建 skill（待用户决定是否沉淀为工程专属 skill）。
+
+### 2026-12-21 · EP02 补做：消除 11 幕死静尾段（逐幕微动效 + 运动度自检 + 重渲重混）
+
+- **缺陷定性**：目标文档要求「每 2~4 秒画面必须变化一次（NO dead static slides）」；审计发现**原 11 幕全部带死静尾段**
+  （S5 24 s · S6 27 s · S8 31 s · S9 17 s · S7 17 s · S3 15 s · S10 12 s · S11 11 s · S1 7 s · S2 5 s · S4 4.5 s）。
+- **修法**：`web/engine.js` 每幕接入**由唯一时钟 `t` 驱动的确定性微动效**（`pulse` / `lifeHalo` / `lifeRing` / `lifeSweep`
+  ＋ 全局 `NOW`），不引入 rAF / `Date.now()` / `Math.random()` ⇒ 确定性不受影响。
+- **新自检**：`scripts/check_motion.py`（按固定间隔抽帧，用 ffmpeg `psnr` 判相邻帧是否**完全相同**；PSNR = inf ⇒ 死静）
+  ＋ `--mp4` 模式可**直接检查已渲染成片**（交付前必跑）。成片级自检（`check_motion.py --mp4 cache/tubeforge/ep02_coin_paradox/ep02_visuals.mp4 --step 4`）11 幕全部 OK、无死静段：S1 17.18 / S2 20.51 / S3 19.60 / S4 22.36 / S5 19.63 / S6 20.88 / S7 22.54 / S8 21.56 / S9 19.96 / S10 20.47 / S11 20.04 dB（实时页面级 `--step 4` 同判）
+- **重渲重混**：全片重渲 16,500 帧 / 1511.1 s（25.2 min，3 分片，10.9 fps，0 条 JS 异常）⇒ `ep02_visuals.mp4` 83,441,054 B（79.57 MiB）；按 README §7 的 amix 命令重混 ⇒ `ep02_final.mp4` 96,929,459 B（92.45 MiB，550.000 s，h264 1920×1080 + aac 48 kHz stereo）；开场试片 `ep02_open.mp4` 6,470,648 B（1,050 帧 / 35.000 s）；11 张关键帧同步重出（0 条 JS 异常 / 0 条 console 错误）
+- **可复现性修复**：旧成片（11:52 产出，72,090,200 B）**早于** `web/engine.js` 最后一次改动（12:09，sha256 `0c788ddf2a01b96c6741f123ab7d12e9b030b904ab9a767d5f6e3dc84955e7a7`）⇒ 旧成片无法由仓库当前源码复现，已作废并整体重渲重混；交付前改跑**成片级**自检 `check_motion.py --mp4`
+- **混音路径修正**：`render_video.py` 的 `mux_final()` 原先把增益算成死代码（脚本路径按 unity 增益混音，音乐床 1.0 而非 0.35，与 README 所述「同一条命令」不符）⇒ 已按 1.0 / 0.85 / 0.35 显式加 `volume`，实测两条路径解码 PCM md5 相同。
+- **新增铁律**：rules.md 第十三条「画面闸门（长视频不许死静）」；四层 memory 版本日期统一 2026-12-21。
+
+### 2026-12-21 · EP02 第二轮：去「SCENE」标签 + 旁白语速统一 + 时间轴重排（用户反馈后重出片）
+
+- **用户反馈（两条）**：① 左上角的 `SCENE NN · …` 标签「一看就是 AI 生成的，好像 PPT，一点不自然」；
+  ② 「有的场景字少语速慢、有的场景台词多语速超快」，要求语速一致。
+- **去标签**：`web/engine.js` 删除 11 幕左上角场景眉标（含 S1 的 `EP02 · THE ARCADE TABLE · SCENE 01`）；
+  保留内容型标签与页脚水印。关键帧肉眼复核左上角已净空。
+- **语速统一**：口径改为**统一 wpm（每分钟词数）**而非统一 TTS rate —— rate 一致时文本疏密不同，
+  观众听到的快慢仍不一致。新版每幕迭代 rate 直到 wpm 落在目标 ±1.5 内：
+  **目标 150 wpm，实测 149.4 ~ 150.3（极差 1.0）**；旧版逐幕自适应 rate（+0% ~ +32%）对应
+  **128.8 ~ 183.0 wpm（极差 54.2）**。各幕 TTS rate = +10 / +20 / +6 / +10 / +8 / +16 / +23 / +7 / +5 / +16 / −11 %（rate 仍随文本疏密自适应，**但交付的词/分钟一致**）。
+- **时间轴重排**：每幕窗口 = 该幕旁白实测时长 + 统一间隔（2.73 s），11 幕合计精确 550 s；
+  台词多的幕自动变长、少的幕自动变紧 ⇒ 没有长段空白也没有挤压。
+  **画面 / 音效 / 旁白共用 `audio/timeline.json`**：画面按 `lt = 局部进度 × 设计时长` 播放（动画节奏不变）、
+  音效 cue 改存**幕内局部时刻**、旁白放在窗口中点。
+- **缺陷修复**：`audio/build_audio.py` 的 dB→线性换算写成 `(-3.0 - peak) / -peak`（把 dB 当线性比值），
+  因子变成**负数** ⇒ 整个音效混合**被反相且更响**（实测相关系数 −1.16）；已改为 `10 ** ((-3.0 - peak) / 20)`，
+  现音效混合峰值 **−3.00 dBFS**、与原始混音相关系数 **+1.0000**。
+- **本轮产物**：重渲 16,500 帧 / 1486.4 s（24.8 min，3 分片，11.1 fps，0 条 JS 异常）⇒ `ep02_visuals.mp4` 81,227,467 B（77.48 MiB）；混音终版 `ep02_final.mp4` 94,682,320 B（90.30 MiB，550.000 s，h264 1920×1080 + aac 48 kHz stereo，0 削波样本）；开场试片 `ep02_open.mp4` 7,197,471 B（1,050 帧 / 35.000 s）；成片级运动度自检 11/11 幕 OK（最小 PSNR 18.05 ~ 22.38 dB）；确定性 3 帧 × 2 独立会话 sha256 IDENTICAL；终版每幕语音密度 55.9% ~ 62.0%（极差 6.2 个百分点）。
+
+### 2026-12-21 · EP02 上传 YouTube（用户当轮授权）＋ 上传脚本简介生成改为「按期通用」
+
+- **授权**：用户当轮说「帮我上传吧」＋「你还要帮我添加封面」⇒ 本轮明确授权真实上传。
+- **上传**：`src/publish_youtube.py --upload --privacy private --upload-captions`（EP01 同款管线，代理 127.0.0.1:10808）；
+  `video_id = 8K1k8j5uHB4`，**private**，categoryId 28 / 15 tags / en，duration PT9M11S（成片 550.000 s）；
+  **封面 `thumbnails.set` 成功**（EP01 当年 403 只能 Studio 手工做）；已入 `Math of Money: Visual Simulations`（PLVPkNHECUS4A）。
+- **字幕先卡后通（有据）**：`captions.insert` 只接受 `youtube.force-ssl` scope，原 token 只有
+  `youtube.upload` + `youtube` ⇒ HTTP 403 insufficientScopes；已把 `youtube.force-ssl` 加进脚本 `SCOPES`，
+  用户浏览器重新授权 ⇒ 新 token 落 `~/.config/tubeforge/youtube_token_v2.json`（含三 scope），
+  重跑 `--upload --upload-captions`（幂等：只补字幕，不重传视频）⇒ **字幕已传**，回读 `('en','English')`。
+- **上传后回读**：`uploadStatus=processed`、`failureReason=None`、duration PT9M11S、definition hd、
+  categoryId 28、15 tags、lang en；播放列表内 EP01 `vCGjysGKpcQ` + EP02 `8K1k8j5uHB4` 并列。
+- **封面验证的坑**：ytimg 取回的 `maxresdefault.jpg` 对「有封面的 EP01」与「新传的 EP02」返回**同一个 1,097 B 占位图**
+  ⇒ 该路径不能用来证明封面是否生效；本次只能确认 `thumbnails.set` 未报错（EP01 当年是 403）。
+- **代码改动（上传脚本）**：简介生成器原为 **EP01 硬编码**（固定写 S&P 500 / Damodaran / Minneapolis 来源声明 +
+  「Python + Cairo」画面说明）⇒ 直接拿来传 EP02 会把假声明发出去。已改为**按期通用**：
+  publish_kit 新增可选小节 `## Chart note` / `## Visuals`；EP01 专属的 S&P 500 组要求**只在该期确实引用历史行情时生效**
+  （按 kit 文本判定），EP02 不套用 ⇒ 不会逼出假声明。
+  回归：EP01 用新代码生成的简介与历史 `publish_manifest.json` **逐字节一致**；单测 **139** 条全绿。
+- **字幕生成**：新增 `ep02_coin_paradox/scripts/build_subtitles.py`（按逐字旁白稿 + 时间轴**比例**对齐生成 105 条 cue；
+  ⚠️ 不是 ASR 对齐，本轮无 ASR 授权）⇒ 交付前建议人工抽查。
 
 ### 2026-12-17 · EP01 BGM 铺底 ＋ 上传管线落地 ＋ EP01 上线 ＋ 频道包装发布
 

@@ -1,0 +1,141 @@
+{
+ "total": 550.0,
+ "voice": "en-US-ChristopherNeural",
+ "target_wpm": 150.0,
+ "gap": 2.729,
+ "source": "scripts/build_voiceover.py",
+ "scenes": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 39.929,
+   "authored_start": 0.0,
+   "authored_end": 35.0,
+   "authored_dur": 35.0,
+   "words": 93,
+   "rate": 10,
+   "audio_s": 37.2,
+   "wpm": 150.0
+  },
+  {
+   "id": 2,
+   "start": 39.929,
+   "end": 90.586,
+   "authored_start": 35.0,
+   "authored_end": 85.0,
+   "authored_dur": 50.0,
+   "words": 120,
+   "rate": 20,
+   "audio_s": 47.928,
+   "wpm": 150.2
+  },
+  {
+   "id": 3,
+   "start": 90.586,
+   "end": 142.011,
+   "authored_start": 85.0,
+   "authored_end": 135.0,
+   "authored_dur": 50.0,
+   "words": 122,
+   "rate": 6,
+   "audio_s": 48.696,
+   "wpm": 150.3
+  },
+  {
+   "id": 4,
+   "start": 142.011,
+   "end": 192.452,
+   "authored_start": 135.0,
+   "authored_end": 200.0,
+   "authored_dur": 65.0,
+   "words": 119,
+   "rate": 10,
+   "audio_s": 47.712,
+   "wpm": 149.6
+  },
+  {
+   "id": 5,
+   "start": 192.452,
+   "end": 245.101,
+   "authored_start": 200.0,
+   "authored_end": 260.0,
+   "authored_dur": 60.0,
+   "words": 125,
+   "rate": 8,
+   "audio_s": 49.92,
+   "wpm": 150.2
+  },
+  {
+   "id": 6,
+   "start": 245.101,
+   "end": 300.054,
+   "authored_start": 260.0,
+   "authored_end": 325.0,
+   "authored_dur": 65.0,
+   "words": 130,
+   "rate": 16,
+   "audio_s": 52.224,
+   "wpm": 149.4
+  },
+  {
+   "id": 7,
+   "start": 300.054,
+   "end": 350.471,
+   "authored_start": 325.0,
+   "authored_end": 380.0,
+   "authored_dur": 55.0,
+   "words": 119,
+   "rate": 23,
+   "audio_s": 47.688,
+   "wpm": 149.7
+  },
+  {
+   "id": 8,
+   "start": 350.471,
+   "end": 415.072,
+   "authored_start": 380.0,
+   "authored_end": 440.0,
+   "authored_dur": 60.0,
+   "words": 155,
+   "rate": 7,
+   "audio_s": 61.872,
+   "wpm": 150.3
+  },
+  {
+   "id": 9,
+   "start": 415.072,
+   "end": 465.753,
+   "authored_start": 440.0,
+   "authored_end": 480.0,
+   "authored_dur": 40.0,
+   "words": 120,
+   "rate": 5,
+   "audio_s": 47.952,
+   "wpm": 150.2
+  },
+  {
+   "id": 10,
+   "start": 465.753,
+   "end": 518.906,
+   "authored_start": 480.0,
+   "authored_end": 525.0,
+   "authored_dur": 45.0,
+   "words": 126,
+   "rate": 16,
+   "audio_s": 50.424,
+   "wpm": 149.9
+  },
+  {
+   "id": 11,
+   "start": 518.906,
+   "end": 550.0,
+   "authored_start": 525.0,
+   "authored_end": 550.0,
+   "authored_dur": 25.0,
+   "words": 71,
+   "rate": -11,
+   "audio_s": 28.368,
+   "wpm": 150.2
+  }
+ ]
+}

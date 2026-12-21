@@ -75,6 +75,16 @@ EP=/abs/path/to/cache/ep01_sequence_risk
 - 密钥永不进 argv / 日志 / 仓库 / memory / 文档（七）；`.gitignore` 已屏蔽 `*client_secret*.json` / `*token*.json` / `secrets/` / `*.pem`。
 - 不 commit / push / 改 git 配置（十一）。
 
+## 4.1 简介按期定制（多期共用一个上传脚本）
+
+简介里的「如实说明」「画面工具链」两句**不要写死在脚本里**：
+
+* `publish_kit.md` 新增两个**可选**小节：`## Chart note`（该期画面与叙述不一致时如实标注）、`## Visuals`（画面工具链，如「HTML/CSS/SVG + Canvas 2D」）；
+* 缺省时脚本回落到 EP01 的原文 ⇒ **EP01 的简介输出逐字节不变**（回归验证过）；
+* EP01 专属的「必须出现 S&P 500 / Damodaran / Minneapolis 来源」这组硬要求，**只在该期确实引用历史行情数据时生效**
+  （按 kit 文本判定）⇒ 不引用历史行情的一期（纯数学模拟）不会被迫写假声明。
+* 纯数学 / 模拟类一期 ⇒ `## Chart note` 里如实说明「哪段是模拟、哪段是假设情景」，别让免责声明变成空话。
+
 ## 5. manifest 强校验（`--build-manifest` 逐条报 ok / error / warn）
 
 视频存在 ＋ 文件名 ＋ `ffprobe`（分辨率 / 时长 / 编码 / 音频轨）＋ 整文件 MD5；title ≤ 100 字符（A/B 备选只在 `title_alternatives`，**不进上传字段**）；description ≤ 5000 **字节**（前两行钩子 ＋ 章节 ＋ 数据来源 ＋ BGM 归属 ＋ 免责 / AI 披露）；章节从 `00:00` 起、≥ 3 个、升序、间隔 ≥ 10 s、末章 < 总时长；tags 去重 / 去 `#` / 合计 ≤ 500；`categoryId`（27 或 28，理由写进 manifest）；`defaultLanguage` / `defaultAudioLanguage` / `selfDeclaredMadeForKids`；封面 16:9 且 < 2 MB（超出自动压成 `thumbnail_upload.jpg`）；SRT UTF-8、无空轴 / 倒序 / 重叠；播放列表规划。
@@ -83,6 +93,7 @@ EP=/abs/path/to/cache/ep01_sequence_risk
 
 | 现象 | 原因 | 处理 |
 |:--|:--|:--|
+| `captions.insert` 报 403 `insufficient authentication scopes`（视频 / 封面 / 播放列表都正常） | `captions.insert` 只接受 `youtube.force-ssl` / `youtubepartner` scope（见 youtube.v3 discovery），而老 token 只授了 `youtube.upload` + `youtube` | 脚本 `SCOPES` 已含 `youtube.force-ssl`；**老 token 必须重新 `--auth` 一次**（浏览器点授权）拿到新 scope 的 token，再 `--upload --upload-captions`（幂等：只补字幕，不重传视频）|
 | 只读调用 `TimeoutError: timed out`（栈里 `sock.connect((host, 443))`） | httplib2 缺 `socks` ⇒ 静默直连、绕过代理 | 装 `PySocks`（已写进 `requirements-upload.txt`）；用 `channels.list(mine=True)` 只读验证 |
 | `thumbnails.set` 403 `doesn't have permissions to upload and set custom video thumbnails` | 账号未做手机号验证 | Studio 验证后重跑 `--upload`（会跳过视频，只补封面 / 播放列表）；或 Studio 手工传 |
 | `status.containsSyntheticMedia` 回读不到 | API 不回显该字段 | 以 Studio「Altered or synthetic content」开关为准；不要因为读不到就反复 update |
