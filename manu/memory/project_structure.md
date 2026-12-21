@@ -56,7 +56,7 @@ EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓
 | `outputs/` | 运行产物 / 台账 / 登记（**gitignored**） | ❌ |
 | `ep02_coin_paradox/` | **EP02 视频工程**（2026-12-21 新增）：`math_verify.py`（数学核验 + 断言 + 导出 `data/sim_data.json`）+ `web/`（`index.html` / `styles.css` / `engine.js` / `thumbnail.html`，确定性 `window.__setTime(t)`）+ `scripts/`（`render_video.py` / `render_thumb.py` / `build_voiceover.py` / `check_determinism.py` / `check_motion.py` 运动度自检（抽帧 `psnr`，`--mp4` 可查成片）/ `qa_report.py` 汇总自检）+ `audio/`（`build_audio.py` 程序化音效 + `cue_sheet.json` **幕内局部时刻** + `timeline.json` **时间轴唯一真值**）+ `voiceover/script.txt`（逐字旁白稿） | ✅（纯文本源） |
 | `ep02_coin_paradox/data/sim_data.json` | EP02 片中数字的**唯一真值**（由 `math_verify.py` 生成，49 项断言） | ❌（`data/` 被 gitignore；可重跑再生） |
-| `dragonboat/` | **《龙舟》双语短视频口播 / 转写交付件**（2026-12-21 新增，来源未提供口播稿，稿件为本次自拟）：`script_bilingual.md` / `script_bilingual.json` / `timing.json` / `TTS_TIMING.md` + 4 个 Python 脚本；30 句 edge-tts 逐句实测，总长 241.816 s | ✅（文本源；`*.srt`/`*.vtt` 不入库） |
+| `dragonboat/` | **《龙舟》双语短视频口播 / 转写交付件**（2026-12-21 新增，来源未提供口播稿，稿件为本次自拟）：`script_bilingual.md` / `script_bilingual.json` / `timing.json` / `TTS_TIMING.md` + 4 个 Python 脚本；30 句 edge-tts 逐句实测，总长 **241.864 s**（2026-12-21 commit `19fbaf6` 入库） | ✅（文本源；`*.srt`/`*.vtt` 不入库） |
 
 ## 2.1 外部工具链事实（2026-12-21 实测，本机）
 

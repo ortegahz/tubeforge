@@ -37,7 +37,7 @@
 | EP02（2026-12-21） | 11 幕 / 550 s / 16,500 帧 @30fps / 1920×1080 代码渲染成片；`math_verify.py` 49 项断言全绿；
   `ep02_visuals.mp4`（无声）+ `ep02_final.mp4`（混音终版）+ 封面 1280×720 / 168×94；旁白 edge-tts **统一 150 wpm**（149.4~150.3）；**逐幕微动效消除死静尾段**（`check_motion.py` 抽帧 `psnr` 自检，最小 18.05 dB（S1）～ 22.38 dB（S10））；产物全在 `cache/tubeforge/ep02_coin_paradox/` |
 | EP02 上传（2026-12-21，用户授权） | `video_id = 8K1k8j5uHB4`，**private 未公开**，`uploadStatus=processed`；categoryId 28 / 15 tags / en；**封面 API 已设**（ytimg 回读是占位图，只能以 Studio 为准）；已入播放列表 `Math of Money: Visual Simulations`；**字幕已传**（en）（captions.insert 需 `youtube.force-ssl` scope，已补授权） |
-| 《龙舟》（2026-12-21） | `tubeforge/dragonboat/`：4 分钟中英双语口播+转写交付件，15 段 ×2 语 = 30 句，总长 241.816 s；转写按 TTS 实测时长对齐，**未跑 ASR 回环** |
+| 《龙舟》（2026-12-21） | `tubeforge/dragonboat/`：4 分钟中英双语口播+转写交付件，15 段 ×2 语 = 30 句，总长 **241.864 s**（已入库 `19fbaf6`）；转写按 TTS 实测时长对齐，**未跑 ASR 回环** |
 
 ## 十五条铁律（速览，正文见 `rules.md`）
 
