@@ -1,0 +1,104 @@
+{
+  "title": "龙舟 Dragon Boat",
+  "kind": "bilingual_short_video_narration",
+  "duration_target_seconds": 240,
+  "provenance": "self_authored_for_this_run",
+  "provenance_note": "上游未提供原始口播稿（任务包内无正文；workspace、~/.codex/attachments、~/.codex/sessions 全量检索关键词「龙舟 / 端午 / 口播」均未命中用户原文），故本稿为本次自拟，非用户提供原文。自拟稿只使用可核验事实：端午与龙舟的公开常识（端午节 2009 年列入联合国教科文组织人类非物质文化遗产代表作名录）与本工程 tubeforge 的真实十步流水线（docs/pipeline.md 第 2 节：选题/脚本/分镜/配音/画面/合成/封面/元数据/发布/复盘）。",
+  "voices": {
+    "zh": "zh-CN-XiaoxiaoNeural",
+    "en": "en-US-AriaNeural"
+  },
+  "gap_seconds": 0.2,
+  "beats": [
+    {
+      "id": 1,
+      "scene": "开场 · 鼓声",
+      "zh": "水面上最先醒来的不是眼睛，是那面鼓。一声闷响，整条江都听见了节奏。",
+      "en": "On the water, the first thing to wake is the drum, not the eye. One strike, and the whole river hears the rhythm."
+    },
+    {
+      "id": 2,
+      "scene": "端午 · 龙舟竞渡",
+      "zh": "五月初五端午，这江上的热闹叫龙舟竞渡：一条船、一个鼓点、二十个人，一副心跳。",
+      "en": "The Dragon Boat Festival: one boat, one drumbeat, twenty paddlers sharing one heartbeat."
+    },
+    {
+      "id": 3,
+      "scene": "船与人",
+      "zh": "船身窄长，龙头昂首，龙尾上翘。船上最要紧的是鼓手、舵手和划手。",
+      "en": "A narrow hull, a dragon head at the bow, a tail at the stern. Three roles rule: drummer, helmsman, paddlers."
+    },
+    {
+      "id": 4,
+      "scene": "鼓点即节奏",
+      "zh": "鼓手是全船的节拍器：敲什么节奏，划手就跟着发力。全船只有一次心跳。",
+      "en": "The drummer is the metronome: whatever rhythm he strikes, the paddlers drive to it. One heartbeat for all."
+    },
+    {
+      "id": 5,
+      "scene": "起桨",
+      "zh": "起点不是发令枪，是那面鼓。鼓声一落，二十支桨同时入水，水面炸开白浪。",
+      "en": "The start is not a pistol, but the drum. As its beat falls, twenty paddles strike the water, white spray bursts up."
+    },
+    {
+      "id": 6,
+      "scene": "同步",
+      "zh": "难的从来不是力气，是同步。一桨落下、下一桨提起，全船像同一双手在划。",
+      "en": "The hard part was never strength, but sync: one paddle down, the next rising, the boat moving as one pair of hands."
+    },
+    {
+      "id": 7,
+      "scene": "划桨技术",
+      "zh": "划手先转身体，肩背带手，桨叶斜切水面，用力气换速度。",
+      "en": "A good paddler rotates the body first, the shoulder drives the hand, and the blade cuts the water at an angle: strength for speed."
+    },
+    {
+      "id": 8,
+      "scene": "战术与逆流",
+      "zh": "比赛有战术：前半程跟住前面的船保存体力；逆流时每一桨都要多付力气。",
+      "en": "Racing has tactics: follow the boat ahead and save strength; against the current, every stroke costs extra effort."
+    },
+    {
+      "id": 9,
+      "scene": "一鼓作气",
+      "zh": "所以比的不是谁力气更大，而是谁能在最后几十米还保持同一个节奏。",
+      "en": "So the race is not decided by strength, but by who can hold one rhythm through the final few dozen meters."
+    },
+    {
+      "id": 10,
+      "scene": "冲线",
+      "zh": "冲线那刻鼓声突然变快：鼓手知道还剩多少力气，划手知道他在替自己数秒。",
+      "en": "At the line the drum speeds up: the drummer knows how much strength is left, the paddlers know he counts for them."
+    },
+    {
+      "scene": "训练场",
+      "zh": "训练场上没有江，只有一池水，二十个人反复练同一拍。",
+      "en": "In training there is no river, only a pool: twenty people drill the same beat over and over.",
+      "id": 11
+    },
+    {
+      "id": 12,
+      "scene": "传承与今天",
+      "zh": "这套讲究传了两千多年。2009 年端午节列入联合国教科文组织人类非物质文化遗产代表作名录。",
+      "en": "Passed down for over two thousand years, in 2009 the festival joined UNESCO's intangible cultural heritage list."
+    },
+    {
+      "id": 13,
+      "scene": "AIGC 配音环节",
+      "zh": "你正在听的这段声音也是流水线做的：一句中文，一句英文，用同一把尺子量过时长。",
+      "en": "The voice you hear was also made by a pipeline: one Chinese line, one English line, each measured with the same ruler."
+    },
+    {
+      "id": 14,
+      "scene": "AIGC 十步流水线",
+      "zh": "选题、脚本、分镜、配音、画面、合成、封面、元数据、发布、复盘，十步各留痕，才敢按发布键。",
+      "en": "Topic, script, storyboard, voice, visuals, composite, cover, metadata, publish, review: ten steps, each leaving a trail."
+    },
+    {
+      "id": 15,
+      "scene": "结尾 · 互动",
+      "zh": "鼓声再起一次，江面又是一年。你想先看哪一段，留言告诉我，我把它放进下一条片子。",
+      "en": "The drum sounds once more, and the river turns another year. Tell me which part you want to see first, and I will put it in the next piece."
+    }
+  ]
+}
