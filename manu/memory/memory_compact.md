@@ -2,7 +2,7 @@
 
 > **新会话第一眼读这个。** 完整上下文在 `manu/memory/memory.md`，铁律正文在 `manu/memory/rules.md`。
 > 🔴 **要贴给别的模型 / 换模型接手 ⇒ 先给 `manu/memory/.slim_memory.md`（精简档）**。
-> **版本**：2026-12-21 · **四层 memory**（精简档 `.slim_memory.md` → 速览卡（本文件）→ 主档 `memory.md` → 铁律 `rules.md`）
+> **版本**：2026-12-22 · **四层 memory**（精简档 `.slim_memory.md` → 速览卡（本文件）→ 主档 `memory.md` → 铁律 `rules.md`）
 
 ---
 
@@ -19,6 +19,8 @@
   **左上角无场景标签**（去 PPT/AI 味）＋ **全片旁白统一 150 wpm**（极差 1.0），时间轴按旁白长度重排。
   程序化 SFX + 98 BPM 音乐床 + 127 条 cue 混音；edge-tts 旁白**全片统一 150 wpm**（极差 1.0）；产物在 `cache/` 下。
 - **每幕不许死静**（2026-12-21 补做）：11 幕接确定性微动效 + `scripts/check_motion.py`（`psnr` 自检，可直接查成片）。
+- **投资包装口径（2026-12-22 新增铁律十六）**：标题 / 封面 / 简介前两行要让普通投资者 **1 秒内**看出「这是我的钱 / 收益 / 亏损风险」；
+  已上线的一期改包装**只改元数据 + 封面，不重传视频、不动可见性**。
 
 ## 当前状态（2026-12-16 实测）
 
@@ -36,13 +38,14 @@
 | 远端 | `ortegahz` → `github.com/ortegahz/tubeforge.git`（首个 commit 之后由用户或其 IDE 添加（推断，未确认）；URL 内含明文 PAT ⇒ 不写入任何文件，建议改 SSH / credential helper）；**2026-12-21 实测远端 master = `0671835`** |
 | EP02（2026-12-21） | 11 幕 / 550 s / 16,500 帧 @30fps / 1920×1080 代码渲染成片；`math_verify.py` 49 项断言全绿；
   `ep02_visuals.mp4`（无声）+ `ep02_final.mp4`（混音终版）+ 封面 1280×720 / 168×94；旁白 edge-tts **统一 150 wpm**（149.4~150.3）；**逐幕微动效消除死静尾段**（`check_motion.py` 抽帧 `psnr` 自检，最小 18.05 dB（S1）～ 22.38 dB（S10））；产物全在 `cache/tubeforge/ep02_coin_paradox/` |
-| EP02 上传（2026-12-21，用户授权） | `video_id = 8K1k8j5uHB4`，**private 未公开**，`uploadStatus=processed`；categoryId 28 / 15 tags / en；**封面 API 已设**（ytimg 回读是占位图，只能以 Studio 为准）；已入播放列表 `Math of Money: Visual Simulations`；**字幕已传**（en）（captions.insert 需 `youtube.force-ssl` scope，已补授权） |
+| EP02 上传（2026-12-21，用户授权） | `video_id = 8K1k8j5uHB4`，上传时 private、**用户当晚自行改为 public**（2026-12-22 回读确认），`uploadStatus=processed`；categoryId 28 / en；已入播放列表 `Math of Money: Visual Simulations`；**字幕已传**（en）（captions.insert 需 `youtube.force-ssl` scope，已补授权） |
+| EP02 外包装改版（2026-12-22） | 标题 →《Why a +5% Edge Still Bankrupts Most Investors》（45 字符）；简介前两行 → 投资口径（194 / 269 字符，总 2605 B，11 章节不变）；封面加投资语境腰线（保留 `$10,000 → $52` ＋ `+5% EDGE`）；标签 15 → 16 个投资垂类；**视频未重传、可见性仍 public**；ytimg 本次能取到新封面（92,477 B） |
 | 《龙舟》（2026-12-21） | `tubeforge/dragonboat/`：4 分钟中英双语口播+转写交付件，15 段 ×2 语 = 30 句，总长 **241.864 s**（已入库 `19fbaf6`）；转写按 TTS 实测时长对齐，**未跑 ASR 回环** |
 
-## 十五条铁律（速览，正文见 `rules.md`）
+## 十六条铁律（速览，正文见 `rules.md`）
 
 授权闸门 · 花钱闸门 · 发布闸门 · 原创与合规 · 数字纪律 · 零数据（**图片 / 视频 / 音频不入库，放 `cache/`；内容提炼成 md 或留生成命令 / prompt**）· 密钥 · 事实进 memory 方法进 skill ·
-可复现 · 资源闸门 · 非破坏 · 外部 skill 只引用 · **画面闸门（不许死静尾段）** · **语速一致（全片统一 wpm）** · **去模板感（不许场景标签）**。
+可复现 · 资源闸门 · 非破坏 · 外部 skill 只引用 · **画面闸门（不许死静尾段）** · **语速一致（全片统一 wpm）** · **去模板感（不许场景标签）** · **投资包装口径（1 秒看出是我的钱；改包装只改元数据 + 封面）**。
 
 ## 关键真值
 

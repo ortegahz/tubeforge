@@ -10,6 +10,12 @@
 requirements-upload.txt；缺包时只打印指引，不 pip install）。
 
 退出码：0 成功；1 校验失败 / 拒绝执行；2 用法或环境错误（缺目录、缺依赖、缺凭证）。
+
+可见性口径（2026-12-22 补）：
+  --update-metadata-only **只发 snippet**（标题 / 简介 / 标签 / 分类），
+  不写 status.privacyStatus ⇒ 线上已公开的视频不会被改回 private；
+  更新后会回读一次线上可见性并打印 / 记进 upload_state.json。
+  新建视频仍恒为 private（--privacy 默认 private，public 不在允许集内）。
 """
 
 from __future__ import annotations
@@ -1352,18 +1358,38 @@ def assert_upload_fields_clean(manifest: dict[str, Any]) -> list[str]:
 
 
 # ── API body / quota ──────────────────────────────────────────────────────────
-def build_upload_body(manifest: dict[str, Any], privacy: str) -> dict[str, Any]:
-    body = {
-        "snippet": dict(manifest["upload"]["snippet"]),
-        "status": {
-            "privacyStatus": privacy,
-            "selfDeclaredMadeForKids": False,
-        },
+def build_upload_body(
+    manifest: dict[str, Any], privacy: str, *, include_status: bool = True
+) -> dict[str, Any]:
+    """拼 API body。
+
+    include_status=False 时**只发 snippet**：可见性（privacyStatus）保持线上原样。
+    「只更新元数据」必须走这条路径 —— 否则会把已经公开的视频改回 private。
+    """
+    body: dict[str, Any] = {"snippet": dict(manifest["upload"]["snippet"])}
+    if not include_status:
+        return body
+    body["status"] = {
+        "privacyStatus": privacy,
+        "selfDeclaredMadeForKids": False,
     }
     synthetic = manifest.get("disclosure", {}).get("contains_synthetic_media_field", {})
     if synthetic.get("supported") is True:
         body["status"]["containsSyntheticMedia"] = True
     return body
+
+
+def read_live_privacy(service: Any, video_id: str) -> str:
+    """回读线上真实可见性（只读）；读不到返回空串，不中断主流程。"""
+    try:
+        resp = service.videos().list(part="status", id=video_id).execute()
+    except Exception:
+        return ""
+    items = resp.get("items") or []
+    if not items:
+        return ""
+    status = items[0].get("status") or {}
+    return str(status.get("privacyStatus") or "")
 
 
 def estimate_quota(plan: dict[str, Any]) -> list[tuple[str, int, str]]:
@@ -1372,7 +1398,14 @@ def estimate_quota(plan: dict[str, Any]) -> list[tuple[str, int, str]]:
         rows.append(("videos.insert", QUOTA_UNITS["videos.insert"], "视频上传（可续传分块）"))
         rows.append(("videos.list", QUOTA_UNITS["videos.list"], "上传后回读校验"))
     if plan["update_metadata"]:
-        rows.append(("videos.update", QUOTA_UNITS["videos.update"], "只更新标题/简介/标签/状态"))
+        rows.append(
+            (
+                "videos.update",
+                QUOTA_UNITS["videos.update"],
+                "只更新标题/简介/标签（不写可见性）",
+            )
+        )
+        rows.append(("videos.list", QUOTA_UNITS["videos.list"], "回读线上可见性（只读）"))
     if "thumbnail" in plan["steps"]:
         rows.append(("thumbnails.set", QUOTA_UNITS["thumbnails.set"], "设自定义封面（需已验证账号）"))
     if "playlist" in plan["steps"]:
@@ -1693,10 +1726,16 @@ def cmd_upload(args: argparse.Namespace) -> int:
         print(f"视频已上传：video_id={video_id}")
     elif plan["update_metadata"]:
         video_id = state["video_id"]
-        service.videos().update(part="snippet,status", body={"id": video_id, **body}).execute()
-        state["privacy"] = args.privacy
+        # 只发 snippet：不写 status ⇒ 线上可见性保持不变（已公开不会被改回 private）
+        update_body = build_upload_body(manifest, args.privacy, include_status=False)
+        service.videos().update(part="snippet", body={"id": video_id, **update_body}).execute()
+        live_privacy = read_live_privacy(service, video_id)
+        state["privacy"] = live_privacy or state.get("privacy", "")
         touch("video")
-        print(f"元数据已更新：video_id={video_id}")
+        print(
+            f"元数据已更新：video_id={video_id}"
+            f"（可见性未改动，线上仍为 {live_privacy or '未知'}）"
+        )
 
     video_id = state.get("video_id")
     if not video_id:

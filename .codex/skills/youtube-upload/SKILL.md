@@ -57,8 +57,8 @@ EP=/abs/path/to/cache/ep01_sequence_risk
 # 2) 人工放行后上传（默认 private；resumable 断点续传）
 .venv-upload/bin/python src/publish_youtube.py --episode "$EP" --upload --privacy private
 
-# 3) 只改元数据 / 封面（不重传视频）
-.venv-upload/bin/python src/publish_youtube.py --episode "$EP" --update-metadata-only
+# 3) 只改元数据 / 封面（不重传视频、**不改动可见性**）
+.venv-upload/bin/python src/publish_youtube.py --episode "$EP" --video-name ep02_final.mp4 --upload --update-metadata-only
 
 # 4) 需要时才传外挂字幕（默认关闭）
 .venv-upload/bin/python src/publish_youtube.py --episode "$EP" --upload --upload-captions
@@ -72,6 +72,9 @@ EP=/abs/path/to/cache/ep01_sequence_risk
 - 黑名单：文件名含 `_nobgm` / `_v1` / `draft` / `tmp` 的视频一律拒绝（防误传旧版）。
 - 幂等：`upload_state.json` 记录 md5 / `video_id` / privacy / 各步骤 done / 时间戳；同 MD5 已有 `video_id` ⇒ **拒绝新建**（`--force-new-video` 才新建），但允许续跑封面 / 字幕 / 播放列表。
 - `--build-manifest` / `--dry-run` **不写** `upload_state.json`。
+- **改已上线视频的外包装（标题 / 简介 / 标签 / 封面）⇒ 只发 snippet，不动可见性、不重传视频**：
+  `--upload --update-metadata-only`（该路径不写 `status.privacyStatus`，改完回读线上可见性写进 `upload_state.json`）；
+  封面上传走 `thumbnails.set`，覆盖同一 video_id，不新建视频。
 - 密钥永不进 argv / 日志 / 仓库 / memory / 文档（七）；`.gitignore` 已屏蔽 `*client_secret*.json` / `*token*.json` / `secrets/` / `*.pem`。
 - 不 commit / push / 改 git 配置（十一）。
 
@@ -101,6 +104,8 @@ EP=/abs/path/to/cache/ep01_sequence_risk
 | 封面 / 播放列表在 Studio 手工做完后，脚本状态仍显示未完成 | `upload_state.json` 不会自动感知 | 手工完成后把对应步骤标记 done；否则再跑 `--upload` 会把视频**重复**加入播放列表 |
 | episode 目录只读（后台会话沙箱） | 只有 workdir 可写 | 用 `--manifest-out` 落到可写目录，或在主会话跑 |
 | `--episode` 报路径不存在 | EP01 在仓库外 | 用绝对路径 |
+| **只改元数据后，线上可见性被改回 private** | 旧实现把 `status.privacyStatus` 一并写回，而 `--privacy` 默认 private | 2026-12-22 起该路径**只发 snippet**（不写 status）并回读线上可见性；用 `--update-metadata-only` 即可，**不要**手写 `part="snippet,status"` |
+| 刷新 token 报 `invalid_scope: Bad Request` | 旧 token 的 scope 与脚本 `SCOPES` 不一致 | 换用带三 scope 的 `youtube_token_v2.json`（或 `export TUBEFORGE_YOUTUBE_TOKEN=~/.config/tubeforge/youtube_token_v2.json`） |
 
 ## 7. 频道包装资产（`src/generate_channel_art.py`）
 

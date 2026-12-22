@@ -545,6 +545,61 @@ class ManifestTest(unittest.TestCase):
         self.assertIs(body["status"]["containsSyntheticMedia"], True)
         self.assertEqual(body["status"]["privacyStatus"], "unlisted")
 
+    def test_update_body_omits_status_keeps_snippet(self):
+        """只更新元数据时不得带 status ⇒ 线上可见性（public）不被改回 private。"""
+        manifest, _ = self._build()
+        body = py.build_upload_body(manifest, "private", include_status=False)
+        self.assertNotIn("status", body)
+        self.assertEqual(
+            body["snippet"]["title"], manifest["upload"]["snippet"]["title"]
+        )
+        self.assertEqual(body["snippet"]["tags"], manifest["upload"]["snippet"]["tags"])
+
+    def test_default_body_still_carries_status(self):
+        manifest, _ = self._build()
+        body = py.build_upload_body(manifest, "private")
+        self.assertEqual(body["status"]["privacyStatus"], "private")
+        self.assertIs(body["status"]["selfDeclaredMadeForKids"], False)
+
+    def test_read_live_privacy_returns_status(self):
+        class _Items:
+            part = None
+            vid = None
+
+            def list(self, part=None, id=None):
+                self.part = part
+                self.vid = id
+                return self
+
+            def execute(self):
+                return {"items": [{"status": {"privacyStatus": "public"}}]}
+
+        class _Service:
+            def __init__(self):
+                self.videos_resource = _Items()
+
+            def videos(self):
+                return self.videos_resource
+
+        svc = _Service()
+        self.assertEqual(py.read_live_privacy(svc, "VID123"), "public")
+        self.assertEqual(svc.videos_resource.part, "status")
+        self.assertEqual(svc.videos_resource.vid, "VID123")
+
+    def test_read_live_privacy_failure_returns_empty(self):
+        class _Boom:
+            def list(self, **kwargs):
+                raise RuntimeError("boom")
+
+        class _Service:
+            def __init__(self):
+                self.videos_resource = _Boom()
+
+            def videos(self):
+                return self.videos_resource
+
+        self.assertEqual(py.read_live_privacy(_Service(), "VID123"), "")
+
     def test_quota_estimate(self):
         plan = py.plan_actions(None, "abc")
         total = sum(units for _, units, _ in py.estimate_quota(plan))

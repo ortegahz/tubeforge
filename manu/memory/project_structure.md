@@ -1,6 +1,6 @@
 # manu/memory/project_structure.md — 工程结构与约定（事实）
 
-> **版本**：2026-12-21 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
+> **版本**：2026-12-22 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
 > 「怎么做」在 `manu/skills/yt-video-producer/SKILL.md`；本文件**不写操作步骤**。
 
 ---
@@ -45,9 +45,9 @@ EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓
 | `manu/memory/` | 事实层（四层 + 专题档 + `records/`） | ✅ |
 | `manu/skills/` | 方法层（`REGISTRY.md` + `install_project_skills.sh` + `yt-video-producer/`） | ✅ |
 | `manu/tools/` | 工具脚本（`check_memory.py`） | ✅ |
-| `src/publish_youtube.py` | **真实上传脚本**（独立于 `tubeforge/` 包）：manifest 强校验 / `--dry-run` / `--auth` / `--upload` / `--update-metadata-only` / 幂等 / 默认 `private` | ✅ |
+| `src/publish_youtube.py` | **真实上传脚本**（独立于 `tubeforge/` 包）：manifest 强校验 / `--dry-run` / `--auth` / `--upload` / `--update-metadata-only` / 幂等 / 默认 `private`；**2026-12-22：`--update-metadata-only` 只发 snippet（不写 `status.privacyStatus`）⇒ 改元数据不动线上可见性**，并回读线上可见性写入 upload_state.json | ✅ |
 | `src/generate_channel_art.py` | 频道头像 / 横幅纯代码渲染（`--name` / `--initials` / `--tagline` / `--outdir`） | ✅ |
-| `tests/test_publish_youtube.py` | 上传脚本单测（59 条） | ✅ |
+| `tests/test_publish_youtube.py` | 上传脚本单测（63 条；2026-12-22 新增 4 条：更新不写 status / 回读可见性 / 失败兜底） | ✅ |
 | `requirements-upload.txt` | 上传依赖清单（`google-api-python-client` / `google-auth-oauthlib` / `google-auth` / `PySocks`） | ✅ |
 | `channel/` | 频道包装**文本源**：`channel_profile.md` / `MANUAL_STUDIO_STEPS.md` / `BRANDING_KIT.md` / `ASSETS.md` / `channel_branding.json`；**图片不入库**，现存 `<workspace>/cache/tubeforge/channel_art/`（占位套 + 6 套候选） | ✅ |
 | `manu/skills/youtube-upload/` | 上传方法 skill 源（2026-12-17 新增） | ✅ |

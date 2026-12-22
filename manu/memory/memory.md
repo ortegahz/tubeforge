@@ -4,7 +4,7 @@
 > **怎么用**：① 日常先读本文件；② 动手前读 `manu/memory/rules.md`；③ 单一主题跳 §3 导航表的专题档；
 > ④ 需要「怎么做」而非「做过什么」时用 `manu/skills/`。
 >
-> **版本**：2026-12-21 · **工程**：`workspace/tubeforge/`（独立 git 仓库；首个 commit `d44bd7c`；远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`，由用户或其 IDE 事后添加（推断，未确认））
+> **版本**：2026-12-22 · **工程**：`workspace/tubeforge/`（独立 git 仓库；首个 commit `d44bd7c`；远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`，由用户或其 IDE 事后添加（推断，未确认））
 
 ---
 
@@ -27,6 +27,7 @@
 | 十三 | **画面闸门** | 长视频每幕须持续有可见变化，不许死静尾段（`psnr` 自检钉住） |
 | 十四 | **语速一致** | 全片旁白统一 wpm（不许逐幕自适应），时间轴按旁白长度重排 |
 | 十五 | **去模板感** | 画面不许出现「SCENE NN · …」页眉式场景标签 |
+| 十六 | **投资包装口径** | 标题 / 封面 / 简介前两行要让普通投资者 1 秒内看出「这是我的钱 / 收益 / 亏损风险」；改包装只改元数据 + 封面，不重传、不动可见性 |
 
 ---
 
@@ -43,7 +44,7 @@
 - **验收事实（2026-12-17 实测）**：单测 **139** 条全绿（`unittest`，含上传脚本 59 条；2026-12-16 时为 80 条）；dry-run 端到端跑通（草稿态 = blocked；补齐人工确认项后 = ready_for_review）；
   单次 run 产物 13（草稿态）/ 14（补齐确认态）个文件，**零媒体、零联网**；上传脚本 `--dry-run` 22 ok / 0 error / 0 warn。
 - **memory / 专属 skill / 文档**：本轮一并落盘（见 §3 导航表）。
-- **EP02 视频工程已建成（2026-12-21）**：`tubeforge/ep02_coin_paradox/` ——《Why a Winning Coin Flip Bankrupts Almost Everyone》，
+- **EP02 视频工程已建成（2026-12-21）**：`tubeforge/ep02_coin_paradox/` ——《Why a +5% Edge Still Bankrupts Most Investors》（2026-12-22 改外包装；原标题《Why a Winning Coin Flip Bankrupts Almost Everyone》），
   **11 幕 / 550 s（9:10）/ 16,500 帧 @30fps / 1920×1080**，**全代码渲染**（纯 HTML/CSS/SVG + Canvas 2D，零外部图片视频素材）；
   产物在 `workspace/cache/tubeforge/ep02_coin_paradox/`（仓库零数据，源码只进仓库）。
   - **数学核验**：`math_verify.py` **49 项断言全绿**（2026-12-21 实测），导出 `data/sim_data.json`；**浏览器只画不算**。
@@ -60,8 +61,10 @@
   - ⚠️ **本轮踩坑并已固化**：凯利公式 `f* = p/a − q/b` 的 a/b 口径极易写反（写成「p/盈利 − q/亏损」会得 −25%）；
     正确口径是 **p/亏损比例 − q/盈利比例**（由 E[ln(1+f·g)] 导数为 0 推出），已写进脚本注释与断言。
 - **EP02 已上传 YouTube（2026-12-21，用户当轮授权「帮我上传吧」＋「帮我添加封面」）**：
-  `video_id = 8K1k8j5uHB4`，**隐私 = private**（未公开：工程铁律默认 private，人工过清单后再改）；
-  标题《Why a Winning Coin Flip Bankrupts Almost Everyone》、categoryId 28、15 个 tags、language en、
+  `video_id = 8K1k8j5uHB4`，上传时**隐私 = private**（工程铁律默认 private）；**用户当晚自行改为 public**
+  （2026-12-22 API 回读确认 privacyStatus = public、uploadStatus = processed）；
+  标题《Why a Winning Coin Flip Bankrupts Almost Everyone》（**2026-12-22 已改为**《Why a +5% Edge Still Bankrupts Most Investors》）、
+  categoryId 28、15 个 tags（**2026-12-22 改为 16 个投资垂类标签**）、language en、
   publishedAt 2026-12-21T06:52:09Z、duration PT9M11S、definition hd；
   **自定义封面 `thumbnails.set` 成功**（EP01 当年 403 只能手工做，这次 API 接受了）；
   已加入播放列表 `Math of Money: Visual Simulations`（PLVPkNHECUS4A，与 EP01 同列）。
@@ -70,6 +73,11 @@
   用户在浏览器重新授权后拿到 `~/.config/tubeforge/youtube_token_v2.json`，重跑（幂等，只补字幕）即成功。
   ⚠️ **封面只能确认「API 接受」**：ytimg 取回的 maxresdefault 对 EP01（本就有封面）与 EP02 返回**同一个占位图**，
   该路径无法独立验证；最终以 Studio 里看到的封面为准。
+- **EP02 外包装改版已上线（2026-12-22，用户授权「根据这份定位文档修改 EP02」）**：**只改元数据 + 封面，视频本体未重传**；
+  `video_id` 仍 `8K1k8j5uHB4`、`uploadStatus=processed`、duration 不变、**privacyStatus 仍 public**。
+  ① 标题 →《Why a +5% Edge Still Bankrupts Most Investors》（45 字符）；② 简介前两行 → 投资口径（L1 194 字符 / L2 269 字符，简介总 2605 B、11 章节不变）；
+  ③ 封面 → 底部加投资语境腰线（保留 `$10,000 → $52` 与 `+5% EDGE` 徽章）；④ 标签 15 个谜题向 → 16 个投资垂类。
+  上线后 API 回读已确认四项全部生效；ytimg `maxresdefault` 本次**能取到新封面**（92,477 B），不再返回占位图。
 - **《龙舟》双语短视频交付件已入库未提交（2026-12-21 新增，此前未进 memory）**：`tubeforge/dragonboat/`
   —— 4 分钟中英双语 AIGC 短视频的**口播与转写交付件**：15 段 × 中英各 1 句 = 30 句，edge-tts 逐句实测，
   总长 **241.864 s（4:01.9，目标 240 s，偏差 +0.8%）**；音频/混音等二进制在 `workspace/cache/dragonboat/`，
@@ -131,8 +139,9 @@
    EP01 **不是** tubeforge 流水线产出：它由 `cache/ep01_sequence_risk/src/` 下的独立脚本完成，本工程包本身仍是 dry-run。
 6. **EP01 上线后未核实项** —— `status.containsSyntheticMedia` 是否生效（API 不回显，以 Studio 为准）；MP4 内 `mov_text` 软字幕轨是否被 YouTube 自动导入；`categoryId=28` 映射；quota 单价；播放列表 id（Studio 手工创建，脚本未记录）。
 7. **复盘数据** —— 未取数（无 analytics 授权）。
-8. **EP02 已上传但仍为 private**（2026-12-21，用户当轮授权）：`8K1k8j5uHB4` 已传 + 封面已设 + 已入播放列表；
-   **未公开**（默认 private，须人工过 publish_kit 的 human checklist 后再改可见性）、**未取数**、**字幕待补传**（scope 待授权）。
+8. **EP02 展示数据未取**（2026-12-22）：`8K1k8j5uHB4` 已上传并由用户于 2026-12-21 晚**自行公开**；
+   2026-12-22 按频道定位分析完成外包装改版（标题 / 简介前两行 / 标签 / 封面，**视频未重传**）。
+   **无 analytics 授权 ⇒ 展示次数取不到**；用户定的下一步是 2026-12-23~24 看展示次数，必要时在**原视频上**继续微调外包装。
 9. **EP02 旁白未经人耳试听** —— 只做客观检查（逐幕时长装得下、峰值 −0.50 dBFS、无重叠）；
    TTS 引擎若换 MiniMax（EP01 用的 `speech-2.8-hd`）需重跑逐幕适配。
 10. **《龙舟》转写未经 ASR 回环** —— 转写按 TTS 实测时长对齐，未跑独立 ASR（未授权下模型）。
@@ -254,3 +263,32 @@
 - **方法**：`manu/skills/youtube-upload/SKILL.md`（2026-12-17 新增并双部署）；事实明细见 `records/20261217.md`。
 - **已 commit（2026-12-17 用户授权）**：`4a6304a`（memory 层 ＋ `src/` `channel/` `tests/` `manu/skills/youtube-upload/` ＋ `.gitignore` / `check_memory.py` 闸门）＋ `57fdd71`（回写 commit 状态）；未触碰 `ultralytics/` `qlib/` `duanju/` 及其它 skill。
 - **已 push（2026-12-17 11:26:03）**：本仓库 reflog 记 `refs/remotes/ortegahz/master` `update by push`；13:2x 只读 `git ls-remote --heads ortegahz master` 复核 ⇒ 远端 master = `57fdd71`（与本地 HEAD 一致，ahead 0）。**推送执行者未确认**（Agent 侧规则仍为「不 push」，本次推送非本轮 Agent 发起）。
+
+### 2026-12-22 · EP02 外包装改版（投资垂类）＋ 上传脚本「只改元数据不碰可见性」
+
+- **触发**：用户给了一份频道定位分析文档（2026-12-22）：EP02 的数学内核（方差拖累 / 凯利仓位 / 亏损不对称 /
+  1x vs 3x ETF 压力测试）**不需要改**；要改的是「外包装」——它从**谜题包装**滑向了**概率谜题**，
+  标签要拉回「钱 / 收益 / 风险 / 投资」垂类。文档同时明确：EP02 **不删别重传**，48~72 h 后（12/23~24）再看展示次数，
+  若仍低再在**原视频上**微调外包装；每期发前做「10 秒检查」（标题 + 封面能否让普通投资者 1 秒内看出「这讲的是我的钱」）。
+- **改了哪三处（线上 API 回读已确认）**：
+  ① **标题**：`Why a Winning Coin Flip Bankrupts Almost Everyone` → **`Why a +5% Edge Still Bankrupts Most Investors`**（45 字符；
+  关键词落在 Investors / +5% Edge，封面 `+5% EDGE` 徽章呼应；文档另两个标题留作 A/B 备选，写在 publish_kit 的 `title_alternatives`，不进上传字段）；
+  ② **简介前两行**：从「抛硬币」改成投资口径 —— L1（194 字符）= 波动率损耗吃掉正期望 + `$10,000 → $51.54` + 复利；
+  L2（269 字符）= 组合里的波动率损耗 / 凯利仓位 / 职业选手半仓 / 3x 每日杠杆 ETF 把震荡磨成 99.1% 亏损（明写「stated hypothetical stress test」）；
+  简介总 **2605 B**（≤5000）、**11 个章节不变**、来源段 / AI 披露 / BGM 归属 / 免责声明原样保留；
+  ③ **封面**：底部空白区加**投资语境腰线** —— 绿字 `VOLATILITY DRAG · COMPOUND RETURNS · POSITION SIZING` ＋
+  白/琥珀字 `A WINNING STRATEGY STILL WIPES OUT YOUR CAPITAL`；**保留 `$10,000 → $52` 数字对比、金币、`+5% EDGE` 徽章**；
+  ④ **标签**：15 个谜题向（含 `coin flip paradox` / `volatility tax`）→ **16 个投资垂类**
+  （investing / investment strategy / portfolio returns / compound returns / volatility drag / expected return / kelly criterion /
+  position sizing / risk of ruin / drawdown / leveraged etf / volatility / portfolio allocation / risk management / geometric mean / compound interest）。
+- **视频本体未重传**：只调 `videos.update`（snippet）＋ `thumbnails.set`；`video_id` 不变、`uploadStatus=processed`、duration 不变。
+- **可见性未动**：线上 privacyStatus 仍 **public**（用户 2026-12-21 晚自行公开）。
+- **代码改动（上传脚本）**：`--update-metadata-only` 原本会把 `status.privacyStatus` 一并写回，而 `--privacy` 默认 `private`
+  ⇒ **会把已 public 的 EP02 悄悄改回 private**（本轮实测前先修掉的坑）。已改为：更新路径**只发 snippet**（不写 status），
+  更新后**回读线上可见性**并写进 upload_state.json（新增 `read_live_privacy()`）；单测 **139 → 143** 条全绿；
+  `ruff check` 输出与 HEAD 基线**逐条一致**（10 条历史告警未新增）。
+- **本轮踩坑**：默认 token `~/.config/tubeforge/youtube_token.json` 刷新报 `invalid_scope: Bad Request` ⇒ 必须用带三 scope 的
+  `youtube_token_v2.json`（或用 `TUBEFORGE_YOUTUBE_TOKEN` 指向它）。
+- **与文档的时间差**：文档建议「等 48~72 h 看完展示次数再微调」，本轮按用户**当轮指令**先把三处外包装改完
+  （元数据 / 封面改动零重传、可逆、可再微调）；**展示数据本轮取不到**（无 analytics 授权）。
+- **待办（2026-12-23~24）**：看展示次数；仍低就在**原视频上**继续微调外包装（备选标题已在 publish_kit 的 A/B 列表里）。
