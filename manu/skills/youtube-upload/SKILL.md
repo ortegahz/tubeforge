@@ -68,6 +68,9 @@ EP=/abs/path/to/cache/ep01_sequence_risk
 
 ## 4. 硬约束（对应 `rules.md` 条目号）
 
+- **上传前须先过成片多 agent 审核闸门**（`yt-video-producer` §6.1 ＋ `references/multi-agent-review.md`）：
+  `MiniMax-M4` / `MiniMax-M3.1-Flash` / `DeepSeek-Flash` 三方独立审同一份交付件，主 M4 综合裁定；
+  **三方全 PASS 且无阻断项才放行**；任一方 FAIL ⇒ 修完 ＋ 块级重渲后**第二轮复审**。
 - 默认 `privacyStatus=private`，只接受 `private|unlisted`，**禁止默认 public**（三）。
 - 黑名单：文件名含 `_nobgm` / `_v1` / `draft` / `tmp` 的视频一律拒绝（防误传旧版）。
 - 幂等：`upload_state.json` 记录 md5 / `video_id` / privacy / 各步骤 done / 时间戳；同 MD5 已有 `video_id` ⇒ **拒绝新建**（`--force-new-video` 才新建），但允许续跑封面 / 字幕 / 播放列表。

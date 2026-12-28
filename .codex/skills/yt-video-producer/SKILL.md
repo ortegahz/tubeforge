@@ -152,6 +152,22 @@ warning（不拦发布，但必须人工看）：`chapters_too_few` / `chapter_t
 
 ---
 
+## 6.1 成片多 agent 审核闸门（上传前必过）
+
+成片（长视频 ＋ Short ＋ 封面 ＋ 字幕 ＋ 发布包）出完、**真正上传之前**，要过一遍多 agent 独立审核：
+三个不同模型各审一遍**同一份交付件**（`MiniMax-M4` / `MiniMax-M3.1-Flash` / `DeepSeek-Flash`），
+主会话（`MiniMax-M4`）综合三方结论做**最终裁定**，**三方全 PASS 且无阻断项才放行上传**。
+
+- 任务书模板、审核范围 A~H、派发与资源闸门、跑偏处置、返工与复审：见 `references/multi-agent-review.md`。
+- 审核员**只读**：唯一可写目录 `cache/<ep>/review/<审核员模型名>/`；禁止 delegate / 联网 / 付费 / 任何 `--upload`；
+  禁止跑会写仓库或重活的脚本（`qa_report.py` / `render_video.py` / `mux_final.py` / `build_*.py`）。
+- 画面目检必须**真的看图**（每幕 ≥1 帧 ＋ 首帧 ＋ 末帧 ＋ 幕间边界，≥12 帧），抽帧点要落在 cue 淡入之后。
+- 任一方 FAIL ⇒ 修阻断项 → **块级重渲**（`scripts/render_chunks.sh`）→ 重新拼接 / 混音 / 机检 → **第二轮三方复审**
+  （复审必须自己重新验证修掉的那一处）。
+- 建议项 / 未验证项记进 `manu/memory/records/<YYYYMMDD>.md`，不阻塞上传，但**必须写进汇报**。
+
+---
+
 ## 7. 外部 skill 路由（只引用，不复制、不修改）
 
 | 什么时候 | 用哪个 | 注意 |
@@ -230,3 +246,4 @@ git status --porcelain | head -20
 - 缺能力（真实后端 / 上传 / 分析）⇒ **记录 ＋ 上报**，不自行实现、不自行授权。
 - 频道定位 / 变现路径 / 预算 / 单价 ⇒ **用户决定**；Agent 不替用户编造。
 - 详见 `references/prompt-templates.md`（提示词结构）与 `references/pitfalls.md`（失败模式）。
+- 上传前的多 agent 审核闸门见 §6.1 与 `references/multi-agent-review.md`。
