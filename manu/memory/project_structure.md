@@ -1,6 +1,6 @@
 # manu/memory/project_structure.md — 工程结构与约定（事实）
 
-> **版本**：2026-12-22 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
+> **版本**：2026-12-28 · 本文件是**事实层**：结构、约定、能力边界、外部依赖 md5。
 > 「怎么做」在 `manu/skills/yt-video-producer/SKILL.md`；本文件**不写操作步骤**。
 
 ---
@@ -57,6 +57,10 @@ EP01 的制作管线与产物在 `cache/ep01_sequence_risk/`（**不属于本仓
 | `ep02_coin_paradox/` | **EP02 视频工程**（2026-12-21 新增）：`math_verify.py`（数学核验 + 断言 + 导出 `data/sim_data.json`）+ `web/`（`index.html` / `styles.css` / `engine.js` / `thumbnail.html`，确定性 `window.__setTime(t)`）+ `scripts/`（`render_video.py` / `render_thumb.py` / `build_voiceover.py` / `check_determinism.py` / `check_motion.py` 运动度自检（抽帧 `psnr`，`--mp4` 可查成片）/ `qa_report.py` 汇总自检）+ `audio/`（`build_audio.py` 程序化音效 + `cue_sheet.json` **幕内局部时刻** + `timeline.json` **时间轴唯一真值**）+ `voiceover/script.txt`（逐字旁白稿） | ✅（纯文本源） |
 | `ep02_coin_paradox/data/sim_data.json` | EP02 片中数字的**唯一真值**（由 `math_verify.py` 生成，49 项断言） | ❌（`data/` 被 gitignore；可重跑再生） |
 | `dragonboat/` | **《龙舟》双语短视频口播 / 转写交付件**（2026-12-21 新增，来源未提供口播稿，稿件为本次自拟）：`script_bilingual.md` / `script_bilingual.json` / `timing.json` / `TTS_TIMING.md` + 4 个 Python 脚本；30 句 edge-tts 逐句实测，总长 **241.864 s**（2026-12-21 commit `19fbaf6` 入库） | ✅（文本源；`*.srt`/`*.vtt` 不入库） |
+| `ep03_shannons_demon/` | **EP03 视频工程**（2026-12-25 新增，2026-12-28 整片重渲后上线）：`README.md` / `script_ep03.md` / `short_script_ep03.txt` / `metadata_ep03.md` / `qa_report.md` + `src/sim.py`（数学核验 + 25 项断言 + 导出 `data/metrics.json`）+ `web/`（`index.html` / `kit.js` / `engine.js` / `short.*` / `thumbnail.*`，确定性 `window.__setTime(t)`）+ `scripts/`（`render_video.py` / **`render_chunks.sh` 分块可续渲** / `render_thumb.py` / `build_voiceover.py` / `build_subtitles.py` / `build_metadata.py` / `check_determinism.py` / `check_motion.py` / `check_numbers.py` 零手填数字闸门 / `mux_final.py` / `qa_report.py`）+ `audio/`（`build_audio.py` + `timeline.json` 时间轴唯一真值 + `words.json` / `cue_sheet.json` / `short_*`） | ✅（纯文本源） |
+| `ep03_shannons_demon/data/metrics.json` | EP03 片中数字的**唯一真值**（由 `src/sim.py` 生成，25 项断言） | ❌（`data/` 被 gitignore；可重跑再生） |
+| `ep03_shannons_demon/data/script_numbers.json` | **手写源**：口播 / 画面每个数字 → `metrics.json` 字段 + 取整口径的契约，`scripts/check_numbers.py` 逐条核验（65 项） | ✅ **必须入库**（2026-12-28 `git add -f` 跟踪；⚠️ `data/` 整目录被 `.gitignore` 忽略，会**静默漏掉这个手写源**） |
+| `manu/skills/yt-video-producer/references/multi-agent-review.md` | **上传前多 agent 审核闸门 SOP**（2026-12-28 新增）：三方独立审 ＋ 主 M4 裁定 ＋ 返工复审；`SKILL.md` §6.1 与 `youtube-upload` §4 引用 | ✅ |
 
 ## 2.1 外部工具链事实（2026-12-21 实测，本机）
 

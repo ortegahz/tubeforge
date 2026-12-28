@@ -4,7 +4,7 @@
 > **怎么用**：① 日常先读本文件；② 动手前读 `manu/memory/rules.md`；③ 单一主题跳 §3 导航表的专题档；
 > ④ 需要「怎么做」而非「做过什么」时用 `manu/skills/`。
 >
-> **版本**：2026-12-22 · **工程**：`workspace/tubeforge/`（独立 git 仓库；首个 commit `d44bd7c`；远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`，由用户或其 IDE 事后添加（推断，未确认））
+> **版本**：2026-12-28 · **工程**：`workspace/tubeforge/`（独立 git 仓库；首个 commit `d44bd7c`；远端 `ortegahz` → `github.com/ortegahz/tubeforge.git`，由用户或其 IDE 事后添加（推断，未确认））
 
 ---
 
@@ -31,7 +31,7 @@
 
 ---
 
-## 1. 当前状态快照（2026-12-21）
+## 1. 当前状态快照（2026-12-28）
 
 - **工程已建**：`workspace/tubeforge/`，独立 git 仓库（`git init`，**已有首个 commit `d44bd7c`；已有远端** `ortegahz` → `github.com/ortegahz/tubeforge.git`，首个 commit 之后由用户或其 IDE 添加（推断，未确认））。
 - **EP01 已制作（2026-12-16，2026-12-17 起成片为含 BGM 版）**：成片 / 封面 / 字幕 / 发布包在 `cache/ep01_sequence_risk/`（**不在本仓库内**），制作管线在 `cache/ep01_sequence_risk/src/`；明细见 §5 活章与 `records/20261216.md`。
@@ -82,6 +82,22 @@
   —— 4 分钟中英双语 AIGC 短视频的**口播与转写交付件**：15 段 × 中英各 1 句 = 30 句，edge-tts 逐句实测，
   总长 **241.864 s（4:01.9，目标 240 s，偏差 +0.8%）**；音频/混音等二进制在 `workspace/cache/dragonboat/`，
   `*.srt` / `*.vtt` 命中 `.gitignore` **不入库**；转写口径 = **按 TTS 实测时长对齐**，**未跑独立 ASR 回环**（未授权下模型）。
+- **EP03 视频工程已建成并上线（2026-12-28；用户当轮授权「审核通过后自动上传 + 设封面 + 公开」）**：`tubeforge/ep03_shannons_demon/`
+  ——《How Two 0% Return Investments Turn $10,000 Into $105,451》（Shannon's Demon；**2026-12-22 记录的「EP03 题材待定」作废**），
+  **8 幕 / 458.648 s（7:38.65）/ 13,759 帧 @30fps / 1920×1080** ＋ **竖屏 Short 38.948 s / 1080×1920**，
+  全代码渲染（纯 HTML/CSS + Canvas 2D，零外部素材，唯一时钟 `window.__setTime`）；产物在 `cache/tubeforge/ep03_shannons_demon/`（仓库零数据）。
+  - **数学核验**：`src/sim.py` **25 项断言全绿**（seed 20261225，1,000 条路径，导出 `data/metrics.json`）；`scripts/check_numbers.py` **65 项全过**（口播 53 / 画面 10）。
+  - **旁白 / 音频**：edge-tts `en-US-ChristopherNeural` **全片统一 150 wpm**（149.79~150.64，极差 0.9）；程序化 SFX ＋ EP01 已核验的 CC0 音乐床；
+    成片 **−14.3 LUFS / TP −2.0 dBFS / 音视频时长差 0.015 s**。
+  - **封面 / 字幕 / 运动度**：`output/thumbnail_ep03.png` 1280×720 / 521,134 B（右下角 240×120 留空，max luma 39.6）；`subtitles.srt` 121 cue（末条 455.898 s）；
+    `scripts/check_motion.py` 8 幕无死静段（最小 PSNR 16.89 dB @S7）。
+  - **机检**：`scripts/qa_report.py` **33/33 通过**（含 `publish_youtube.py --dry-run` 0 ERROR）。
+  - **两轮三方审核**（用户当轮要求：MiniMax-M4 / MiniMax-M3.1-Flash / DeepSeek-Flash 各审一遍，主 M4 综合）：
+    第一轮 DeepSeek-Flash 判 **FAIL**（唯一阻断项 = S4 尾段 t=195.1~198.7 s 红字「SWINGS EAT YOU」与绿胶囊「×10.5 IN 40 ROUNDS」重叠）；
+    修复并重渲后**第二轮三方全 PASS**、无阻断项。
+  - **上传**：`video_id = i1y8g9UnqAg`，**privacyStatus = public**、categoryId 28、en、16 tags、简介 1,976 字符（8 章节 / 来源 / CC0 署名 / AI 披露 / 免责声明）；
+    **封面 `thumbnails.set` 成功**；已入播放列表 `Math of Money: Visual Simulations`（PLVPkNHECUS4A）；**字幕 en 已传**（`captions.list` 回读 status = serving）；
+    上传后回读 `uploadStatus = uploaded`（processed 待确认）。**花费 0**（YouTube 上传不收费；无 `outputs/ledger`）。
 
 ---
 
@@ -145,6 +161,15 @@
 9. **EP02 旁白未经人耳试听** —— 只做客观检查（逐幕时长装得下、峰值 −0.50 dBFS、无重叠）；
    TTS 引擎若换 MiniMax（EP01 用的 `speech-2.8-hd`）需重跑逐幕适配。
 10. **《龙舟》转写未经 ASR 回环** —— 转写按 TTS 实测时长对齐，未跑独立 ASR（未授权下模型）。
+11. **EP03 上线后未核实项（2026-12-28）** —— ① `uploadStatus` 是否已由 `uploaded` 转 `processed`；
+    ② `status.containsSyntheticMedia` 已随 `videos.insert` 写入，但本地 discovery 注明该字段**只在写响应回显、`videos.list` 不返回**
+    ⇒ API 侧无法回读，以 Studio 为准（与 EP01 同一条未核实项）；③ **旁白未人耳试听**（只做客观检查）；
+    ④ 审核建议项**未修**（不阻断）：S5 开头约 5.6 s 正文区近空（只有标题 + 页脚）、S6 胶囊「TOP 10% > $1.69M」比 p90 = 1,687,215 高 0.17%
+    （`money()` 两位小数取整所致，口播「clears one point seven million」是 `nearest_100000` 口径）、`publish_kit.md` 的 AI disclosure 行引号未闭合、
+    dry-run 唯一 warn = `PRODUCTION_LOG.md` 缺失、categoryId 28 为离线推定（未用 `videoCategories.list` 核实）。
+12. **三方审核机制已写进 skill（2026-12-28，用户要求）** —— 「MiniMax-M4 / MiniMax-M3.1-Flash / DeepSeek-Flash 分别审 ＋ 主 M4 综合裁定，
+    三方全 PASS 且无阻断项才放行上传」已落成**方法层**：`manu/skills/yt-video-producer/SKILL.md` §6.1 ＋ 新增 `references/multi-agent-review.md`，
+    `youtube-upload` §4 与 `REGISTRY.md` 路由表已引用，双部署 md5 全绿。**铁律未改**（用户只要求写进 skill）；是否升级为铁律条目仍**待用户确认**。
 
 ---
 
@@ -292,3 +317,31 @@
 - **与文档的时间差**：文档建议「等 48~72 h 看完展示次数再微调」，本轮按用户**当轮指令**先把三处外包装改完
   （元数据 / 封面改动零重传、可逆、可再微调）；**展示数据本轮取不到**（无 analytics 授权）。
 - **待办（2026-12-23~24）**：看展示次数；仍低就在**原视频上**继续微调外包装（备选标题已在 publish_kit 的 A/B 列表里）。
+
+### 2026-12-28 · EP03 建成（整片重渲）＋ 两轮三方审核 ＋ 上传公开
+
+- **起点**：2026-12-25 的 EP03 长视频渲染**崩在半路** —— 3 个 worker 在 10500/13759 帧抛 Playwright `TargetClosedError`，
+  `ep03_visuals.concat.txt` 为 0 B ⇒ ffmpeg concat 退出码 183；只留下 3 个残缺分片（合计 10,909 帧 / 363.63 s，缺 2,850 帧 ≈ 95 s）。
+  **崩溃根因未定性**（日志只见 TargetClosedError，疑似内存 / 浏览器被杀）。**旧分片已作废**并移入 `cache/tubeforge/ep03_shannons_demon/stale_20261225/`。
+- **关键发现：旧分片与当前源码不一致** —— `web/engine.js`（mtime 17:51）与 `data/metrics.json`（17:42）**晚于**渲染开始时刻（按日志帧率反推 ≈17:41）
+  ⇒ 12-25 的分片是**旧版画面**（首帧无标题 / 无曲线，与 README「第 1 帧就在画三条曲线 + 计数器」不符）。
+  实测：首帧与当前源码 PSNR 仅 **21.8 dB**，而中段帧 39~45 dB ⇒ **决定整片重渲，不复用旧分片**。
+- **分块可续渲（新增 `scripts/render_chunks.sh`）**：8 块 × 1720 帧、3 worker、块级续渲（已完成的块按帧数跳过）＋ 30 s 内存看门狗（地板 2200 MB）；
+  整片 **13,759 帧 / 0 条 JS 异常 / 0 条 console 错误**；实测渲染期间最低 available **2,560 MB**（起渲 4,394 MB），整片约 32 min。
+  渲染日志 `cache/.../logs/render_full.log`（12-25 崩溃日志改名 `render_full_20261225_crashed.log`）；分块产物在 `cache/.../chunks/`。
+- **`scripts/mux_final.py` 缺陷已修** —— WAV 侧 TP −1.5 dBFS，但 **AAC 编码后成片 TP 抬到 −1.4** ⇒ 脚本自检判 FAIL。
+  改为「成片真峰值不达标时自动把 alimiter 上限每次降 0.5 dB 重做 3)~5)」（本片最终 limit **−3.0 dBFS** ⇒ TP **−2.0 dBFS**、I −14.3 LUFS）。
+- **审核发现的阻断项已修** —— S4（THE ALLOCATION CURVE）尾段 t=195.1~198.7 s 红字「SWINGS EAT YOU」与绿胶囊「×10.5 IN 40 ROUNDS」重叠；
+  根因 `web/engine.js` 两条失效区红字 `m.y0 + 40` 与胶囊同 y ⇒ 改为 `m.y0 + 150`（左「NOTHING TO HARVEST」同步下移保持对称）；
+  **重渲 chunk_03（帧 5160–6880）＋ 重新拼接 ＋ 重新混音封装**；`stills_qa/` 补 `qa_04_t196.50.png`（29 → 30 张）。
+- **三方审核机制落地情况**（用户当轮要求 M4 / M3.1-Flash / DeepSeek-Flash 分别审、主 M4 综合）：
+  DeepSeek-Flash 与 MiniMax-M3.1-Flash 子代理正常；**M4 子代理三次派发全部跑偏**（去勘察本工作区其它工程，结论作废）
+  ⇒ **M4 审核改由主会话（MiniMax-M4）执行**，并已按同一份任务书独立复核（自抽 10 帧目检 + 独立 ffprobe / ebur128 + 数字对账）。
+  第二轮结论：**三方全 PASS，无阻断项**；审核抽帧留在 `cache/.../review/{DeepSeek-Flash,DeepSeek-Flash-round2,MiniMax-M3.1-Flash,main_m4}/`。
+- **上传（用户当轮授权）**：`video_id = i1y8g9UnqAg`、public、封面已设、已入播放列表 PLVPkNHECUS4A、字幕 en 已传；
+  用带 `youtube.force-ssl` 的 `~/.config/tubeforge/youtube_token_v2.json`（默认 token 无该 scope，传字幕会 403）。上传后 API 回读已确认四项全部生效。
+- **方法层落地（用户当轮要求）**：多 agent 审核机制写进 `manu/skills/yt-video-producer/`（`SKILL.md` §6.1 ＋ 新增 `references/multi-agent-review.md`），
+  `youtube-upload` §4 与 `REGISTRY.md` 路由表引用；`bash manu/skills/install_project_skills.sh` 双部署 md5 全绿（repo 级 `.codex/skills/` ＋ `~/.codex/skills/`）。
+- **入库时发现的坑**：`.gitignore` 的 `data/` **整目录**忽略会**静默漏掉 `ep03_shannons_demon/data/script_numbers.json`**
+  （手写源 = 零手填数字闸门的契约，`check_numbers.py` 的 65 项核验全靠它）；`data/metrics.json` 是 `sim.py` 产物、可重跑再生 ⇒ 保持不入库。
+  已把 `script_numbers.json` **force-add 跟踪**（详见 `project_structure.md`）。

@@ -2,7 +2,7 @@
 
 > **新会话第一眼读这个。** 完整上下文在 `manu/memory/memory.md`，铁律正文在 `manu/memory/rules.md`。
 > 🔴 **要贴给别的模型 / 换模型接手 ⇒ 先给 `manu/memory/.slim_memory.md`（精简档）**。
-> **版本**：2026-12-22 · **四层 memory**（精简档 `.slim_memory.md` → 速览卡（本文件）→ 主档 `memory.md` → 铁律 `rules.md`）
+> **版本**：2026-12-28 · **四层 memory**（精简档 `.slim_memory.md` → 速览卡（本文件）→ 主档 `memory.md` → 铁律 `rules.md`）
 
 ---
 
@@ -21,6 +21,10 @@
 - **每幕不许死静**（2026-12-21 补做）：11 幕接确定性微动效 + `scripts/check_motion.py`（`psnr` 自检，可直接查成片）。
 - **投资包装口径（2026-12-22 新增铁律十六）**：标题 / 封面 / 简介前两行要让普通投资者 **1 秒内**看出「这是我的钱 / 收益 / 亏损风险」；
   已上线的一期改包装**只改元数据 + 封面，不重传视频、不动可见性**。
+- **EP03 已建成并上线（2026-12-28）**：`tubeforge/ep03_shannons_demon/` ——《How Two 0% Return Investments Turn $10,000 Into $105,451》
+  （Shannon's Demon），**8 幕 / 458.648 s / 13,759 帧 @30fps / 1920×1080** ＋ Short 38.948 s；全代码渲染、零外部素材；
+  `sim.py` 25 项断言全绿、`check_numbers.py` 65 项全过、qa_report **33/33**；成片 **−14.3 LUFS / TP −2.0 dBFS**；
+  **两轮三方审核**（M4 / M3.1-Flash / DeepSeek-Flash）后**三方全 PASS**；`video_id = i1y8g9UnqAg`、**public**、封面 / 播放列表 / 字幕均已设。
 
 ## 当前状态（2026-12-16 实测）
 
@@ -41,6 +45,9 @@
 | EP02 上传（2026-12-21，用户授权） | `video_id = 8K1k8j5uHB4`，上传时 private、**用户当晚自行改为 public**（2026-12-22 回读确认），`uploadStatus=processed`；categoryId 28 / en；已入播放列表 `Math of Money: Visual Simulations`；**字幕已传**（en）（captions.insert 需 `youtube.force-ssl` scope，已补授权） |
 | EP02 外包装改版（2026-12-22） | 标题 →《Why a +5% Edge Still Bankrupts Most Investors》（45 字符）；简介前两行 → 投资口径（194 / 269 字符，总 2605 B，11 章节不变）；封面加投资语境腰线（保留 `$10,000 → $52` ＋ `+5% EDGE`）；标签 15 → 16 个投资垂类；**视频未重传、可见性仍 public**；ytimg 本次能取到新封面（92,477 B） |
 | 《龙舟》（2026-12-21） | `tubeforge/dragonboat/`：4 分钟中英双语口播+转写交付件，15 段 ×2 语 = 30 句，总长 **241.864 s**（已入库 `19fbaf6`）；转写按 TTS 实测时长对齐，**未跑 ASR 回环** |
+| EP03（2026-12-28） | 8 幕 / 458.648 s / 13,759 帧 @30fps / 1920×1080 ＋ Short 38.948 s / 1080×1920；`sim.py` 25 断言全绿（seed 20261225 / 1,000 路径）、`check_numbers.py` 65 项全过；旁白 edge-tts 统一 150 wpm（极差 0.9）；成片 −14.3 LUFS / TP −2.0 dBFS / 音视频差 0.015 s；字幕 121 cue；封面 1280×720 / 521,134 B（右下留空）；`qa_report.py` **33/33**；产物全在 `cache/tubeforge/ep03_shannons_demon/` |
+| EP03 审核（2026-12-28） | 两轮三方审核（DeepSeek-Flash / MiniMax-M3.1-Flash / MiniMax-M4）：第一轮 DeepSeek-Flash **FAIL**（S4 尾段红字与绿胶囊重叠）⇒ 修 `web/engine.js`（红字 `m.y0+40` → `m.y0+150`）＋ 重渲 chunk_03 ⇒ 第二轮**三方全 PASS**；**M4 子代理三次派发跑偏 ⇒ M4 审核由主会话执行** |
+| EP03 上传（2026-12-28，用户当轮授权） | `video_id = i1y8g9UnqAg`，**privacyStatus = public**、categoryId 28、en、16 tags；封面 `thumbnails.set` 成功；已入播放列表 `Math of Money: Visual Simulations`（PLVPkNHECUS4A）；字幕 en 已传（status = serving）；上传后回读 `uploadStatus = uploaded`（processed 待确认）；花费 0 |
 
 ## 十六条铁律（速览，正文见 `rules.md`）
 
@@ -68,3 +75,5 @@
 ## 未决
 
 受众细分 / 语言 / 变现路径 / 预算币种与上限 / 各服务单价 / 平台未核实项（`platform_rules.md` §8）/ 真实后端（TTS / 图像 / 视频 / LLM / 分析仍未实现；上传已由 `src/publish_youtube.py` 实现）/ EP01 上线后未核实项（`containsSyntheticMedia` 是否生效、软字幕轨是否被自动导入、`categoryId=28` 映射、quota 单价、播放列表 id）/ **EP02 未上传未发布、旁白未人耳试听、TTS 换引擎需重跑** / **《龙舟》转写未跑 ASR 回环**。
+
+补充（2026-12-28）：**EP03 上线后未核实项** —— `uploadStatus` 是否转 `processed`；`containsSyntheticMedia` 已随 insert 写入但 `videos.list` 不回显（以 Studio 为准）；旁白未人耳试听；审核建议项未修（不阻断）：S5 开头约 5.6 s 正文区近空、S6 胶囊「TOP 10% > $1.69M」比 p90 = 1,687,215 高 0.17%（`money()` 取整）、`publish_kit.md` AI disclosure 行引号未闭合、dry-run 唯一 warn = `PRODUCTION_LOG.md` 缺失、categoryId 28 离线推定。

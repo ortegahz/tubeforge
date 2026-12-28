@@ -1,7 +1,7 @@
 # manu/memory/rules.md — 铁律正文（tubeforge）
 
 > **定位**：**不可协商约束**。动手前必读；`memory.md` §0 是速览，本文件是正文。
-> **版本**：2026-12-22 · **工程**：`workspace/tubeforge/`
+> **版本**：2026-12-28 · **工程**：`workspace/tubeforge/`
 > 🔴 本文件**不写操作步骤**（「怎么做」在 `manu/skills/yt-video-producer/SKILL.md`）。
 
 ---
