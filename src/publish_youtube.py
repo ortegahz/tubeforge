@@ -41,6 +41,17 @@ TOOL_NAME = "src/publish_youtube.py"
 # ── 硬约束常量 ────────────────────────────────────────────────────────────────
 FORBIDDEN_NAME_TOKENS = ("_nobgm", "_v1", "draft", "tmp")
 ALLOWED_PRIVACY = ("private", "unlisted")
+# 「直接公开」是**双钥匙**：--privacy public 还必须同时给 --allow-public（2026-12-25 用户当轮授权
+# 「自动上传并公开」时加）。默认仍只允许 private / unlisted，manifest 校验照旧拒绝 public。
+EXTENDED_PRIVACY = ALLOWED_PRIVACY + ("public",)
+_ALLOW_PUBLIC = False
+
+
+def privacy_allowed(value: object) -> bool:
+    """当前是否放行该可见性（只有显式 --allow-public 才放行 public）。"""
+    return value in (EXTENDED_PRIVACY if _ALLOW_PUBLIC else ALLOWED_PRIVACY)
+
+
 ALLOWED_CATEGORY_IDS = {
     "27": "Education",
     "28": "Science & Technology",
@@ -1134,9 +1145,11 @@ def build_manifest(
     else:
         report.ok("selfDeclaredMadeForKids", "false")
 
-    if privacy not in ALLOWED_PRIVACY:
+    if not privacy_allowed(privacy):
         report.fail(
-            "privacyStatus", f"{privacy!r} 不在 {ALLOWED_PRIVACY} 内（禁止默认 public）"
+            "privacyStatus",
+            f"{privacy!r} 不在 {ALLOWED_PRIVACY} 内（禁止默认 public；"
+            f"要公开须同时给 --allow-public）",
         )
     else:
         report.ok("privacyStatus", f"{privacy}（publish_kit 声明 {kit['visibility'] or '未写'}）")
@@ -1350,7 +1363,7 @@ def assert_upload_fields_clean(manifest: dict[str, Any]) -> list[str]:
         if key not in snippet:
             errors.append(f"snippet 缺字段 {key}")
     status = upload.get("status", {})
-    if status.get("privacyStatus") not in ALLOWED_PRIVACY:
+    if not privacy_allowed(status.get("privacyStatus")):
         errors.append(f"privacyStatus 非法：{status.get('privacyStatus')!r}")
     if status.get("selfDeclaredMadeForKids") is not False:
         errors.append("selfDeclaredMadeForKids 必须为 false")
@@ -1915,7 +1928,13 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--upload", action="store_true", help="真实上传（视频 → 封面 → 播放列表 → 字幕）"
     )
-    parser.add_argument("--privacy", choices=ALLOWED_PRIVACY, default="private")
+    parser.add_argument("--privacy", default="private",
+                        help=f"{'/'.join(ALLOWED_PRIVACY)}（public 需同时给 --allow-public）")
+    parser.add_argument(
+        "--allow-public",
+        action="store_true",
+        help="配合 --privacy public 使用：允许把新视频直接上传为公开（默认禁止）",
+    )
     parser.add_argument("--update-metadata-only", action="store_true")
     parser.add_argument("--force-new-video", action="store_true")
     parser.add_argument(
@@ -1948,8 +1967,17 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    global _ALLOW_PUBLIC
     parser = build_parser()
     args = parser.parse_args(argv)
+    if args.privacy not in ALLOWED_PRIVACY and not (
+        args.allow_public and args.privacy in EXTENDED_PRIVACY
+    ):
+        parser.error(
+            f"--privacy {args.privacy!r} 不在 {ALLOWED_PRIVACY} 内"
+            f"（public 需同时给 --allow-public）"
+        )
+    _ALLOW_PUBLIC = bool(args.allow_public)
     if not (
         args.build_manifest
         or args.dry_run
