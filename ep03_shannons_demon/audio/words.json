@@ -1,0 +1,6748 @@
+{
+ "voice": "en-US-ChristopherNeural",
+ "total": 458.648,
+ "scenes": [
+  {
+   "id": 1,
+   "text": "Asset A makes zero percent. Cash makes zero percent. Put ten thousand dollars into either one, and forty rounds later, you still have ten thousand. Split it fifty-fifty and rebalance after every move? You end up with over one hundred and five thousand dollars. No predictions. Same asset, same odds. Pure math. And I'll show you the one thing that kills it.",
+   "audio_s": 24.696,
+   "vo_at": 0.75,
+   "boundaries": [
+    {
+     "text": "Asset",
+     "t": 0.0931,
+     "d": 0.4418,
+     "ci": 0
+    },
+    {
+     "text": "A",
+     "t": 0.5457,
+     "d": 0.0754,
+     "ci": 6
+    },
+    {
+     "text": "makes",
+     "t": 0.6319,
+     "d": 0.2371,
+     "ci": 8
+    },
+    {
+     "text": "zero",
+     "t": 0.8798,
+     "d": 0.2694,
+     "ci": 14
+    },
+    {
+     "text": "percent",
+     "t": 1.1599,
+     "d": 0.528,
+     "ci": 19
+    },
+    {
+     "text": "Cash",
+     "t": 2.4246,
+     "d": 0.3233,
+     "ci": 28
+    },
+    {
+     "text": "makes",
+     "t": 2.7586,
+     "d": 0.2263,
+     "ci": 33
+    },
+    {
+     "text": "zero",
+     "t": 2.9957,
+     "d": 0.2586,
+     "ci": 39
+    },
+    {
+     "text": "percent",
+     "t": 3.2651,
+     "d": 0.5496,
+     "ci": 44
+    },
+    {
+     "text": "Put",
+     "t": 4.5582,
+     "d": 0.2263,
+     "ci": 53
+    },
+    {
+     "text": "ten",
+     "t": 4.7953,
+     "d": 0.2263,
+     "ci": 57
+    },
+    {
+     "text": "thousand",
+     "t": 5.0323,
+     "d": 0.3448,
+     "ci": 61
+    },
+    {
+     "text": "dollars",
+     "t": 5.3879,
+     "d": 0.3125,
+     "ci": 70
+    },
+    {
+     "text": "into",
+     "t": 5.7112,
+     "d": 0.1616,
+     "ci": 78
+    },
+    {
+     "text": "either",
+     "t": 5.8836,
+     "d": 0.2478,
+     "ci": 83
+    },
+    {
+     "text": "one",
+     "t": 6.1422,
+     "d": 0.2263,
+     "ci": 90
+    },
+    {
+     "text": "and",
+     "t": 6.5625,
+     "d": 0.1293,
+     "ci": 95
+    },
+    {
+     "text": "forty",
+     "t": 6.7026,
+     "d": 0.291,
+     "ci": 99
+    },
+    {
+     "text": "rounds",
+     "t": 7.0043,
+     "d": 0.3017,
+     "ci": 105
+    },
+    {
+     "text": "later",
+     "t": 7.3168,
+     "d": 0.291,
+     "ci": 112
+    },
+    {
+     "text": "you",
+     "t": 7.834,
+     "d": 0.0754,
+     "ci": 119
+    },
+    {
+     "text": "still",
+     "t": 7.9203,
+     "d": 0.2478,
+     "ci": 123
+    },
+    {
+     "text": "have",
+     "t": 8.1789,
+     "d": 0.1616,
+     "ci": 129
+    },
+    {
+     "text": "ten",
+     "t": 8.3513,
+     "d": 0.2155,
+     "ci": 134
+    },
+    {
+     "text": "thousand",
+     "t": 8.5776,
+     "d": 0.5065,
+     "ci": 138
+    },
+    {
+     "text": "Split",
+     "t": 9.8276,
+     "d": 0.3233,
+     "ci": 148
+    },
+    {
+     "text": "it",
+     "t": 10.1616,
+     "d": 0.097,
+     "ci": 154
+    },
+    {
+     "text": "fifty-fifty",
+     "t": 10.2694,
+     "d": 0.7004,
+     "ci": 157
+    },
+    {
+     "text": "and",
+     "t": 10.9806,
+     "d": 0.1077,
+     "ci": 169
+    },
+    {
+     "text": "rebalance",
+     "t": 11.0991,
+     "d": 0.5065,
+     "ci": 173
+    },
+    {
+     "text": "after",
+     "t": 11.6164,
+     "d": 0.2694,
+     "ci": 183
+    },
+    {
+     "text": "every",
+     "t": 11.8965,
+     "d": 0.1832,
+     "ci": 189
+    },
+    {
+     "text": "move",
+     "t": 12.0905,
+     "d": 0.3772,
+     "ci": 195
+    },
+    {
+     "text": "You",
+     "t": 13.2112,
+     "d": 0.1616,
+     "ci": 201
+    },
+    {
+     "text": "end",
+     "t": 13.3836,
+     "d": 0.1616,
+     "ci": 205
+    },
+    {
+     "text": "up",
+     "t": 13.556,
+     "d": 0.1185,
+     "ci": 209
+    },
+    {
+     "text": "with",
+     "t": 13.6853,
+     "d": 0.1077,
+     "ci": 212
+    },
+    {
+     "text": "over",
+     "t": 13.8039,
+     "d": 0.2371,
+     "ci": 217
+    },
+    {
+     "text": "one",
+     "t": 14.0517,
+     "d": 0.1509,
+     "ci": 222
+    },
+    {
+     "text": "hundred",
+     "t": 14.2134,
+     "d": 0.2263,
+     "ci": 226
+    },
+    {
+     "text": "and",
+     "t": 14.4504,
+     "d": 0.0862,
+     "ci": 234
+    },
+    {
+     "text": "five",
+     "t": 14.5474,
+     "d": 0.291,
+     "ci": 238
+    },
+    {
+     "text": "thousand",
+     "t": 14.8491,
+     "d": 0.3664,
+     "ci": 243
+    },
+    {
+     "text": "dollars",
+     "t": 15.2263,
+     "d": 0.4957,
+     "ci": 252
+    },
+    {
+     "text": "No",
+     "t": 16.4655,
+     "d": 0.2155,
+     "ci": 261
+    },
+    {
+     "text": "predictions",
+     "t": 16.6918,
+     "d": 0.7112,
+     "ci": 264
+    },
+    {
+     "text": "Same",
+     "t": 18.1465,
+     "d": 0.334,
+     "ci": 277
+    },
+    {
+     "text": "asset",
+     "t": 18.4914,
+     "d": 0.4634,
+     "ci": 282
+    },
+    {
+     "text": "same",
+     "t": 19.1918,
+     "d": 0.2694,
+     "ci": 289
+    },
+    {
+     "text": "odds",
+     "t": 19.472,
+     "d": 0.4634,
+     "ci": 294
+    },
+    {
+     "text": "Pure",
+     "t": 20.6789,
+     "d": 0.3017,
+     "ci": 300
+    },
+    {
+     "text": "math",
+     "t": 20.9914,
+     "d": 0.431,
+     "ci": 305
+    },
+    {
+     "text": "And",
+     "t": 22.166,
+     "d": 0.1509,
+     "ci": 311
+    },
+    {
+     "text": "I'll",
+     "t": 22.3276,
+     "d": 0.097,
+     "ci": 315
+    },
+    {
+     "text": "show",
+     "t": 22.4353,
+     "d": 0.2047,
+     "ci": 320
+    },
+    {
+     "text": "you",
+     "t": 22.6509,
+     "d": 0.1185,
+     "ci": 325
+    },
+    {
+     "text": "the",
+     "t": 22.7802,
+     "d": 0.097,
+     "ci": 329
+    },
+    {
+     "text": "one",
+     "t": 22.8879,
+     "d": 0.2155,
+     "ci": 333
+    },
+    {
+     "text": "thing",
+     "t": 23.1142,
+     "d": 0.2047,
+     "ci": 337
+    },
+    {
+     "text": "that",
+     "t": 23.3298,
+     "d": 0.1293,
+     "ci": 343
+    },
+    {
+     "text": "kills",
+     "t": 23.4698,
+     "d": 0.2694,
+     "ci": 348
+    },
+    {
+     "text": "it",
+     "t": 23.75,
+     "d": 0.194,
+     "ci": 354
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Here's the setup. One risky asset. Call it Asset A. Every round, it either doubles or it halves. Fifty-fifty odds. Cash pays nothing at all. Forty rounds: twenty doubles, twenty halves, in any order you like. Let's run the control first. Turn rebalancing off. Put all ten thousand dollars into Asset A. Watch. It doubles to twenty thousand. Then it halves, back to ten. Double, halve, double, halve. Two dollars, one dollar, two dollars, one dollar. The price ends exactly where it started, and so does your account: ten thousand dollars. Now the cash line. It never moves. Ten thousand in, ten thousand out. Two assets, zero return each. So where does the money come from?",
+   "audio_s": 46.464,
+   "vo_at": 26.946,
+   "boundaries": [
+    {
+     "text": "Here's",
+     "t": 0.0882,
+     "d": 0.229,
+     "ci": 0
+    },
+    {
+     "text": "the",
+     "t": 0.3267,
+     "d": 0.0763,
+     "ci": 7
+    },
+    {
+     "text": "setup",
+     "t": 0.4126,
+     "d": 0.3912,
+     "ci": 11
+    },
+    {
+     "text": "One",
+     "t": 1.4504,
+     "d": 0.2481,
+     "ci": 18
+    },
+    {
+     "text": "risky",
+     "t": 1.708,
+     "d": 0.3053,
+     "ci": 22
+    },
+    {
+     "text": "asset",
+     "t": 2.0229,
+     "d": 0.4485,
+     "ci": 28
+    },
+    {
+     "text": "Call",
+     "t": 3.1298,
+     "d": 0.1908,
+     "ci": 35
+    },
+    {
+     "text": "it",
+     "t": 3.3302,
+     "d": 0.0859,
+     "ci": 40
+    },
+    {
+     "text": "Asset",
+     "t": 3.4256,
+     "d": 0.3435,
+     "ci": 43
+    },
+    {
+     "text": "A",
+     "t": 3.7786,
+     "d": 0.2481,
+     "ci": 49
+    },
+    {
+     "text": "Every",
+     "t": 4.6851,
+     "d": 0.2672,
+     "ci": 52
+    },
+    {
+     "text": "round",
+     "t": 4.9618,
+     "d": 0.334,
+     "ci": 58
+    },
+    {
+     "text": "it",
+     "t": 5.5057,
+     "d": 0.0954,
+     "ci": 65
+    },
+    {
+     "text": "either",
+     "t": 5.6107,
+     "d": 0.2004,
+     "ci": 68
+    },
+    {
+     "text": "doubles",
+     "t": 5.8206,
+     "d": 0.4103,
+     "ci": 75
+    },
+    {
+     "text": "or",
+     "t": 6.2405,
+     "d": 0.124,
+     "ci": 83
+    },
+    {
+     "text": "it",
+     "t": 6.374,
+     "d": 0.0573,
+     "ci": 86
+    },
+    {
+     "text": "halves",
+     "t": 6.4408,
+     "d": 0.458,
+     "ci": 89
+    },
+    {
+     "text": "Fifty-fifty",
+     "t": 7.5572,
+     "d": 0.6298,
+     "ci": 97
+    },
+    {
+     "text": "odds",
+     "t": 8.1966,
+     "d": 0.4294,
+     "ci": 109
+    },
+    {
+     "text": "Cash",
+     "t": 9.2843,
+     "d": 0.2767,
+     "ci": 115
+    },
+    {
+     "text": "pays",
+     "t": 9.5706,
+     "d": 0.2385,
+     "ci": 120
+    },
+    {
+     "text": "nothing",
+     "t": 9.8187,
+     "d": 0.2863,
+     "ci": 125
+    },
+    {
+     "text": "at",
+     "t": 10.1145,
+     "d": 0.0573,
+     "ci": 133
+    },
+    {
+     "text": "all",
+     "t": 10.1813,
+     "d": 0.2863,
+     "ci": 136
+    },
+    {
+     "text": "Forty",
+     "t": 11.126,
+     "d": 0.3149,
+     "ci": 141
+    },
+    {
+     "text": "rounds",
+     "t": 11.4504,
+     "d": 0.4007,
+     "ci": 147
+    },
+    {
+     "text": "twenty",
+     "t": 12.042,
+     "d": 0.2481,
+     "ci": 155
+    },
+    {
+     "text": "doubles",
+     "t": 12.2996,
+     "d": 0.3817,
+     "ci": 162
+    },
+    {
+     "text": "twenty",
+     "t": 12.834,
+     "d": 0.2195,
+     "ci": 171
+    },
+    {
+     "text": "halves",
+     "t": 13.063,
+     "d": 0.3626,
+     "ci": 178
+    },
+    {
+     "text": "in",
+     "t": 13.626,
+     "d": 0.1527,
+     "ci": 186
+    },
+    {
+     "text": "any",
+     "t": 13.7882,
+     "d": 0.1622,
+     "ci": 189
+    },
+    {
+     "text": "order",
+     "t": 13.9599,
+     "d": 0.2099,
+     "ci": 193
+    },
+    {
+     "text": "you",
+     "t": 14.1794,
+     "d": 0.105,
+     "ci": 199
+    },
+    {
+     "text": "like",
+     "t": 14.2939,
+     "d": 0.2958,
+     "ci": 203
+    },
+    {
+     "text": "Let's",
+     "t": 15.2481,
+     "d": 0.229,
+     "ci": 209
+    },
+    {
+     "text": "run",
+     "t": 15.4866,
+     "d": 0.1622,
+     "ci": 215
+    },
+    {
+     "text": "the",
+     "t": 15.6584,
+     "d": 0.0573,
+     "ci": 219
+    },
+    {
+     "text": "control",
+     "t": 15.7252,
+     "d": 0.3244,
+     "ci": 223
+    },
+    {
+     "text": "first",
+     "t": 16.0592,
+     "d": 0.4198,
+     "ci": 231
+    },
+    {
+     "text": "Turn",
+     "t": 17.1374,
+     "d": 0.229,
+     "ci": 238
+    },
+    {
+     "text": "rebalancing",
+     "t": 17.376,
+     "d": 0.5439,
+     "ci": 243
+    },
+    {
+     "text": "off",
+     "t": 17.9294,
+     "d": 0.3244,
+     "ci": 255
+    },
+    {
+     "text": "Put",
+     "t": 18.9122,
+     "d": 0.1718,
+     "ci": 260
+    },
+    {
+     "text": "all",
+     "t": 19.0935,
+     "d": 0.1908,
+     "ci": 264
+    },
+    {
+     "text": "ten",
+     "t": 19.2939,
+     "d": 0.1908,
+     "ci": 268
+    },
+    {
+     "text": "thousand",
+     "t": 19.4943,
+     "d": 0.3149,
+     "ci": 272
+    },
+    {
+     "text": "dollars",
+     "t": 19.8187,
+     "d": 0.2863,
+     "ci": 281
+    },
+    {
+     "text": "into",
+     "t": 20.1145,
+     "d": 0.1622,
+     "ci": 289
+    },
+    {
+     "text": "Asset",
+     "t": 20.2862,
+     "d": 0.3626,
+     "ci": 294
+    },
+    {
+     "text": "A",
+     "t": 20.6584,
+     "d": 0.0477,
+     "ci": 300
+    },
+    {
+     "text": "Watch",
+     "t": 20.8397,
+     "d": 0.4198,
+     "ci": 303
+    },
+    {
+     "text": "It",
+     "t": 21.918,
+     "d": 0.1431,
+     "ci": 310
+    },
+    {
+     "text": "doubles",
+     "t": 22.0706,
+     "d": 0.2863,
+     "ci": 313
+    },
+    {
+     "text": "to",
+     "t": 22.3664,
+     "d": 0.0668,
+     "ci": 321
+    },
+    {
+     "text": "twenty",
+     "t": 22.4428,
+     "d": 0.2576,
+     "ci": 324
+    },
+    {
+     "text": "thousand",
+     "t": 22.7099,
+     "d": 0.4962,
+     "ci": 331
+    },
+    {
+     "text": "Then",
+     "t": 23.8645,
+     "d": 0.1813,
+     "ci": 341
+    },
+    {
+     "text": "it",
+     "t": 24.0553,
+     "d": 0.0668,
+     "ci": 346
+    },
+    {
+     "text": "halves",
+     "t": 24.1317,
+     "d": 0.4007,
+     "ci": 349
+    },
+    {
+     "text": "back",
+     "t": 24.6851,
+     "d": 0.2004,
+     "ci": 357
+    },
+    {
+     "text": "to",
+     "t": 24.895,
+     "d": 0.0668,
+     "ci": 362
+    },
+    {
+     "text": "ten",
+     "t": 24.9714,
+     "d": 0.334,
+     "ci": 365
+    },
+    {
+     "text": "Double",
+     "t": 25.9638,
+     "d": 0.3435,
+     "ci": 370
+    },
+    {
+     "text": "halve",
+     "t": 26.4885,
+     "d": 0.2672,
+     "ci": 378
+    },
+    {
+     "text": "double",
+     "t": 26.9561,
+     "d": 0.3435,
+     "ci": 385
+    },
+    {
+     "text": "halve",
+     "t": 27.4809,
+     "d": 0.3817,
+     "ci": 393
+    },
+    {
+     "text": "Two",
+     "t": 28.521,
+     "d": 0.1718,
+     "ci": 400
+    },
+    {
+     "text": "dollars",
+     "t": 28.7023,
+     "d": 0.4198,
+     "ci": 404
+    },
+    {
+     "text": "one",
+     "t": 29.2939,
+     "d": 0.2099,
+     "ci": 413
+    },
+    {
+     "text": "dollar",
+     "t": 29.5134,
+     "d": 0.3244,
+     "ci": 417
+    },
+    {
+     "text": "two",
+     "t": 30.0286,
+     "d": 0.1527,
+     "ci": 425
+    },
+    {
+     "text": "dollars",
+     "t": 30.1908,
+     "d": 0.4294,
+     "ci": 429
+    },
+    {
+     "text": "one",
+     "t": 30.7825,
+     "d": 0.2004,
+     "ci": 438
+    },
+    {
+     "text": "dollar",
+     "t": 30.9924,
+     "d": 0.3626,
+     "ci": 442
+    },
+    {
+     "text": "The",
+     "t": 32.0134,
+     "d": 0.105,
+     "ci": 450
+    },
+    {
+     "text": "price",
+     "t": 32.1279,
+     "d": 0.2767,
+     "ci": 454
+    },
+    {
+     "text": "ends",
+     "t": 32.4141,
+     "d": 0.1622,
+     "ci": 460
+    },
+    {
+     "text": "exactly",
+     "t": 32.5859,
+     "d": 0.4007,
+     "ci": 465
+    },
+    {
+     "text": "where",
+     "t": 32.9962,
+     "d": 0.1145,
+     "ci": 473
+    },
+    {
+     "text": "it",
+     "t": 33.1202,
+     "d": 0.0573,
+     "ci": 479
+    },
+    {
+     "text": "started",
+     "t": 33.187,
+     "d": 0.3721,
+     "ci": 482
+    },
+    {
+     "text": "and",
+     "t": 33.7405,
+     "d": 0.124,
+     "ci": 491
+    },
+    {
+     "text": "so",
+     "t": 33.874,
+     "d": 0.1718,
+     "ci": 495
+    },
+    {
+     "text": "does",
+     "t": 34.0553,
+     "d": 0.1336,
+     "ci": 498
+    },
+    {
+     "text": "your",
+     "t": 34.1985,
+     "d": 0.105,
+     "ci": 503
+    },
+    {
+     "text": "account",
+     "t": 34.313,
+     "d": 0.3435,
+     "ci": 508
+    },
+    {
+     "text": "ten",
+     "t": 34.8855,
+     "d": 0.2004,
+     "ci": 517
+    },
+    {
+     "text": "thousand",
+     "t": 35.0954,
+     "d": 0.3053,
+     "ci": 521
+    },
+    {
+     "text": "dollars",
+     "t": 35.4103,
+     "d": 0.4389,
+     "ci": 530
+    },
+    {
+     "text": "Now",
+     "t": 36.5076,
+     "d": 0.2481,
+     "ci": 539
+    },
+    {
+     "text": "the",
+     "t": 36.7653,
+     "d": 0.0954,
+     "ci": 543
+    },
+    {
+     "text": "cash",
+     "t": 36.8702,
+     "d": 0.2672,
+     "ci": 547
+    },
+    {
+     "text": "line",
+     "t": 37.147,
+     "d": 0.3435,
+     "ci": 552
+    },
+    {
+     "text": "It",
+     "t": 38.1489,
+     "d": 0.124,
+     "ci": 558
+    },
+    {
+     "text": "never",
+     "t": 38.2825,
+     "d": 0.2385,
+     "ci": 561
+    },
+    {
+     "text": "moves",
+     "t": 38.5305,
+     "d": 0.458,
+     "ci": 567
+    },
+    {
+     "text": "Ten",
+     "t": 39.647,
+     "d": 0.2099,
+     "ci": 574
+    },
+    {
+     "text": "thousand",
+     "t": 39.8664,
+     "d": 0.334,
+     "ci": 578
+    },
+    {
+     "text": "in",
+     "t": 40.2099,
+     "d": 0.2004,
+     "ci": 587
+    },
+    {
+     "text": "ten",
+     "t": 40.6012,
+     "d": 0.1813,
+     "ci": 591
+    },
+    {
+     "text": "thousand",
+     "t": 40.792,
+     "d": 0.3435,
+     "ci": 595
+    },
+    {
+     "text": "out",
+     "t": 41.145,
+     "d": 0.2767,
+     "ci": 604
+    },
+    {
+     "text": "Two",
+     "t": 42.0802,
+     "d": 0.2099,
+     "ci": 609
+    },
+    {
+     "text": "assets",
+     "t": 42.2996,
+     "d": 0.4962,
+     "ci": 613
+    },
+    {
+     "text": "zero",
+     "t": 42.9866,
+     "d": 0.3244,
+     "ci": 621
+    },
+    {
+     "text": "return",
+     "t": 43.3206,
+     "d": 0.3053,
+     "ci": 626
+    },
+    {
+     "text": "each",
+     "t": 43.6355,
+     "d": 0.3435,
+     "ci": 633
+    },
+    {
+     "text": "So",
+     "t": 44.6374,
+     "d": 0.2004,
+     "ci": 639
+    },
+    {
+     "text": "where",
+     "t": 44.8473,
+     "d": 0.124,
+     "ci": 642
+    },
+    {
+     "text": "does",
+     "t": 44.9809,
+     "d": 0.105,
+     "ci": 648
+    },
+    {
+     "text": "the",
+     "t": 45.0954,
+     "d": 0.0477,
+     "ci": 653
+    },
+    {
+     "text": "money",
+     "t": 45.1527,
+     "d": 0.1908,
+     "ci": 657
+    },
+    {
+     "text": "come",
+     "t": 45.353,
+     "d": 0.1718,
+     "ci": 663
+    },
+    {
+     "text": "from",
+     "t": 45.5343,
+     "d": 0.2767,
+     "ci": 668
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Now turn rebalancing on. Fifty percent in the risky asset, fifty percent in cash, reset after every round. Round one. Asset A doubles. That sleeve is now worth ten thousand, and your cash is five, so the account is at fifteen thousand. But that's two-thirds in the risky asset. So we sell twenty-five hundred dollars of it back into cash. Fifty-fifty again. Round two. Asset A halves. That sleeve drops to thirty-seven fifty, and the account falls to eleven thousand two hundred fifty. Now we're only one-third in. So we buy eighteen seventy-five back. Round three: it doubles, we sell twenty-eight hundred twelve and fifty. Round four: it halves, we buy twenty-one hundred nine. Account value: twelve thousand six hundred fifty-six. See the pattern? We sold after every win, and bought after every loss. The price is back at one dollar, but the account is up twenty-six percent. Try it in reverse, loss first, and you get the exact same number. There's no prediction anywhere. The rule is mechanical. Now fast-forward. Round ten. Round twenty. Round forty. One hundred and five thousand, four hundred fifty-one dollars.",
+   "audio_s": 74.4,
+   "vo_at": 74.91,
+   "boundaries": [
+    {
+     "text": "Now",
+     "t": 0.091,
+     "d": 0.2459,
+     "ci": 0
+    },
+    {
+     "text": "turn",
+     "t": 0.3471,
+     "d": 0.2664,
+     "ci": 4
+    },
+    {
+     "text": "rebalancing",
+     "t": 0.6238,
+     "d": 0.5635,
+     "ci": 9
+    },
+    {
+     "text": "on",
+     "t": 1.1975,
+     "d": 0.2766,
+     "ci": 21
+    },
+    {
+     "text": "Fifty",
+     "t": 2.1721,
+     "d": 0.3381,
+     "ci": 25
+    },
+    {
+     "text": "percent",
+     "t": 2.5205,
+     "d": 0.3688,
+     "ci": 31
+    },
+    {
+     "text": "in",
+     "t": 2.8996,
+     "d": 0.0512,
+     "ci": 39
+    },
+    {
+     "text": "the",
+     "t": 2.9611,
+     "d": 0.0717,
+     "ci": 42
+    },
+    {
+     "text": "risky",
+     "t": 3.043,
+     "d": 0.3279,
+     "ci": 46
+    },
+    {
+     "text": "asset",
+     "t": 3.3812,
+     "d": 0.3893,
+     "ci": 52
+    },
+    {
+     "text": "fifty",
+     "t": 3.9652,
+     "d": 0.2664,
+     "ci": 59
+    },
+    {
+     "text": "percent",
+     "t": 4.2418,
+     "d": 0.3688,
+     "ci": 65
+    },
+    {
+     "text": "in",
+     "t": 4.6209,
+     "d": 0.1127,
+     "ci": 73
+    },
+    {
+     "text": "cash",
+     "t": 4.7438,
+     "d": 0.3688,
+     "ci": 76
+    },
+    {
+     "text": "reset",
+     "t": 5.3176,
+     "d": 0.3484,
+     "ci": 82
+    },
+    {
+     "text": "after",
+     "t": 5.6762,
+     "d": 0.2664,
+     "ci": 88
+    },
+    {
+     "text": "every",
+     "t": 5.9529,
+     "d": 0.2049,
+     "ci": 94
+    },
+    {
+     "text": "round",
+     "t": 6.168,
+     "d": 0.4098,
+     "ci": 100
+    },
+    {
+     "text": "Round",
+     "t": 7.2848,
+     "d": 0.3381,
+     "ci": 107
+    },
+    {
+     "text": "one",
+     "t": 7.6332,
+     "d": 0.3074,
+     "ci": 113
+    },
+    {
+     "text": "Asset",
+     "t": 8.6475,
+     "d": 0.4201,
+     "ci": 118
+    },
+    {
+     "text": "A",
+     "t": 9.0779,
+     "d": 0.0922,
+     "ci": 124
+    },
+    {
+     "text": "doubles",
+     "t": 9.1803,
+     "d": 0.502,
+     "ci": 126
+    },
+    {
+     "text": "That",
+     "t": 10.3893,
+     "d": 0.2152,
+     "ci": 135
+    },
+    {
+     "text": "sleeve",
+     "t": 10.6148,
+     "d": 0.3176,
+     "ci": 140
+    },
+    {
+     "text": "is",
+     "t": 10.9426,
+     "d": 0.0922,
+     "ci": 147
+    },
+    {
+     "text": "now",
+     "t": 11.0451,
+     "d": 0.1639,
+     "ci": 150
+    },
+    {
+     "text": "worth",
+     "t": 11.2193,
+     "d": 0.2459,
+     "ci": 154
+    },
+    {
+     "text": "ten",
+     "t": 11.4754,
+     "d": 0.2049,
+     "ci": 160
+    },
+    {
+     "text": "thousand",
+     "t": 11.6906,
+     "d": 0.4201,
+     "ci": 164
+    },
+    {
+     "text": "and",
+     "t": 12.2643,
+     "d": 0.123,
+     "ci": 174
+    },
+    {
+     "text": "your",
+     "t": 12.3975,
+     "d": 0.1127,
+     "ci": 178
+    },
+    {
+     "text": "cash",
+     "t": 12.5205,
+     "d": 0.2971,
+     "ci": 183
+    },
+    {
+     "text": "is",
+     "t": 12.8279,
+     "d": 0.1127,
+     "ci": 188
+    },
+    {
+     "text": "five",
+     "t": 12.9508,
+     "d": 0.3586,
+     "ci": 191
+    },
+    {
+     "text": "so",
+     "t": 13.5656,
+     "d": 0.1127,
+     "ci": 197
+    },
+    {
+     "text": "the",
+     "t": 13.6885,
+     "d": 0.082,
+     "ci": 200
+    },
+    {
+     "text": "account",
+     "t": 13.7807,
+     "d": 0.3176,
+     "ci": 204
+    },
+    {
+     "text": "is",
+     "t": 14.1086,
+     "d": 0.1025,
+     "ci": 212
+    },
+    {
+     "text": "at",
+     "t": 14.2213,
+     "d": 0.0922,
+     "ci": 215
+    },
+    {
+     "text": "fifteen",
+     "t": 14.3238,
+     "d": 0.4201,
+     "ci": 218
+    },
+    {
+     "text": "thousand",
+     "t": 14.7541,
+     "d": 0.4815,
+     "ci": 226
+    },
+    {
+     "text": "But",
+     "t": 15.9426,
+     "d": 0.123,
+     "ci": 236
+    },
+    {
+     "text": "that's",
+     "t": 16.0758,
+     "d": 0.2152,
+     "ci": 240
+    },
+    {
+     "text": "two-thirds",
+     "t": 16.3012,
+     "d": 0.4611,
+     "ci": 247
+    },
+    {
+     "text": "in",
+     "t": 16.7725,
+     "d": 0.0615,
+     "ci": 258
+    },
+    {
+     "text": "the",
+     "t": 16.8442,
+     "d": 0.0717,
+     "ci": 261
+    },
+    {
+     "text": "risky",
+     "t": 16.9262,
+     "d": 0.3176,
+     "ci": 265
+    },
+    {
+     "text": "asset",
+     "t": 17.2541,
+     "d": 0.4508,
+     "ci": 271
+    },
+    {
+     "text": "So",
+     "t": 18.4119,
+     "d": 0.1844,
+     "ci": 278
+    },
+    {
+     "text": "we",
+     "t": 18.6065,
+     "d": 0.1025,
+     "ci": 281
+    },
+    {
+     "text": "sell",
+     "t": 18.7192,
+     "d": 0.2357,
+     "ci": 284
+    },
+    {
+     "text": "twenty-five",
+     "t": 18.9652,
+     "d": 0.4815,
+     "ci": 289
+    },
+    {
+     "text": "hundred",
+     "t": 19.457,
+     "d": 0.1947,
+     "ci": 301
+    },
+    {
+     "text": "dollars",
+     "t": 19.6619,
+     "d": 0.3279,
+     "ci": 309
+    },
+    {
+     "text": "of",
+     "t": 20.0,
+     "d": 0.0717,
+     "ci": 317
+    },
+    {
+     "text": "it",
+     "t": 20.082,
+     "d": 0.082,
+     "ci": 320
+    },
+    {
+     "text": "back",
+     "t": 20.1742,
+     "d": 0.2152,
+     "ci": 323
+    },
+    {
+     "text": "into",
+     "t": 20.3996,
+     "d": 0.1742,
+     "ci": 328
+    },
+    {
+     "text": "cash",
+     "t": 20.584,
+     "d": 0.4815,
+     "ci": 333
+    },
+    {
+     "text": "Fifty-fifty",
+     "t": 21.7725,
+     "d": 0.6558,
+     "ci": 339
+    },
+    {
+     "text": "again",
+     "t": 22.4385,
+     "d": 0.3893,
+     "ci": 351
+    },
+    {
+     "text": "Round",
+     "t": 23.5348,
+     "d": 0.3381,
+     "ci": 358
+    },
+    {
+     "text": "two",
+     "t": 23.8832,
+     "d": 0.3484,
+     "ci": 364
+    },
+    {
+     "text": "Asset",
+     "t": 24.9488,
+     "d": 0.3893,
+     "ci": 369
+    },
+    {
+     "text": "A",
+     "t": 25.3484,
+     "d": 0.0717,
+     "ci": 375
+    },
+    {
+     "text": "halves",
+     "t": 25.4303,
+     "d": 0.5328,
+     "ci": 377
+    },
+    {
+     "text": "That",
+     "t": 26.6701,
+     "d": 0.2049,
+     "ci": 385
+    },
+    {
+     "text": "sleeve",
+     "t": 26.8852,
+     "d": 0.3074,
+     "ci": 390
+    },
+    {
+     "text": "drops",
+     "t": 27.2029,
+     "d": 0.3176,
+     "ci": 397
+    },
+    {
+     "text": "to",
+     "t": 27.5308,
+     "d": 0.0717,
+     "ci": 403
+    },
+    {
+     "text": "thirty-seven",
+     "t": 27.6127,
+     "d": 0.5533,
+     "ci": 406
+    },
+    {
+     "text": "fifty",
+     "t": 28.1762,
+     "d": 0.3791,
+     "ci": 419
+    },
+    {
+     "text": "and",
+     "t": 28.75,
+     "d": 0.1025,
+     "ci": 426
+    },
+    {
+     "text": "the",
+     "t": 28.8627,
+     "d": 0.0717,
+     "ci": 430
+    },
+    {
+     "text": "account",
+     "t": 28.9447,
+     "d": 0.3074,
+     "ci": 434
+    },
+    {
+     "text": "falls",
+     "t": 29.2623,
+     "d": 0.2869,
+     "ci": 442
+    },
+    {
+     "text": "to",
+     "t": 29.5594,
+     "d": 0.0922,
+     "ci": 448
+    },
+    {
+     "text": "eleven",
+     "t": 29.6619,
+     "d": 0.3176,
+     "ci": 451
+    },
+    {
+     "text": "thousand",
+     "t": 29.9898,
+     "d": 0.3688,
+     "ci": 458
+    },
+    {
+     "text": "two",
+     "t": 30.3688,
+     "d": 0.1332,
+     "ci": 467
+    },
+    {
+     "text": "hundred",
+     "t": 30.5123,
+     "d": 0.2357,
+     "ci": 471
+    },
+    {
+     "text": "fifty",
+     "t": 30.7582,
+     "d": 0.4098,
+     "ci": 479
+    },
+    {
+     "text": "Now",
+     "t": 31.875,
+     "d": 0.2459,
+     "ci": 486
+    },
+    {
+     "text": "we're",
+     "t": 32.1312,
+     "d": 0.1537,
+     "ci": 490
+    },
+    {
+     "text": "only",
+     "t": 32.2951,
+     "d": 0.1844,
+     "ci": 496
+    },
+    {
+     "text": "one-third",
+     "t": 32.4898,
+     "d": 0.4406,
+     "ci": 501
+    },
+    {
+     "text": "in",
+     "t": 32.9406,
+     "d": 0.2254,
+     "ci": 511
+    },
+    {
+     "text": "So",
+     "t": 33.873,
+     "d": 0.2049,
+     "ci": 515
+    },
+    {
+     "text": "we",
+     "t": 34.0881,
+     "d": 0.1127,
+     "ci": 518
+    },
+    {
+     "text": "buy",
+     "t": 34.2111,
+     "d": 0.1742,
+     "ci": 521
+    },
+    {
+     "text": "eighteen",
+     "t": 34.3955,
+     "d": 0.4713,
+     "ci": 525
+    },
+    {
+     "text": "seventy-five",
+     "t": 34.877,
+     "d": 0.5635,
+     "ci": 534
+    },
+    {
+     "text": "back",
+     "t": 35.4508,
+     "d": 0.3688,
+     "ci": 547
+    },
+    {
+     "text": "Round",
+     "t": 36.5266,
+     "d": 0.3381,
+     "ci": 553
+    },
+    {
+     "text": "three",
+     "t": 36.875,
+     "d": 0.3176,
+     "ci": 559
+    },
+    {
+     "text": "it",
+     "t": 37.4487,
+     "d": 0.1332,
+     "ci": 566
+    },
+    {
+     "text": "doubles",
+     "t": 37.5922,
+     "d": 0.3996,
+     "ci": 569
+    },
+    {
+     "text": "we",
+     "t": 38.0943,
+     "d": 0.123,
+     "ci": 578
+    },
+    {
+     "text": "sell",
+     "t": 38.2275,
+     "d": 0.2357,
+     "ci": 581
+    },
+    {
+     "text": "twenty-eight",
+     "t": 38.4734,
+     "d": 0.3484,
+     "ci": 586
+    },
+    {
+     "text": "hundred",
+     "t": 38.832,
+     "d": 0.2766,
+     "ci": 599
+    },
+    {
+     "text": "twelve",
+     "t": 39.1188,
+     "d": 0.3381,
+     "ci": 607
+    },
+    {
+     "text": "and",
+     "t": 39.4672,
+     "d": 0.0922,
+     "ci": 614
+    },
+    {
+     "text": "fifty",
+     "t": 39.5697,
+     "d": 0.4303,
+     "ci": 618
+    },
+    {
+     "text": "Round",
+     "t": 40.707,
+     "d": 0.3279,
+     "ci": 625
+    },
+    {
+     "text": "four",
+     "t": 41.0451,
+     "d": 0.3381,
+     "ci": 631
+    },
+    {
+     "text": "it",
+     "t": 41.6598,
+     "d": 0.0717,
+     "ci": 637
+    },
+    {
+     "text": "halves",
+     "t": 41.7418,
+     "d": 0.4201,
+     "ci": 640
+    },
+    {
+     "text": "we",
+     "t": 42.2848,
+     "d": 0.1537,
+     "ci": 648
+    },
+    {
+     "text": "buy",
+     "t": 42.4487,
+     "d": 0.123,
+     "ci": 651
+    },
+    {
+     "text": "twenty-one",
+     "t": 42.582,
+     "d": 0.4406,
+     "ci": 655
+    },
+    {
+     "text": "hundred",
+     "t": 43.0328,
+     "d": 0.2869,
+     "ci": 666
+    },
+    {
+     "text": "nine",
+     "t": 43.3299,
+     "d": 0.3791,
+     "ci": 674
+    },
+    {
+     "text": "Account",
+     "t": 44.416,
+     "d": 0.3381,
+     "ci": 680
+    },
+    {
+     "text": "value",
+     "t": 44.7643,
+     "d": 0.3791,
+     "ci": 688
+    },
+    {
+     "text": "twelve",
+     "t": 45.3484,
+     "d": 0.2766,
+     "ci": 695
+    },
+    {
+     "text": "thousand",
+     "t": 45.6352,
+     "d": 0.4201,
+     "ci": 702
+    },
+    {
+     "text": "six",
+     "t": 46.0656,
+     "d": 0.2357,
+     "ci": 711
+    },
+    {
+     "text": "hundred",
+     "t": 46.3115,
+     "d": 0.2562,
+     "ci": 715
+    },
+    {
+     "text": "fifty-six",
+     "t": 46.5779,
+     "d": 0.7172,
+     "ci": 723
+    },
+    {
+     "text": "See",
+     "t": 48.002,
+     "d": 0.2254,
+     "ci": 734
+    },
+    {
+     "text": "the",
+     "t": 48.2377,
+     "d": 0.082,
+     "ci": 738
+    },
+    {
+     "text": "pattern",
+     "t": 48.3299,
+     "d": 0.3893,
+     "ci": 742
+    },
+    {
+     "text": "We",
+     "t": 49.4262,
+     "d": 0.1435,
+     "ci": 751
+    },
+    {
+     "text": "sold",
+     "t": 49.5799,
+     "d": 0.3074,
+     "ci": 754
+    },
+    {
+     "text": "after",
+     "t": 49.8975,
+     "d": 0.2664,
+     "ci": 759
+    },
+    {
+     "text": "every",
+     "t": 50.1742,
+     "d": 0.1947,
+     "ci": 765
+    },
+    {
+     "text": "win",
+     "t": 50.3791,
+     "d": 0.2869,
+     "ci": 771
+    },
+    {
+     "text": "and",
+     "t": 50.8709,
+     "d": 0.1332,
+     "ci": 776
+    },
+    {
+     "text": "bought",
+     "t": 51.0143,
+     "d": 0.2664,
+     "ci": 780
+    },
+    {
+     "text": "after",
+     "t": 51.291,
+     "d": 0.2459,
+     "ci": 787
+    },
+    {
+     "text": "every",
+     "t": 51.5471,
+     "d": 0.1844,
+     "ci": 793
+    },
+    {
+     "text": "loss",
+     "t": 51.7418,
+     "d": 0.4713,
+     "ci": 799
+    },
+    {
+     "text": "The",
+     "t": 52.9201,
+     "d": 0.1127,
+     "ci": 805
+    },
+    {
+     "text": "price",
+     "t": 53.043,
+     "d": 0.2869,
+     "ci": 809
+    },
+    {
+     "text": "is",
+     "t": 53.3402,
+     "d": 0.1127,
+     "ci": 815
+    },
+    {
+     "text": "back",
+     "t": 53.4631,
+     "d": 0.2357,
+     "ci": 818
+    },
+    {
+     "text": "at",
+     "t": 53.709,
+     "d": 0.0717,
+     "ci": 823
+    },
+    {
+     "text": "one",
+     "t": 53.791,
+     "d": 0.1742,
+     "ci": 826
+    },
+    {
+     "text": "dollar",
+     "t": 53.9754,
+     "d": 0.3074,
+     "ci": 830
+    },
+    {
+     "text": "but",
+     "t": 54.457,
+     "d": 0.1025,
+     "ci": 838
+    },
+    {
+     "text": "the",
+     "t": 54.5697,
+     "d": 0.0717,
+     "ci": 842
+    },
+    {
+     "text": "account",
+     "t": 54.6516,
+     "d": 0.3176,
+     "ci": 846
+    },
+    {
+     "text": "is",
+     "t": 54.9795,
+     "d": 0.1025,
+     "ci": 854
+    },
+    {
+     "text": "up",
+     "t": 55.0922,
+     "d": 0.1332,
+     "ci": 857
+    },
+    {
+     "text": "twenty-six",
+     "t": 55.2357,
+     "d": 0.4201,
+     "ci": 860
+    },
+    {
+     "text": "percent",
+     "t": 55.666,
+     "d": 0.4815,
+     "ci": 871
+    },
+    {
+     "text": "Try",
+     "t": 56.8545,
+     "d": 0.2459,
+     "ci": 880
+    },
+    {
+     "text": "it",
+     "t": 57.1107,
+     "d": 0.0717,
+     "ci": 884
+    },
+    {
+     "text": "in",
+     "t": 57.1926,
+     "d": 0.0922,
+     "ci": 887
+    },
+    {
+     "text": "reverse",
+     "t": 57.2951,
+     "d": 0.4406,
+     "ci": 890
+    },
+    {
+     "text": "loss",
+     "t": 57.8688,
+     "d": 0.2664,
+     "ci": 899
+    },
+    {
+     "text": "first",
+     "t": 58.1455,
+     "d": 0.3484,
+     "ci": 904
+    },
+    {
+     "text": "and",
+     "t": 58.6783,
+     "d": 0.082,
+     "ci": 911
+    },
+    {
+     "text": "you",
+     "t": 58.7705,
+     "d": 0.082,
+     "ci": 915
+    },
+    {
+     "text": "get",
+     "t": 58.8627,
+     "d": 0.1435,
+     "ci": 919
+    },
+    {
+     "text": "the",
+     "t": 59.0164,
+     "d": 0.0512,
+     "ci": 923
+    },
+    {
+     "text": "exact",
+     "t": 59.0779,
+     "d": 0.4303,
+     "ci": 927
+    },
+    {
+     "text": "same",
+     "t": 59.5185,
+     "d": 0.2152,
+     "ci": 933
+    },
+    {
+     "text": "number",
+     "t": 59.7438,
+     "d": 0.3586,
+     "ci": 938
+    },
+    {
+     "text": "There's",
+     "t": 60.8094,
+     "d": 0.2152,
+     "ci": 946
+    },
+    {
+     "text": "no",
+     "t": 61.0348,
+     "d": 0.1537,
+     "ci": 954
+    },
+    {
+     "text": "prediction",
+     "t": 61.1987,
+     "d": 0.4508,
+     "ci": 957
+    },
+    {
+     "text": "anywhere",
+     "t": 61.6598,
+     "d": 0.4611,
+     "ci": 968
+    },
+    {
+     "text": "The",
+     "t": 62.8279,
+     "d": 0.123,
+     "ci": 978
+    },
+    {
+     "text": "rule",
+     "t": 62.9611,
+     "d": 0.2971,
+     "ci": 982
+    },
+    {
+     "text": "is",
+     "t": 63.2685,
+     "d": 0.1025,
+     "ci": 987
+    },
+    {
+     "text": "mechanical",
+     "t": 63.3812,
+     "d": 0.6148,
+     "ci": 990
+    },
+    {
+     "text": "Now",
+     "t": 64.7029,
+     "d": 0.2459,
+     "ci": 1002
+    },
+    {
+     "text": "fast-forward",
+     "t": 64.959,
+     "d": 0.7275,
+     "ci": 1006
+    },
+    {
+     "text": "Round",
+     "t": 66.3935,
+     "d": 0.3484,
+     "ci": 1020
+    },
+    {
+     "text": "ten",
+     "t": 66.752,
+     "d": 0.3791,
+     "ci": 1026
+    },
+    {
+     "text": "Round",
+     "t": 67.8381,
+     "d": 0.3176,
+     "ci": 1031
+    },
+    {
+     "text": "twenty",
+     "t": 68.166,
+     "d": 0.4201,
+     "ci": 1037
+    },
+    {
+     "text": "Round",
+     "t": 69.293,
+     "d": 0.3074,
+     "ci": 1045
+    },
+    {
+     "text": "forty",
+     "t": 69.6107,
+     "d": 0.4098,
+     "ci": 1051
+    },
+    {
+     "text": "One",
+     "t": 70.7275,
+     "d": 0.2049,
+     "ci": 1058
+    },
+    {
+     "text": "hundred",
+     "t": 70.9426,
+     "d": 0.2562,
+     "ci": 1062
+    },
+    {
+     "text": "and",
+     "t": 71.209,
+     "d": 0.0922,
+     "ci": 1070
+    },
+    {
+     "text": "five",
+     "t": 71.3115,
+     "d": 0.2869,
+     "ci": 1074
+    },
+    {
+     "text": "thousand",
+     "t": 71.6086,
+     "d": 0.4508,
+     "ci": 1079
+    },
+    {
+     "text": "four",
+     "t": 72.2643,
+     "d": 0.2049,
+     "ci": 1089
+    },
+    {
+     "text": "hundred",
+     "t": 72.4795,
+     "d": 0.2459,
+     "ci": 1094
+    },
+    {
+     "text": "fifty-one",
+     "t": 72.7357,
+     "d": 0.4713,
+     "ci": 1102
+    },
+    {
+     "text": "dollars",
+     "t": 73.2172,
+     "d": 0.4815,
+     "ci": 1112
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "So how much should you put in the risky asset? Let's sweep every weight. Zero percent: ten thousand dollars. Twenty-five percent: about sixty thousand. Fifty percent: one hundred and five thousand. Seventy-five percent: sixty thousand again. One hundred percent: back to ten thousand. Plot them all and you get a clean hill. The peak sits dead center, at fifty percent. At fifty percent, the account grows more than ten times over. And it's symmetric. Twenty-five and seventy-five land on the exact same number. That's not a lucky guess. It's arithmetic. Both sleeves have to work, and the middle is where they balance. Too little risk, and there's nothing to harvest. Too much, and the swings eat you alive.",
+   "audio_s": 47.184,
+   "vo_at": 150.81,
+   "boundaries": [
+    {
+     "text": "So",
+     "t": 0.0927,
+     "d": 0.2137,
+     "ci": 0
+    },
+    {
+     "text": "how",
+     "t": 0.3171,
+     "d": 0.1603,
+     "ci": 3
+    },
+    {
+     "text": "much",
+     "t": 0.488,
+     "d": 0.1816,
+     "ci": 7
+    },
+    {
+     "text": "should",
+     "t": 0.6803,
+     "d": 0.1816,
+     "ci": 12
+    },
+    {
+     "text": "you",
+     "t": 0.8727,
+     "d": 0.0641,
+     "ci": 19
+    },
+    {
+     "text": "put",
+     "t": 0.9474,
+     "d": 0.171,
+     "ci": 23
+    },
+    {
+     "text": "in",
+     "t": 1.129,
+     "d": 0.0428,
+     "ci": 27
+    },
+    {
+     "text": "the",
+     "t": 1.1825,
+     "d": 0.0641,
+     "ci": 30
+    },
+    {
+     "text": "risky",
+     "t": 1.2572,
+     "d": 0.2991,
+     "ci": 34
+    },
+    {
+     "text": "asset",
+     "t": 1.5671,
+     "d": 0.438,
+     "ci": 40
+    },
+    {
+     "text": "Let's",
+     "t": 2.735,
+     "d": 0.2564,
+     "ci": 47
+    },
+    {
+     "text": "sweep",
+     "t": 3.0021,
+     "d": 0.2885,
+     "ci": 53
+    },
+    {
+     "text": "every",
+     "t": 3.3013,
+     "d": 0.203,
+     "ci": 59
+    },
+    {
+     "text": "weight",
+     "t": 3.515,
+     "d": 0.3739,
+     "ci": 65
+    },
+    {
+     "text": "Zero",
+     "t": 4.6261,
+     "d": 0.3526,
+     "ci": 73
+    },
+    {
+     "text": "percent",
+     "t": 4.9893,
+     "d": 0.4808,
+     "ci": 78
+    },
+    {
+     "text": "ten",
+     "t": 5.6945,
+     "d": 0.2137,
+     "ci": 87
+    },
+    {
+     "text": "thousand",
+     "t": 5.9188,
+     "d": 0.3953,
+     "ci": 91
+    },
+    {
+     "text": "dollars",
+     "t": 6.3248,
+     "d": 0.4915,
+     "ci": 100
+    },
+    {
+     "text": "Twenty-five",
+     "t": 7.5534,
+     "d": 0.5128,
+     "ci": 109
+    },
+    {
+     "text": "percent",
+     "t": 8.0769,
+     "d": 0.4273,
+     "ci": 121
+    },
+    {
+     "text": "about",
+     "t": 8.75,
+     "d": 0.235,
+     "ci": 130
+    },
+    {
+     "text": "sixty",
+     "t": 8.9957,
+     "d": 0.3419,
+     "ci": 136
+    },
+    {
+     "text": "thousand",
+     "t": 9.3483,
+     "d": 0.5342,
+     "ci": 142
+    },
+    {
+     "text": "Fifty",
+     "t": 10.6197,
+     "d": 0.3633,
+     "ci": 152
+    },
+    {
+     "text": "percent",
+     "t": 10.9936,
+     "d": 0.4594,
+     "ci": 158
+    },
+    {
+     "text": "one",
+     "t": 11.7201,
+     "d": 0.1816,
+     "ci": 167
+    },
+    {
+     "text": "hundred",
+     "t": 11.9124,
+     "d": 0.2564,
+     "ci": 171
+    },
+    {
+     "text": "and",
+     "t": 12.1795,
+     "d": 0.0855,
+     "ci": 179
+    },
+    {
+     "text": "five",
+     "t": 12.2756,
+     "d": 0.2885,
+     "ci": 183
+    },
+    {
+     "text": "thousand",
+     "t": 12.5748,
+     "d": 0.5342,
+     "ci": 188
+    },
+    {
+     "text": "Seventy-five",
+     "t": 13.8462,
+     "d": 0.6624,
+     "ci": 198
+    },
+    {
+     "text": "percent",
+     "t": 14.5192,
+     "d": 0.3953,
+     "ci": 211
+    },
+    {
+     "text": "sixty",
+     "t": 15.1068,
+     "d": 0.3526,
+     "ci": 220
+    },
+    {
+     "text": "thousand",
+     "t": 15.4701,
+     "d": 0.3633,
+     "ci": 226
+    },
+    {
+     "text": "again",
+     "t": 15.844,
+     "d": 0.3739,
+     "ci": 235
+    },
+    {
+     "text": "One",
+     "t": 16.9551,
+     "d": 0.203,
+     "ci": 242
+    },
+    {
+     "text": "hundred",
+     "t": 17.1688,
+     "d": 0.2778,
+     "ci": 246
+    },
+    {
+     "text": "percent",
+     "t": 17.4572,
+     "d": 0.4167,
+     "ci": 254
+    },
+    {
+     "text": "back",
+     "t": 18.0555,
+     "d": 0.2244,
+     "ci": 263
+    },
+    {
+     "text": "to",
+     "t": 18.2906,
+     "d": 0.0748,
+     "ci": 268
+    },
+    {
+     "text": "ten",
+     "t": 18.3761,
+     "d": 0.235,
+     "ci": 271
+    },
+    {
+     "text": "thousand",
+     "t": 18.6218,
+     "d": 0.5235,
+     "ci": 275
+    },
+    {
+     "text": "Plot",
+     "t": 19.8825,
+     "d": 0.235,
+     "ci": 285
+    },
+    {
+     "text": "them",
+     "t": 20.1282,
+     "d": 0.1175,
+     "ci": 290
+    },
+    {
+     "text": "all",
+     "t": 20.2564,
+     "d": 0.2778,
+     "ci": 295
+    },
+    {
+     "text": "and",
+     "t": 20.5449,
+     "d": 0.0641,
+     "ci": 299
+    },
+    {
+     "text": "you",
+     "t": 20.6197,
+     "d": 0.0748,
+     "ci": 303
+    },
+    {
+     "text": "get",
+     "t": 20.7051,
+     "d": 0.1175,
+     "ci": 307
+    },
+    {
+     "text": "a",
+     "t": 20.8333,
+     "d": 0.0428,
+     "ci": 311
+    },
+    {
+     "text": "clean",
+     "t": 20.8867,
+     "d": 0.2564,
+     "ci": 313
+    },
+    {
+     "text": "hill",
+     "t": 21.1538,
+     "d": 0.3205,
+     "ci": 319
+    },
+    {
+     "text": "The",
+     "t": 22.2115,
+     "d": 0.1175,
+     "ci": 325
+    },
+    {
+     "text": "peak",
+     "t": 22.3397,
+     "d": 0.235,
+     "ci": 329
+    },
+    {
+     "text": "sits",
+     "t": 22.5855,
+     "d": 0.2778,
+     "ci": 334
+    },
+    {
+     "text": "dead",
+     "t": 22.8739,
+     "d": 0.2244,
+     "ci": 339
+    },
+    {
+     "text": "center",
+     "t": 23.109,
+     "d": 0.3526,
+     "ci": 344
+    },
+    {
+     "text": "at",
+     "t": 23.6538,
+     "d": 0.1068,
+     "ci": 352
+    },
+    {
+     "text": "fifty",
+     "t": 23.7714,
+     "d": 0.3098,
+     "ci": 355
+    },
+    {
+     "text": "percent",
+     "t": 24.0919,
+     "d": 0.5021,
+     "ci": 361
+    },
+    {
+     "text": "At",
+     "t": 25.3312,
+     "d": 0.1603,
+     "ci": 370
+    },
+    {
+     "text": "fifty",
+     "t": 25.5021,
+     "d": 0.3205,
+     "ci": 373
+    },
+    {
+     "text": "percent",
+     "t": 25.8333,
+     "d": 0.4273,
+     "ci": 379
+    },
+    {
+     "text": "the",
+     "t": 26.3889,
+     "d": 0.0855,
+     "ci": 388
+    },
+    {
+     "text": "account",
+     "t": 26.485,
+     "d": 0.3312,
+     "ci": 392
+    },
+    {
+     "text": "grows",
+     "t": 26.8269,
+     "d": 0.2885,
+     "ci": 400
+    },
+    {
+     "text": "more",
+     "t": 27.1261,
+     "d": 0.1816,
+     "ci": 406
+    },
+    {
+     "text": "than",
+     "t": 27.3184,
+     "d": 0.1282,
+     "ci": 411
+    },
+    {
+     "text": "ten",
+     "t": 27.4572,
+     "d": 0.2244,
+     "ci": 416
+    },
+    {
+     "text": "times",
+     "t": 27.6923,
+     "d": 0.3312,
+     "ci": 420
+    },
+    {
+     "text": "over",
+     "t": 28.0342,
+     "d": 0.3419,
+     "ci": 426
+    },
+    {
+     "text": "And",
+     "t": 29.1133,
+     "d": 0.1603,
+     "ci": 432
+    },
+    {
+     "text": "it's",
+     "t": 29.2842,
+     "d": 0.1496,
+     "ci": 436
+    },
+    {
+     "text": "symmetric",
+     "t": 29.4445,
+     "d": 0.5769,
+     "ci": 441
+    },
+    {
+     "text": "Twenty-five",
+     "t": 30.7585,
+     "d": 0.5769,
+     "ci": 452
+    },
+    {
+     "text": "and",
+     "t": 31.3462,
+     "d": 0.1068,
+     "ci": 464
+    },
+    {
+     "text": "seventy-five",
+     "t": 31.4637,
+     "d": 0.6197,
+     "ci": 468
+    },
+    {
+     "text": "land",
+     "t": 32.094,
+     "d": 0.3098,
+     "ci": 481
+    },
+    {
+     "text": "on",
+     "t": 32.4145,
+     "d": 0.0748,
+     "ci": 486
+    },
+    {
+     "text": "the",
+     "t": 32.5,
+     "d": 0.0428,
+     "ci": 489
+    },
+    {
+     "text": "exact",
+     "t": 32.5534,
+     "d": 0.438,
+     "ci": 493
+    },
+    {
+     "text": "same",
+     "t": 33.0021,
+     "d": 0.235,
+     "ci": 499
+    },
+    {
+     "text": "number",
+     "t": 33.2479,
+     "d": 0.3846,
+     "ci": 504
+    },
+    {
+     "text": "That's",
+     "t": 34.3697,
+     "d": 0.235,
+     "ci": 512
+    },
+    {
+     "text": "not",
+     "t": 34.6154,
+     "d": 0.171,
+     "ci": 519
+    },
+    {
+     "text": "a",
+     "t": 34.797,
+     "d": 0.032,
+     "ci": 523
+    },
+    {
+     "text": "lucky",
+     "t": 34.8398,
+     "d": 0.2991,
+     "ci": 525
+    },
+    {
+     "text": "guess",
+     "t": 35.1496,
+     "d": 0.4273,
+     "ci": 531
+    },
+    {
+     "text": "It's",
+     "t": 36.3141,
+     "d": 0.1603,
+     "ci": 538
+    },
+    {
+     "text": "arithmetic",
+     "t": 36.485,
+     "d": 0.6945,
+     "ci": 543
+    },
+    {
+     "text": "Both",
+     "t": 37.9167,
+     "d": 0.2564,
+     "ci": 555
+    },
+    {
+     "text": "sleeves",
+     "t": 38.1838,
+     "d": 0.3419,
+     "ci": 560
+    },
+    {
+     "text": "have",
+     "t": 38.5363,
+     "d": 0.1496,
+     "ci": 568
+    },
+    {
+     "text": "to",
+     "t": 38.6966,
+     "d": 0.0855,
+     "ci": 573
+    },
+    {
+     "text": "work",
+     "t": 38.7927,
+     "d": 0.3205,
+     "ci": 576
+    },
+    {
+     "text": "and",
+     "t": 39.3269,
+     "d": 0.0641,
+     "ci": 582
+    },
+    {
+     "text": "the",
+     "t": 39.4017,
+     "d": 0.0641,
+     "ci": 586
+    },
+    {
+     "text": "middle",
+     "t": 39.4765,
+     "d": 0.2671,
+     "ci": 590
+    },
+    {
+     "text": "is",
+     "t": 39.7543,
+     "d": 0.1282,
+     "ci": 597
+    },
+    {
+     "text": "where",
+     "t": 39.8932,
+     "d": 0.1175,
+     "ci": 600
+    },
+    {
+     "text": "they",
+     "t": 40.0214,
+     "d": 0.0962,
+     "ci": 606
+    },
+    {
+     "text": "balance",
+     "t": 40.1282,
+     "d": 0.5342,
+     "ci": 611
+    },
+    {
+     "text": "Too",
+     "t": 41.3996,
+     "d": 0.2137,
+     "ci": 620
+    },
+    {
+     "text": "little",
+     "t": 41.6239,
+     "d": 0.2244,
+     "ci": 624
+    },
+    {
+     "text": "risk",
+     "t": 41.859,
+     "d": 0.3312,
+     "ci": 631
+    },
+    {
+     "text": "and",
+     "t": 42.3718,
+     "d": 0.0641,
+     "ci": 637
+    },
+    {
+     "text": "there's",
+     "t": 42.4466,
+     "d": 0.1603,
+     "ci": 641
+    },
+    {
+     "text": "nothing",
+     "t": 42.6175,
+     "d": 0.3205,
+     "ci": 649
+    },
+    {
+     "text": "to",
+     "t": 42.9487,
+     "d": 0.0855,
+     "ci": 657
+    },
+    {
+     "text": "harvest",
+     "t": 43.0449,
+     "d": 0.5555,
+     "ci": 660
+    },
+    {
+     "text": "Too",
+     "t": 44.3376,
+     "d": 0.1603,
+     "ci": 669
+    },
+    {
+     "text": "much",
+     "t": 44.5085,
+     "d": 0.3739,
+     "ci": 673
+    },
+    {
+     "text": "and",
+     "t": 45.0641,
+     "d": 0.0962,
+     "ci": 679
+    },
+    {
+     "text": "the",
+     "t": 45.171,
+     "d": 0.0748,
+     "ci": 683
+    },
+    {
+     "text": "swings",
+     "t": 45.2564,
+     "d": 0.3633,
+     "ci": 687
+    },
+    {
+     "text": "eat",
+     "t": 45.6303,
+     "d": 0.1496,
+     "ci": 694
+    },
+    {
+     "text": "you",
+     "t": 45.7906,
+     "d": 0.1282,
+     "ci": 698
+    },
+    {
+     "text": "alive",
+     "t": 45.9295,
+     "d": 0.5235,
+     "ci": 702
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "text": "Why does the middle win? Look at one pair of rounds. The risky asset doubles. Half your money is in it, so the account grows fifty percent. Then it halves. Half your money is still in it, so the account shrinks twenty-five percent. One point five times zero point seven five equals one point one two five. Every pair of rounds multiplies your money by twelve and a half percent. That's about six percent per round, compounded. Twelve and a half percent, every two rounds, for twenty pairs. And where does the cash come from? From the wins. Every time the risky asset doubles, we skim a little off the top and park it. Then the dip is cheaper to buy. Last episode, volatility drag ate a positive edge. This time, the same volatility pays you. There's a name for it: volatility harvesting. You sell the winners and buy the losers, mechanically.",
+   "audio_s": 60.648,
+   "vo_at": 199.494,
+   "boundaries": [
+    {
+     "text": "Why",
+     "t": 0.0972,
+     "d": 0.2122,
+     "ci": 0
+    },
+    {
+     "text": "does",
+     "t": 0.3212,
+     "d": 0.1533,
+     "ci": 4
+    },
+    {
+     "text": "the",
+     "t": 0.4863,
+     "d": 0.0707,
+     "ci": 9
+    },
+    {
+     "text": "middle",
+     "t": 0.5689,
+     "d": 0.2476,
+     "ci": 13
+    },
+    {
+     "text": "win",
+     "t": 0.8283,
+     "d": 0.3302,
+     "ci": 20
+    },
+    {
+     "text": "Look",
+     "t": 1.9693,
+     "d": 0.2594,
+     "ci": 25
+    },
+    {
+     "text": "at",
+     "t": 2.2406,
+     "d": 0.0825,
+     "ci": 30
+    },
+    {
+     "text": "one",
+     "t": 2.3349,
+     "d": 0.2476,
+     "ci": 33
+    },
+    {
+     "text": "pair",
+     "t": 2.5943,
+     "d": 0.2476,
+     "ci": 37
+    },
+    {
+     "text": "of",
+     "t": 2.8538,
+     "d": 0.0825,
+     "ci": 42
+    },
+    {
+     "text": "rounds",
+     "t": 2.9481,
+     "d": 0.5778,
+     "ci": 45
+    },
+    {
+     "text": "The",
+     "t": 4.3396,
+     "d": 0.1297,
+     "ci": 53
+    },
+    {
+     "text": "risky",
+     "t": 4.4811,
+     "d": 0.401,
+     "ci": 57
+    },
+    {
+     "text": "asset",
+     "t": 4.8939,
+     "d": 0.4481,
+     "ci": 63
+    },
+    {
+     "text": "doubles",
+     "t": 5.3538,
+     "d": 0.5425,
+     "ci": 69
+    },
+    {
+     "text": "Half",
+     "t": 6.7099,
+     "d": 0.2594,
+     "ci": 78
+    },
+    {
+     "text": "your",
+     "t": 6.9811,
+     "d": 0.1179,
+     "ci": 83
+    },
+    {
+     "text": "money",
+     "t": 7.1108,
+     "d": 0.3066,
+     "ci": 88
+    },
+    {
+     "text": "is",
+     "t": 7.4292,
+     "d": 0.1297,
+     "ci": 94
+    },
+    {
+     "text": "in",
+     "t": 7.5708,
+     "d": 0.1297,
+     "ci": 97
+    },
+    {
+     "text": "it",
+     "t": 7.7123,
+     "d": 0.1297,
+     "ci": 100
+    },
+    {
+     "text": "so",
+     "t": 8.0542,
+     "d": 0.1533,
+     "ci": 104
+    },
+    {
+     "text": "the",
+     "t": 8.2193,
+     "d": 0.0943,
+     "ci": 107
+    },
+    {
+     "text": "account",
+     "t": 8.3255,
+     "d": 0.3538,
+     "ci": 111
+    },
+    {
+     "text": "grows",
+     "t": 8.691,
+     "d": 0.3066,
+     "ci": 119
+    },
+    {
+     "text": "fifty",
+     "t": 9.0094,
+     "d": 0.2948,
+     "ci": 125
+    },
+    {
+     "text": "percent",
+     "t": 9.316,
+     "d": 0.5425,
+     "ci": 131
+    },
+    {
+     "text": "Then",
+     "t": 10.6722,
+     "d": 0.224,
+     "ci": 140
+    },
+    {
+     "text": "it",
+     "t": 10.908,
+     "d": 0.0943,
+     "ci": 145
+    },
+    {
+     "text": "halves",
+     "t": 11.0142,
+     "d": 0.6132,
+     "ci": 148
+    },
+    {
+     "text": "Half",
+     "t": 12.441,
+     "d": 0.2594,
+     "ci": 156
+    },
+    {
+     "text": "your",
+     "t": 12.7122,
+     "d": 0.1179,
+     "ci": 161
+    },
+    {
+     "text": "money",
+     "t": 12.842,
+     "d": 0.283,
+     "ci": 166
+    },
+    {
+     "text": "is",
+     "t": 13.1368,
+     "d": 0.1061,
+     "ci": 172
+    },
+    {
+     "text": "still",
+     "t": 13.2547,
+     "d": 0.2476,
+     "ci": 175
+    },
+    {
+     "text": "in",
+     "t": 13.5142,
+     "d": 0.0943,
+     "ci": 181
+    },
+    {
+     "text": "it",
+     "t": 13.6203,
+     "d": 0.1179,
+     "ci": 184
+    },
+    {
+     "text": "so",
+     "t": 13.9622,
+     "d": 0.1415,
+     "ci": 188
+    },
+    {
+     "text": "the",
+     "t": 14.1156,
+     "d": 0.0943,
+     "ci": 191
+    },
+    {
+     "text": "account",
+     "t": 14.2217,
+     "d": 0.342,
+     "ci": 195
+    },
+    {
+     "text": "shrinks",
+     "t": 14.5755,
+     "d": 0.3538,
+     "ci": 203
+    },
+    {
+     "text": "twenty-five",
+     "t": 14.941,
+     "d": 0.5307,
+     "ci": 211
+    },
+    {
+     "text": "percent",
+     "t": 15.4835,
+     "d": 0.5425,
+     "ci": 223
+    },
+    {
+     "text": "One",
+     "t": 16.8396,
+     "d": 0.2948,
+     "ci": 232
+    },
+    {
+     "text": "point",
+     "t": 17.1462,
+     "d": 0.2712,
+     "ci": 236
+    },
+    {
+     "text": "five",
+     "t": 17.4292,
+     "d": 0.3538,
+     "ci": 242
+    },
+    {
+     "text": "times",
+     "t": 17.7948,
+     "d": 0.4128,
+     "ci": 247
+    },
+    {
+     "text": "zero",
+     "t": 18.2193,
+     "d": 0.3184,
+     "ci": 253
+    },
+    {
+     "text": "point",
+     "t": 18.5495,
+     "d": 0.2948,
+     "ci": 258
+    },
+    {
+     "text": "seven",
+     "t": 18.8561,
+     "d": 0.3774,
+     "ci": 264
+    },
+    {
+     "text": "five",
+     "t": 19.2453,
+     "d": 0.3892,
+     "ci": 270
+    },
+    {
+     "text": "equals",
+     "t": 19.6462,
+     "d": 0.3774,
+     "ci": 275
+    },
+    {
+     "text": "one",
+     "t": 20.0354,
+     "d": 0.2948,
+     "ci": 282
+    },
+    {
+     "text": "point",
+     "t": 20.342,
+     "d": 0.2948,
+     "ci": 286
+    },
+    {
+     "text": "one",
+     "t": 20.6486,
+     "d": 0.2712,
+     "ci": 292
+    },
+    {
+     "text": "two",
+     "t": 20.9316,
+     "d": 0.2594,
+     "ci": 296
+    },
+    {
+     "text": "five",
+     "t": 21.2028,
+     "d": 0.5071,
+     "ci": 300
+    },
+    {
+     "text": "Every",
+     "t": 22.5236,
+     "d": 0.2948,
+     "ci": 306
+    },
+    {
+     "text": "pair",
+     "t": 22.8302,
+     "d": 0.2476,
+     "ci": 312
+    },
+    {
+     "text": "of",
+     "t": 23.0896,
+     "d": 0.0943,
+     "ci": 317
+    },
+    {
+     "text": "rounds",
+     "t": 23.1958,
+     "d": 0.3302,
+     "ci": 320
+    },
+    {
+     "text": "multiplies",
+     "t": 23.5377,
+     "d": 0.5778,
+     "ci": 327
+    },
+    {
+     "text": "your",
+     "t": 24.1274,
+     "d": 0.1061,
+     "ci": 338
+    },
+    {
+     "text": "money",
+     "t": 24.2453,
+     "d": 0.3066,
+     "ci": 343
+    },
+    {
+     "text": "by",
+     "t": 24.5637,
+     "d": 0.1297,
+     "ci": 349
+    },
+    {
+     "text": "twelve",
+     "t": 24.7052,
+     "d": 0.4481,
+     "ci": 352
+    },
+    {
+     "text": "and",
+     "t": 25.1651,
+     "d": 0.0825,
+     "ci": 359
+    },
+    {
+     "text": "a",
+     "t": 25.2594,
+     "d": 0.0354,
+     "ci": 363
+    },
+    {
+     "text": "half",
+     "t": 25.3066,
+     "d": 0.2476,
+     "ci": 365
+    },
+    {
+     "text": "percent",
+     "t": 25.566,
+     "d": 0.5425,
+     "ci": 370
+    },
+    {
+     "text": "That's",
+     "t": 26.9222,
+     "d": 0.2594,
+     "ci": 379
+    },
+    {
+     "text": "about",
+     "t": 27.1934,
+     "d": 0.2476,
+     "ci": 386
+    },
+    {
+     "text": "six",
+     "t": 27.4528,
+     "d": 0.283,
+     "ci": 392
+    },
+    {
+     "text": "percent",
+     "t": 27.7476,
+     "d": 0.3892,
+     "ci": 396
+    },
+    {
+     "text": "per",
+     "t": 28.1486,
+     "d": 0.1533,
+     "ci": 404
+    },
+    {
+     "text": "round",
+     "t": 28.3137,
+     "d": 0.3892,
+     "ci": 408
+    },
+    {
+     "text": "compounded",
+     "t": 28.8679,
+     "d": 0.6722,
+     "ci": 415
+    },
+    {
+     "text": "Twelve",
+     "t": 30.3538,
+     "d": 0.3774,
+     "ci": 427
+    },
+    {
+     "text": "and",
+     "t": 30.7429,
+     "d": 0.0943,
+     "ci": 434
+    },
+    {
+     "text": "a",
+     "t": 30.849,
+     "d": 0.0354,
+     "ci": 438
+    },
+    {
+     "text": "half",
+     "t": 30.8962,
+     "d": 0.2594,
+     "ci": 440
+    },
+    {
+     "text": "percent",
+     "t": 31.1675,
+     "d": 0.4717,
+     "ci": 445
+    },
+    {
+     "text": "every",
+     "t": 31.8396,
+     "d": 0.283,
+     "ci": 454
+    },
+    {
+     "text": "two",
+     "t": 32.1344,
+     "d": 0.2358,
+     "ci": 460
+    },
+    {
+     "text": "rounds",
+     "t": 32.3821,
+     "d": 0.4953,
+     "ci": 464
+    },
+    {
+     "text": "for",
+     "t": 33.0425,
+     "d": 0.1887,
+     "ci": 472
+    },
+    {
+     "text": "twenty",
+     "t": 33.2429,
+     "d": 0.2594,
+     "ci": 476
+    },
+    {
+     "text": "pairs",
+     "t": 33.5142,
+     "d": 0.5543,
+     "ci": 483
+    },
+    {
+     "text": "And",
+     "t": 34.8821,
+     "d": 0.1651,
+     "ci": 490
+    },
+    {
+     "text": "where",
+     "t": 35.059,
+     "d": 0.1297,
+     "ci": 494
+    },
+    {
+     "text": "does",
+     "t": 35.2005,
+     "d": 0.1297,
+     "ci": 500
+    },
+    {
+     "text": "the",
+     "t": 35.342,
+     "d": 0.0825,
+     "ci": 505
+    },
+    {
+     "text": "cash",
+     "t": 35.4363,
+     "d": 0.3184,
+     "ci": 509
+    },
+    {
+     "text": "come",
+     "t": 35.7665,
+     "d": 0.2005,
+     "ci": 514
+    },
+    {
+     "text": "from",
+     "t": 35.9788,
+     "d": 0.3302,
+     "ci": 519
+    },
+    {
+     "text": "From",
+     "t": 37.1226,
+     "d": 0.2594,
+     "ci": 525
+    },
+    {
+     "text": "the",
+     "t": 37.3939,
+     "d": 0.0943,
+     "ci": 530
+    },
+    {
+     "text": "wins",
+     "t": 37.5,
+     "d": 0.5425,
+     "ci": 534
+    },
+    {
+     "text": "Every",
+     "t": 38.8561,
+     "d": 0.283,
+     "ci": 540
+    },
+    {
+     "text": "time",
+     "t": 39.151,
+     "d": 0.283,
+     "ci": 546
+    },
+    {
+     "text": "the",
+     "t": 39.4457,
+     "d": 0.0825,
+     "ci": 551
+    },
+    {
+     "text": "risky",
+     "t": 39.5401,
+     "d": 0.3892,
+     "ci": 555
+    },
+    {
+     "text": "asset",
+     "t": 39.941,
+     "d": 0.4245,
+     "ci": 561
+    },
+    {
+     "text": "doubles",
+     "t": 40.3774,
+     "d": 0.4245,
+     "ci": 567
+    },
+    {
+     "text": "we",
+     "t": 40.9906,
+     "d": 0.1415,
+     "ci": 576
+    },
+    {
+     "text": "skim",
+     "t": 41.1439,
+     "d": 0.224,
+     "ci": 579
+    },
+    {
+     "text": "a",
+     "t": 41.3797,
+     "d": 0.059,
+     "ci": 584
+    },
+    {
+     "text": "little",
+     "t": 41.4505,
+     "d": 0.2476,
+     "ci": 586
+    },
+    {
+     "text": "off",
+     "t": 41.7099,
+     "d": 0.1651,
+     "ci": 593
+    },
+    {
+     "text": "the",
+     "t": 41.8868,
+     "d": 0.0943,
+     "ci": 597
+    },
+    {
+     "text": "top",
+     "t": 41.9929,
+     "d": 0.283,
+     "ci": 601
+    },
+    {
+     "text": "and",
+     "t": 42.2878,
+     "d": 0.1061,
+     "ci": 605
+    },
+    {
+     "text": "park",
+     "t": 42.4057,
+     "d": 0.283,
+     "ci": 609
+    },
+    {
+     "text": "it",
+     "t": 42.7005,
+     "d": 0.2005,
+     "ci": 614
+    },
+    {
+     "text": "Then",
+     "t": 43.7146,
+     "d": 0.2476,
+     "ci": 618
+    },
+    {
+     "text": "the",
+     "t": 43.974,
+     "d": 0.1179,
+     "ci": 623
+    },
+    {
+     "text": "dip",
+     "t": 44.1038,
+     "d": 0.2122,
+     "ci": 627
+    },
+    {
+     "text": "is",
+     "t": 44.3278,
+     "d": 0.1415,
+     "ci": 631
+    },
+    {
+     "text": "cheaper",
+     "t": 44.4811,
+     "d": 0.342,
+     "ci": 634
+    },
+    {
+     "text": "to",
+     "t": 44.8349,
+     "d": 0.1179,
+     "ci": 642
+    },
+    {
+     "text": "buy",
+     "t": 44.9646,
+     "d": 0.3656,
+     "ci": 645
+    },
+    {
+     "text": "Last",
+     "t": 46.1557,
+     "d": 0.3774,
+     "ci": 650
+    },
+    {
+     "text": "episode",
+     "t": 46.5448,
+     "d": 0.5307,
+     "ci": 655
+    },
+    {
+     "text": "volatility",
+     "t": 47.2878,
+     "d": 0.6486,
+     "ci": 664
+    },
+    {
+     "text": "drag",
+     "t": 47.9481,
+     "d": 0.342,
+     "ci": 675
+    },
+    {
+     "text": "ate",
+     "t": 48.3019,
+     "d": 0.1297,
+     "ci": 680
+    },
+    {
+     "text": "a",
+     "t": 48.4434,
+     "d": 0.059,
+     "ci": 684
+    },
+    {
+     "text": "positive",
+     "t": 48.5142,
+     "d": 0.4953,
+     "ci": 686
+    },
+    {
+     "text": "edge",
+     "t": 49.0212,
+     "d": 0.4363,
+     "ci": 695
+    },
+    {
+     "text": "This",
+     "t": 50.2712,
+     "d": 0.2476,
+     "ci": 701
+    },
+    {
+     "text": "time",
+     "t": 50.5307,
+     "d": 0.3774,
+     "ci": 706
+    },
+    {
+     "text": "the",
+     "t": 51.1085,
+     "d": 0.0943,
+     "ci": 712
+    },
+    {
+     "text": "same",
+     "t": 51.2146,
+     "d": 0.283,
+     "ci": 716
+    },
+    {
+     "text": "volatility",
+     "t": 51.5094,
+     "d": 0.6368,
+     "ci": 721
+    },
+    {
+     "text": "pays",
+     "t": 52.158,
+     "d": 0.3774,
+     "ci": 732
+    },
+    {
+     "text": "you",
+     "t": 52.5472,
+     "d": 0.283,
+     "ci": 737
+    },
+    {
+     "text": "There's",
+     "t": 53.6439,
+     "d": 0.2358,
+     "ci": 742
+    },
+    {
+     "text": "a",
+     "t": 53.8915,
+     "d": 0.0354,
+     "ci": 750
+    },
+    {
+     "text": "name",
+     "t": 53.9387,
+     "d": 0.3184,
+     "ci": 752
+    },
+    {
+     "text": "for",
+     "t": 54.2689,
+     "d": 0.2476,
+     "ci": 757
+    },
+    {
+     "text": "it",
+     "t": 54.5283,
+     "d": 0.1061,
+     "ci": 761
+    },
+    {
+     "text": "volatility",
+     "t": 54.8585,
+     "d": 0.684,
+     "ci": 765
+    },
+    {
+     "text": "harvesting",
+     "t": 55.5543,
+     "d": 0.6368,
+     "ci": 776
+    },
+    {
+     "text": "You",
+     "t": 57.0047,
+     "d": 0.1769,
+     "ci": 788
+    },
+    {
+     "text": "sell",
+     "t": 57.1934,
+     "d": 0.2712,
+     "ci": 792
+    },
+    {
+     "text": "the",
+     "t": 57.4764,
+     "d": 0.0943,
+     "ci": 797
+    },
+    {
+     "text": "winners",
+     "t": 57.5825,
+     "d": 0.3892,
+     "ci": 801
+    },
+    {
+     "text": "and",
+     "t": 57.9835,
+     "d": 0.1533,
+     "ci": 809
+    },
+    {
+     "text": "buy",
+     "t": 58.1486,
+     "d": 0.1651,
+     "ci": 813
+    },
+    {
+     "text": "the",
+     "t": 58.3255,
+     "d": 0.1061,
+     "ci": 817
+    },
+    {
+     "text": "losers",
+     "t": 58.4434,
+     "d": 0.5189,
+     "ci": 821
+    },
+    {
+     "text": "mechanically",
+     "t": 59.092,
+     "d": 0.7429,
+     "ci": 829
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "text": "But hold on. We used a tidy alternating pattern. Isn't that cherry-picked? Let's test it. One thousand random paths. Same asset, forty flips each, order shuffled. Same coin, same odds, different order. Here's the spread. The fifty-fifty portfolio finishes with a median of one hundred and five thousand dollars. The all-in investor's median is ten thousand. In eighty-six percent of paths, rebalancing beats going all in. And going all in loses money about forty-three percent of the time. Rebalancing loses money fourteen percent of the time. The best paths are wild. The top tenth of rebalanced paths clears one point seven million dollars. The worst are ugly. The bottom tenth ends near sixty-six hundred dollars. But the middle of the distribution is no accident. It's the same math, every single time.",
+   "audio_s": 52.176,
+   "vo_at": 261.642,
+   "boundaries": [
+    {
+     "text": "But",
+     "t": 0.0913,
+     "d": 0.124,
+     "ci": 0
+    },
+    {
+     "text": "hold",
+     "t": 0.2256,
+     "d": 0.2479,
+     "ci": 4
+    },
+    {
+     "text": "on",
+     "t": 0.4839,
+     "d": 0.3099,
+     "ci": 9
+    },
+    {
+     "text": "We",
+     "t": 1.4979,
+     "d": 0.1446,
+     "ci": 13
+    },
+    {
+     "text": "used",
+     "t": 1.6529,
+     "d": 0.2273,
+     "ci": 16
+    },
+    {
+     "text": "a",
+     "t": 1.8905,
+     "d": 0.0517,
+     "ci": 21
+    },
+    {
+     "text": "tidy",
+     "t": 1.9525,
+     "d": 0.3099,
+     "ci": 23
+    },
+    {
+     "text": "alternating",
+     "t": 2.2727,
+     "d": 0.4649,
+     "ci": 28
+    },
+    {
+     "text": "pattern",
+     "t": 2.7479,
+     "d": 0.4029,
+     "ci": 40
+    },
+    {
+     "text": "Isn't",
+     "t": 3.8636,
+     "d": 0.2273,
+     "ci": 49
+    },
+    {
+     "text": "that",
+     "t": 4.1013,
+     "d": 0.1446,
+     "ci": 55
+    },
+    {
+     "text": "cherry-picked",
+     "t": 4.2562,
+     "d": 0.6612,
+     "ci": 60
+    },
+    {
+     "text": "Let's",
+     "t": 5.6302,
+     "d": 0.2582,
+     "ci": 75
+    },
+    {
+     "text": "test",
+     "t": 5.8987,
+     "d": 0.2789,
+     "ci": 81
+    },
+    {
+     "text": "it",
+     "t": 6.188,
+     "d": 0.1653,
+     "ci": 86
+    },
+    {
+     "text": "One",
+     "t": 7.0661,
+     "d": 0.2376,
+     "ci": 90
+    },
+    {
+     "text": "thousand",
+     "t": 7.314,
+     "d": 0.3925,
+     "ci": 94
+    },
+    {
+     "text": "random",
+     "t": 7.717,
+     "d": 0.3306,
+     "ci": 103
+    },
+    {
+     "text": "paths",
+     "t": 8.0578,
+     "d": 0.5165,
+     "ci": 110
+    },
+    {
+     "text": "Same",
+     "t": 9.2872,
+     "d": 0.3202,
+     "ci": 117
+    },
+    {
+     "text": "asset",
+     "t": 9.6177,
+     "d": 0.4442,
+     "ci": 122
+    },
+    {
+     "text": "forty",
+     "t": 10.2686,
+     "d": 0.2893,
+     "ci": 129
+    },
+    {
+     "text": "flips",
+     "t": 10.5682,
+     "d": 0.2996,
+     "ci": 135
+    },
+    {
+     "text": "each",
+     "t": 10.8781,
+     "d": 0.2893,
+     "ci": 141
+    },
+    {
+     "text": "order",
+     "t": 11.3017,
+     "d": 0.2066,
+     "ci": 147
+    },
+    {
+     "text": "shuffled",
+     "t": 11.5186,
+     "d": 0.4752,
+     "ci": 153
+    },
+    {
+     "text": "Same",
+     "t": 12.7066,
+     "d": 0.3513,
+     "ci": 163
+    },
+    {
+     "text": "coin",
+     "t": 13.0682,
+     "d": 0.3513,
+     "ci": 168
+    },
+    {
+     "text": "same",
+     "t": 13.6157,
+     "d": 0.2479,
+     "ci": 174
+    },
+    {
+     "text": "odds",
+     "t": 13.874,
+     "d": 0.3513,
+     "ci": 179
+    },
+    {
+     "text": "different",
+     "t": 14.3905,
+     "d": 0.2686,
+     "ci": 185
+    },
+    {
+     "text": "order",
+     "t": 14.6694,
+     "d": 0.3616,
+     "ci": 195
+    },
+    {
+     "text": "Here's",
+     "t": 15.7438,
+     "d": 0.2582,
+     "ci": 202
+    },
+    {
+     "text": "the",
+     "t": 16.0124,
+     "d": 0.0826,
+     "ci": 209
+    },
+    {
+     "text": "spread",
+     "t": 16.1054,
+     "d": 0.4442,
+     "ci": 213
+    },
+    {
+     "text": "The",
+     "t": 17.2624,
+     "d": 0.1136,
+     "ci": 221
+    },
+    {
+     "text": "fifty-fifty",
+     "t": 17.3864,
+     "d": 0.6198,
+     "ci": 225
+    },
+    {
+     "text": "portfolio",
+     "t": 18.0165,
+     "d": 0.5992,
+     "ci": 237
+    },
+    {
+     "text": "finishes",
+     "t": 18.626,
+     "d": 0.4649,
+     "ci": 247
+    },
+    {
+     "text": "with",
+     "t": 19.1013,
+     "d": 0.1033,
+     "ci": 256
+    },
+    {
+     "text": "a",
+     "t": 19.2149,
+     "d": 0.0413,
+     "ci": 261
+    },
+    {
+     "text": "median",
+     "t": 19.2665,
+     "d": 0.3409,
+     "ci": 263
+    },
+    {
+     "text": "of",
+     "t": 19.6178,
+     "d": 0.093,
+     "ci": 270
+    },
+    {
+     "text": "one",
+     "t": 19.7211,
+     "d": 0.155,
+     "ci": 273
+    },
+    {
+     "text": "hundred",
+     "t": 19.8864,
+     "d": 0.217,
+     "ci": 277
+    },
+    {
+     "text": "and",
+     "t": 20.1136,
+     "d": 0.0826,
+     "ci": 285
+    },
+    {
+     "text": "five",
+     "t": 20.2066,
+     "d": 0.2789,
+     "ci": 289
+    },
+    {
+     "text": "thousand",
+     "t": 20.4959,
+     "d": 0.3409,
+     "ci": 294
+    },
+    {
+     "text": "dollars",
+     "t": 20.8471,
+     "d": 0.4442,
+     "ci": 303
+    },
+    {
+     "text": "The",
+     "t": 22.0041,
+     "d": 0.124,
+     "ci": 312
+    },
+    {
+     "text": "all-in",
+     "t": 22.1384,
+     "d": 0.2996,
+     "ci": 316
+    },
+    {
+     "text": "investor's",
+     "t": 22.4483,
+     "d": 0.4545,
+     "ci": 323
+    },
+    {
+     "text": "median",
+     "t": 22.9132,
+     "d": 0.3409,
+     "ci": 334
+    },
+    {
+     "text": "is",
+     "t": 23.2645,
+     "d": 0.1343,
+     "ci": 341
+    },
+    {
+     "text": "ten",
+     "t": 23.4091,
+     "d": 0.217,
+     "ci": 344
+    },
+    {
+     "text": "thousand",
+     "t": 23.6364,
+     "d": 0.4959,
+     "ci": 348
+    },
+    {
+     "text": "In",
+     "t": 24.845,
+     "d": 0.186,
+     "ci": 358
+    },
+    {
+     "text": "eighty-six",
+     "t": 25.0413,
+     "d": 0.4029,
+     "ci": 361
+    },
+    {
+     "text": "percent",
+     "t": 25.4545,
+     "d": 0.3099,
+     "ci": 372
+    },
+    {
+     "text": "of",
+     "t": 25.7748,
+     "d": 0.0723,
+     "ci": 380
+    },
+    {
+     "text": "paths",
+     "t": 25.8575,
+     "d": 0.4132,
+     "ci": 383
+    },
+    {
+     "text": "rebalancing",
+     "t": 26.4773,
+     "d": 0.5992,
+     "ci": 390
+    },
+    {
+     "text": "beats",
+     "t": 27.0868,
+     "d": 0.2686,
+     "ci": 402
+    },
+    {
+     "text": "going",
+     "t": 27.3657,
+     "d": 0.2479,
+     "ci": 408
+    },
+    {
+     "text": "all",
+     "t": 27.624,
+     "d": 0.1756,
+     "ci": 414
+    },
+    {
+     "text": "in",
+     "t": 27.8099,
+     "d": 0.2376,
+     "ci": 418
+    },
+    {
+     "text": "And",
+     "t": 28.7603,
+     "d": 0.124,
+     "ci": 422
+    },
+    {
+     "text": "going",
+     "t": 28.8946,
+     "d": 0.2686,
+     "ci": 426
+    },
+    {
+     "text": "all",
+     "t": 29.1735,
+     "d": 0.186,
+     "ci": 432
+    },
+    {
+     "text": "in",
+     "t": 29.3698,
+     "d": 0.1033,
+     "ci": 436
+    },
+    {
+     "text": "loses",
+     "t": 29.4835,
+     "d": 0.2996,
+     "ci": 439
+    },
+    {
+     "text": "money",
+     "t": 29.7934,
+     "d": 0.2479,
+     "ci": 445
+    },
+    {
+     "text": "about",
+     "t": 30.0517,
+     "d": 0.2066,
+     "ci": 451
+    },
+    {
+     "text": "forty-three",
+     "t": 30.2686,
+     "d": 0.4649,
+     "ci": 457
+    },
+    {
+     "text": "percent",
+     "t": 30.7438,
+     "d": 0.3306,
+     "ci": 469
+    },
+    {
+     "text": "of",
+     "t": 31.0847,
+     "d": 0.062,
+     "ci": 477
+    },
+    {
+     "text": "the",
+     "t": 31.157,
+     "d": 0.062,
+     "ci": 480
+    },
+    {
+     "text": "time",
+     "t": 31.2293,
+     "d": 0.3719,
+     "ci": 484
+    },
+    {
+     "text": "Rebalancing",
+     "t": 32.314,
+     "d": 0.6715,
+     "ci": 490
+    },
+    {
+     "text": "loses",
+     "t": 32.9959,
+     "d": 0.3202,
+     "ci": 502
+    },
+    {
+     "text": "money",
+     "t": 33.3265,
+     "d": 0.217,
+     "ci": 508
+    },
+    {
+     "text": "fourteen",
+     "t": 33.5537,
+     "d": 0.4132,
+     "ci": 514
+    },
+    {
+     "text": "percent",
+     "t": 33.9773,
+     "d": 0.3099,
+     "ci": 523
+    },
+    {
+     "text": "of",
+     "t": 34.2975,
+     "d": 0.062,
+     "ci": 531
+    },
+    {
+     "text": "the",
+     "t": 34.3698,
+     "d": 0.062,
+     "ci": 534
+    },
+    {
+     "text": "time",
+     "t": 34.4422,
+     "d": 0.3822,
+     "ci": 538
+    },
+    {
+     "text": "The",
+     "t": 35.5372,
+     "d": 0.1136,
+     "ci": 544
+    },
+    {
+     "text": "best",
+     "t": 35.6612,
+     "d": 0.2686,
+     "ci": 548
+    },
+    {
+     "text": "paths",
+     "t": 35.9401,
+     "d": 0.3822,
+     "ci": 553
+    },
+    {
+     "text": "are",
+     "t": 36.3327,
+     "d": 0.1033,
+     "ci": 559
+    },
+    {
+     "text": "wild",
+     "t": 36.4463,
+     "d": 0.4545,
+     "ci": 563
+    },
+    {
+     "text": "The",
+     "t": 37.6136,
+     "d": 0.124,
+     "ci": 569
+    },
+    {
+     "text": "top",
+     "t": 37.7479,
+     "d": 0.2479,
+     "ci": 573
+    },
+    {
+     "text": "tenth",
+     "t": 38.0062,
+     "d": 0.2273,
+     "ci": 577
+    },
+    {
+     "text": "of",
+     "t": 38.2438,
+     "d": 0.1033,
+     "ci": 583
+    },
+    {
+     "text": "rebalanced",
+     "t": 38.3575,
+     "d": 0.5165,
+     "ci": 586
+    },
+    {
+     "text": "paths",
+     "t": 38.8843,
+     "d": 0.3409,
+     "ci": 597
+    },
+    {
+     "text": "clears",
+     "t": 39.2355,
+     "d": 0.3202,
+     "ci": 603
+    },
+    {
+     "text": "one",
+     "t": 39.5661,
+     "d": 0.2273,
+     "ci": 610
+    },
+    {
+     "text": "point",
+     "t": 39.8037,
+     "d": 0.2273,
+     "ci": 614
+    },
+    {
+     "text": "seven",
+     "t": 40.0413,
+     "d": 0.2893,
+     "ci": 620
+    },
+    {
+     "text": "million",
+     "t": 40.3409,
+     "d": 0.2789,
+     "ci": 626
+    },
+    {
+     "text": "dollars",
+     "t": 40.6302,
+     "d": 0.4752,
+     "ci": 634
+    },
+    {
+     "text": "The",
+     "t": 41.8182,
+     "d": 0.1136,
+     "ci": 643
+    },
+    {
+     "text": "worst",
+     "t": 41.9422,
+     "d": 0.3202,
+     "ci": 647
+    },
+    {
+     "text": "are",
+     "t": 42.2728,
+     "d": 0.1343,
+     "ci": 653
+    },
+    {
+     "text": "ugly",
+     "t": 42.4174,
+     "d": 0.4029,
+     "ci": 657
+    },
+    {
+     "text": "The",
+     "t": 43.533,
+     "d": 0.1136,
+     "ci": 663
+    },
+    {
+     "text": "bottom",
+     "t": 43.657,
+     "d": 0.2893,
+     "ci": 667
+    },
+    {
+     "text": "tenth",
+     "t": 43.9566,
+     "d": 0.2789,
+     "ci": 674
+    },
+    {
+     "text": "ends",
+     "t": 44.2459,
+     "d": 0.2686,
+     "ci": 680
+    },
+    {
+     "text": "near",
+     "t": 44.5248,
+     "d": 0.186,
+     "ci": 685
+    },
+    {
+     "text": "sixty-six",
+     "t": 44.7211,
+     "d": 0.5372,
+     "ci": 690
+    },
+    {
+     "text": "hundred",
+     "t": 45.2686,
+     "d": 0.2376,
+     "ci": 700
+    },
+    {
+     "text": "dollars",
+     "t": 45.5165,
+     "d": 0.4752,
+     "ci": 708
+    },
+    {
+     "text": "But",
+     "t": 46.7045,
+     "d": 0.124,
+     "ci": 717
+    },
+    {
+     "text": "the",
+     "t": 46.8388,
+     "d": 0.062,
+     "ci": 721
+    },
+    {
+     "text": "middle",
+     "t": 46.9112,
+     "d": 0.217,
+     "ci": 725
+    },
+    {
+     "text": "of",
+     "t": 47.1384,
+     "d": 0.0723,
+     "ci": 732
+    },
+    {
+     "text": "the",
+     "t": 47.2211,
+     "d": 0.0723,
+     "ci": 735
+    },
+    {
+     "text": "distribution",
+     "t": 47.3037,
+     "d": 0.5682,
+     "ci": 739
+    },
+    {
+     "text": "is",
+     "t": 47.8822,
+     "d": 0.1136,
+     "ci": 752
+    },
+    {
+     "text": "no",
+     "t": 48.0062,
+     "d": 0.186,
+     "ci": 755
+    },
+    {
+     "text": "accident",
+     "t": 48.2025,
+     "d": 0.5475,
+     "ci": 758
+    },
+    {
+     "text": "It's",
+     "t": 49.4628,
+     "d": 0.186,
+     "ci": 768
+    },
+    {
+     "text": "the",
+     "t": 49.6591,
+     "d": 0.1033,
+     "ci": 773
+    },
+    {
+     "text": "same",
+     "t": 49.7728,
+     "d": 0.2582,
+     "ci": 777
+    },
+    {
+     "text": "math",
+     "t": 50.0413,
+     "d": 0.3409,
+     "ci": 782
+    },
+    {
+     "text": "every",
+     "t": 50.5269,
+     "d": 0.2376,
+     "ci": 788
+    },
+    {
+     "text": "single",
+     "t": 50.7748,
+     "d": 0.2996,
+     "ci": 794
+    },
+    {
+     "text": "time",
+     "t": 51.0847,
+     "d": 0.3822,
+     "ci": 801
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "text": "Now the reality check. Real markets don't double and halve. So let's use a calmer asset: up twenty percent, down sixteen point six seven. That asset has zero growth, exactly like before. All in, you still end with ten thousand dollars. Rebalanced, you end with eleven thousand eight hundred and five. An eighteen percent gain, from an asset that returns nothing. Now add friction. Every rebalance costs a fee. At zero point one percent, the gain barely moves. At half a percent, eleven thousand six hundred ninety-eight. At one percent, you're at eleven thousand five hundred ninety-two. At three percent, eleven thousand one hundred seventy-seven. The break-even fee is about nine percent, and no real broker charges that. Taxes bite harder. Tax the gains on every sale at fifteen percent, and you keep eleven thousand five hundred sixteen. Still ahead. But here's the catch. Rebalancing is not free money. In a trending market, the cash sleeve drags you down. Take an asset that climbs twenty-five percent and dips ten. All in: one hundred and five thousand. Rebalanced: about thirty-seven thousand eight hundred. You lag by sixty-four percent. And frequency matters too. Rebalance every round, and the median is one hundred and five thousand. Every four rounds, about sixty-nine thousand. Every ten rounds, about thirty-nine thousand. Never: ten thousand.",
+   "audio_s": 86.976,
+   "vo_at": 315.318,
+   "boundaries": [
+    {
+     "text": "Now",
+     "t": 0.0907,
+     "d": 0.2845,
+     "ci": 0
+    },
+    {
+     "text": "the",
+     "t": 0.3854,
+     "d": 0.0915,
+     "ci": 4
+    },
+    {
+     "text": "reality",
+     "t": 0.487,
+     "d": 0.4268,
+     "ci": 8
+    },
+    {
+     "text": "check",
+     "t": 0.924,
+     "d": 0.3862,
+     "ci": 16
+    },
+    {
+     "text": "Real",
+     "t": 2.002,
+     "d": 0.2744,
+     "ci": 23
+    },
+    {
+     "text": "markets",
+     "t": 2.2866,
+     "d": 0.3658,
+     "ci": 28
+    },
+    {
+     "text": "don't",
+     "t": 2.6626,
+     "d": 0.2134,
+     "ci": 36
+    },
+    {
+     "text": "double",
+     "t": 2.8862,
+     "d": 0.2642,
+     "ci": 42
+    },
+    {
+     "text": "and",
+     "t": 3.1606,
+     "d": 0.0711,
+     "ci": 49
+    },
+    {
+     "text": "halve",
+     "t": 3.2419,
+     "d": 0.4065,
+     "ci": 53
+    },
+    {
+     "text": "So",
+     "t": 4.3496,
+     "d": 0.2032,
+     "ci": 60
+    },
+    {
+     "text": "let's",
+     "t": 4.563,
+     "d": 0.2134,
+     "ci": 63
+    },
+    {
+     "text": "use",
+     "t": 4.7866,
+     "d": 0.1525,
+     "ci": 69
+    },
+    {
+     "text": "a",
+     "t": 4.9492,
+     "d": 0.0508,
+     "ci": 73
+    },
+    {
+     "text": "calmer",
+     "t": 5.0102,
+     "d": 0.3455,
+     "ci": 75
+    },
+    {
+     "text": "asset",
+     "t": 5.3658,
+     "d": 0.3658,
+     "ci": 82
+    },
+    {
+     "text": "up",
+     "t": 5.9451,
+     "d": 0.1321,
+     "ci": 89
+    },
+    {
+     "text": "twenty",
+     "t": 6.0874,
+     "d": 0.2338,
+     "ci": 92
+    },
+    {
+     "text": "percent",
+     "t": 6.3313,
+     "d": 0.4167,
+     "ci": 99
+    },
+    {
+     "text": "down",
+     "t": 6.8394,
+     "d": 0.2236,
+     "ci": 108
+    },
+    {
+     "text": "sixteen",
+     "t": 7.0732,
+     "d": 0.4573,
+     "ci": 113
+    },
+    {
+     "text": "point",
+     "t": 7.5407,
+     "d": 0.2032,
+     "ci": 121
+    },
+    {
+     "text": "six",
+     "t": 7.7541,
+     "d": 0.2642,
+     "ci": 127
+    },
+    {
+     "text": "seven",
+     "t": 8.0285,
+     "d": 0.3354,
+     "ci": 131
+    },
+    {
+     "text": "That",
+     "t": 9.065,
+     "d": 0.2338,
+     "ci": 138
+    },
+    {
+     "text": "asset",
+     "t": 9.309,
+     "d": 0.3557,
+     "ci": 143
+    },
+    {
+     "text": "has",
+     "t": 9.6748,
+     "d": 0.1829,
+     "ci": 149
+    },
+    {
+     "text": "zero",
+     "t": 9.8679,
+     "d": 0.2744,
+     "ci": 153
+    },
+    {
+     "text": "growth",
+     "t": 10.1525,
+     "d": 0.376,
+     "ci": 158
+    },
+    {
+     "text": "exactly",
+     "t": 10.7012,
+     "d": 0.4268,
+     "ci": 166
+    },
+    {
+     "text": "like",
+     "t": 11.1382,
+     "d": 0.2134,
+     "ci": 174
+    },
+    {
+     "text": "before",
+     "t": 11.3618,
+     "d": 0.4573,
+     "ci": 179
+    },
+    {
+     "text": "All",
+     "t": 12.5203,
+     "d": 0.2338,
+     "ci": 187
+    },
+    {
+     "text": "in",
+     "t": 12.7642,
+     "d": 0.1931,
+     "ci": 191
+    },
+    {
+     "text": "you",
+     "t": 13.1809,
+     "d": 0.0813,
+     "ci": 195
+    },
+    {
+     "text": "still",
+     "t": 13.2724,
+     "d": 0.2947,
+     "ci": 199
+    },
+    {
+     "text": "end",
+     "t": 13.5772,
+     "d": 0.1931,
+     "ci": 205
+    },
+    {
+     "text": "with",
+     "t": 13.7805,
+     "d": 0.1321,
+     "ci": 209
+    },
+    {
+     "text": "ten",
+     "t": 13.9228,
+     "d": 0.2236,
+     "ci": 214
+    },
+    {
+     "text": "thousand",
+     "t": 14.1565,
+     "d": 0.3354,
+     "ci": 218
+    },
+    {
+     "text": "dollars",
+     "t": 14.502,
+     "d": 0.4573,
+     "ci": 227
+    },
+    {
+     "text": "Rebalanced",
+     "t": 15.6606,
+     "d": 0.6504,
+     "ci": 236
+    },
+    {
+     "text": "you",
+     "t": 16.4634,
+     "d": 0.1321,
+     "ci": 248
+    },
+    {
+     "text": "end",
+     "t": 16.6057,
+     "d": 0.2032,
+     "ci": 252
+    },
+    {
+     "text": "with",
+     "t": 16.8191,
+     "d": 0.1016,
+     "ci": 256
+    },
+    {
+     "text": "eleven",
+     "t": 16.9309,
+     "d": 0.315,
+     "ci": 261
+    },
+    {
+     "text": "thousand",
+     "t": 17.2561,
+     "d": 0.3862,
+     "ci": 268
+    },
+    {
+     "text": "eight",
+     "t": 17.6525,
+     "d": 0.1118,
+     "ci": 277
+    },
+    {
+     "text": "hundred",
+     "t": 17.7744,
+     "d": 0.2338,
+     "ci": 283
+    },
+    {
+     "text": "and",
+     "t": 18.0183,
+     "d": 0.0813,
+     "ci": 291
+    },
+    {
+     "text": "five",
+     "t": 18.1097,
+     "d": 0.4573,
+     "ci": 295
+    },
+    {
+     "text": "An",
+     "t": 19.2683,
+     "d": 0.1727,
+     "ci": 301
+    },
+    {
+     "text": "eighteen",
+     "t": 19.4512,
+     "d": 0.3658,
+     "ci": 304
+    },
+    {
+     "text": "percent",
+     "t": 19.8272,
+     "d": 0.3252,
+     "ci": 313
+    },
+    {
+     "text": "gain",
+     "t": 20.1626,
+     "d": 0.2845,
+     "ci": 321
+    },
+    {
+     "text": "from",
+     "t": 20.6504,
+     "d": 0.1321,
+     "ci": 327
+    },
+    {
+     "text": "an",
+     "t": 20.7927,
+     "d": 0.0915,
+     "ci": 332
+    },
+    {
+     "text": "asset",
+     "t": 20.8943,
+     "d": 0.3658,
+     "ci": 335
+    },
+    {
+     "text": "that",
+     "t": 21.2703,
+     "d": 0.1321,
+     "ci": 341
+    },
+    {
+     "text": "returns",
+     "t": 21.4126,
+     "d": 0.3658,
+     "ci": 346
+    },
+    {
+     "text": "nothing",
+     "t": 21.7886,
+     "d": 0.3862,
+     "ci": 354
+    },
+    {
+     "text": "Now",
+     "t": 22.876,
+     "d": 0.2947,
+     "ci": 363
+    },
+    {
+     "text": "add",
+     "t": 23.1809,
+     "d": 0.2032,
+     "ci": 367
+    },
+    {
+     "text": "friction",
+     "t": 23.3943,
+     "d": 0.4776,
+     "ci": 371
+    },
+    {
+     "text": "Every",
+     "t": 24.5732,
+     "d": 0.315,
+     "ci": 381
+    },
+    {
+     "text": "rebalance",
+     "t": 24.8984,
+     "d": 0.5183,
+     "ci": 387
+    },
+    {
+     "text": "costs",
+     "t": 25.4268,
+     "d": 0.3354,
+     "ci": 397
+    },
+    {
+     "text": "a",
+     "t": 25.7724,
+     "d": 0.061,
+     "ci": 403
+    },
+    {
+     "text": "fee",
+     "t": 25.8435,
+     "d": 0.3455,
+     "ci": 405
+    },
+    {
+     "text": "At",
+     "t": 26.8903,
+     "d": 0.1626,
+     "ci": 410
+    },
+    {
+     "text": "zero",
+     "t": 27.063,
+     "d": 0.3252,
+     "ci": 413
+    },
+    {
+     "text": "point",
+     "t": 27.3984,
+     "d": 0.2541,
+     "ci": 418
+    },
+    {
+     "text": "one",
+     "t": 27.6626,
+     "d": 0.2032,
+     "ci": 424
+    },
+    {
+     "text": "percent",
+     "t": 27.876,
+     "d": 0.4065,
+     "ci": 428
+    },
+    {
+     "text": "the",
+     "t": 28.4756,
+     "d": 0.0915,
+     "ci": 437
+    },
+    {
+     "text": "gain",
+     "t": 28.5772,
+     "d": 0.2541,
+     "ci": 441
+    },
+    {
+     "text": "barely",
+     "t": 28.8415,
+     "d": 0.2642,
+     "ci": 446
+    },
+    {
+     "text": "moves",
+     "t": 29.1158,
+     "d": 0.4776,
+     "ci": 453
+    },
+    {
+     "text": "At",
+     "t": 30.2947,
+     "d": 0.1525,
+     "ci": 460
+    },
+    {
+     "text": "half",
+     "t": 30.4573,
+     "d": 0.2236,
+     "ci": 463
+    },
+    {
+     "text": "a",
+     "t": 30.691,
+     "d": 0.0508,
+     "ci": 468
+    },
+    {
+     "text": "percent",
+     "t": 30.752,
+     "d": 0.4167,
+     "ci": 470
+    },
+    {
+     "text": "eleven",
+     "t": 31.3618,
+     "d": 0.315,
+     "ci": 479
+    },
+    {
+     "text": "thousand",
+     "t": 31.687,
+     "d": 0.376,
+     "ci": 486
+    },
+    {
+     "text": "six",
+     "t": 32.0732,
+     "d": 0.2338,
+     "ci": 495
+    },
+    {
+     "text": "hundred",
+     "t": 32.3171,
+     "d": 0.2541,
+     "ci": 499
+    },
+    {
+     "text": "ninety-eight",
+     "t": 32.5813,
+     "d": 0.5081,
+     "ci": 507
+    },
+    {
+     "text": "At",
+     "t": 33.7907,
+     "d": 0.1525,
+     "ci": 521
+    },
+    {
+     "text": "one",
+     "t": 33.9532,
+     "d": 0.1931,
+     "ci": 524
+    },
+    {
+     "text": "percent",
+     "t": 34.1565,
+     "d": 0.4065,
+     "ci": 528
+    },
+    {
+     "text": "you're",
+     "t": 34.7561,
+     "d": 0.1727,
+     "ci": 537
+    },
+    {
+     "text": "at",
+     "t": 34.939,
+     "d": 0.061,
+     "ci": 544
+    },
+    {
+     "text": "eleven",
+     "t": 35.0102,
+     "d": 0.2947,
+     "ci": 547
+    },
+    {
+     "text": "thousand",
+     "t": 35.315,
+     "d": 0.3557,
+     "ci": 554
+    },
+    {
+     "text": "five",
+     "t": 35.6809,
+     "d": 0.2338,
+     "ci": 563
+    },
+    {
+     "text": "hundred",
+     "t": 35.9248,
+     "d": 0.2439,
+     "ci": 568
+    },
+    {
+     "text": "ninety-two",
+     "t": 36.1789,
+     "d": 0.5691,
+     "ci": 576
+    },
+    {
+     "text": "At",
+     "t": 37.4492,
+     "d": 0.1829,
+     "ci": 588
+    },
+    {
+     "text": "three",
+     "t": 37.6423,
+     "d": 0.1931,
+     "ci": 591
+    },
+    {
+     "text": "percent",
+     "t": 37.8455,
+     "d": 0.4472,
+     "ci": 597
+    },
+    {
+     "text": "eleven",
+     "t": 38.4858,
+     "d": 0.315,
+     "ci": 606
+    },
+    {
+     "text": "thousand",
+     "t": 38.811,
+     "d": 0.3658,
+     "ci": 613
+    },
+    {
+     "text": "one",
+     "t": 39.187,
+     "d": 0.1525,
+     "ci": 622
+    },
+    {
+     "text": "hundred",
+     "t": 39.3496,
+     "d": 0.2744,
+     "ci": 626
+    },
+    {
+     "text": "seventy-seven",
+     "t": 39.6341,
+     "d": 0.691,
+     "ci": 634
+    },
+    {
+     "text": "The",
+     "t": 41.0264,
+     "d": 0.1118,
+     "ci": 649
+    },
+    {
+     "text": "break-even",
+     "t": 41.1484,
+     "d": 0.437,
+     "ci": 653
+    },
+    {
+     "text": "fee",
+     "t": 41.5955,
+     "d": 0.2642,
+     "ci": 664
+    },
+    {
+     "text": "is",
+     "t": 41.8699,
+     "d": 0.1016,
+     "ci": 668
+    },
+    {
+     "text": "about",
+     "t": 41.9817,
+     "d": 0.2134,
+     "ci": 671
+    },
+    {
+     "text": "nine",
+     "t": 42.2053,
+     "d": 0.2236,
+     "ci": 677
+    },
+    {
+     "text": "percent",
+     "t": 42.439,
+     "d": 0.4167,
+     "ci": 682
+    },
+    {
+     "text": "and",
+     "t": 43.0691,
+     "d": 0.122,
+     "ci": 691
+    },
+    {
+     "text": "no",
+     "t": 43.2012,
+     "d": 0.1931,
+     "ci": 695
+    },
+    {
+     "text": "real",
+     "t": 43.4045,
+     "d": 0.1931,
+     "ci": 698
+    },
+    {
+     "text": "broker",
+     "t": 43.6077,
+     "d": 0.2845,
+     "ci": 703
+    },
+    {
+     "text": "charges",
+     "t": 43.9025,
+     "d": 0.376,
+     "ci": 710
+    },
+    {
+     "text": "that",
+     "t": 44.2886,
+     "d": 0.2845,
+     "ci": 718
+    },
+    {
+     "text": "Taxes",
+     "t": 45.2744,
+     "d": 0.3963,
+     "ci": 724
+    },
+    {
+     "text": "bite",
+     "t": 45.6809,
+     "d": 0.1626,
+     "ci": 730
+    },
+    {
+     "text": "harder",
+     "t": 45.8537,
+     "d": 0.4065,
+     "ci": 735
+    },
+    {
+     "text": "Tax",
+     "t": 46.9614,
+     "d": 0.2845,
+     "ci": 743
+    },
+    {
+     "text": "the",
+     "t": 47.2561,
+     "d": 0.0813,
+     "ci": 747
+    },
+    {
+     "text": "gains",
+     "t": 47.3475,
+     "d": 0.315,
+     "ci": 751
+    },
+    {
+     "text": "on",
+     "t": 47.6728,
+     "d": 0.1423,
+     "ci": 757
+    },
+    {
+     "text": "every",
+     "t": 47.8252,
+     "d": 0.2236,
+     "ci": 760
+    },
+    {
+     "text": "sale",
+     "t": 48.059,
+     "d": 0.315,
+     "ci": 766
+    },
+    {
+     "text": "at",
+     "t": 48.3841,
+     "d": 0.0915,
+     "ci": 771
+    },
+    {
+     "text": "fifteen",
+     "t": 48.4858,
+     "d": 0.3963,
+     "ci": 774
+    },
+    {
+     "text": "percent",
+     "t": 48.8923,
+     "d": 0.4065,
+     "ci": 782
+    },
+    {
+     "text": "and",
+     "t": 49.5325,
+     "d": 0.0711,
+     "ci": 791
+    },
+    {
+     "text": "you",
+     "t": 49.6138,
+     "d": 0.0915,
+     "ci": 795
+    },
+    {
+     "text": "keep",
+     "t": 49.7155,
+     "d": 0.1829,
+     "ci": 799
+    },
+    {
+     "text": "eleven",
+     "t": 49.9085,
+     "d": 0.3049,
+     "ci": 804
+    },
+    {
+     "text": "thousand",
+     "t": 50.2236,
+     "d": 0.3557,
+     "ci": 811
+    },
+    {
+     "text": "five",
+     "t": 50.5894,
+     "d": 0.2338,
+     "ci": 820
+    },
+    {
+     "text": "hundred",
+     "t": 50.8333,
+     "d": 0.2032,
+     "ci": 825
+    },
+    {
+     "text": "sixteen",
+     "t": 51.0468,
+     "d": 0.559,
+     "ci": 833
+    },
+    {
+     "text": "Still",
+     "t": 52.3069,
+     "d": 0.3557,
+     "ci": 842
+    },
+    {
+     "text": "ahead",
+     "t": 52.6728,
+     "d": 0.3658,
+     "ci": 848
+    },
+    {
+     "text": "But",
+     "t": 53.7398,
+     "d": 0.122,
+     "ci": 855
+    },
+    {
+     "text": "here's",
+     "t": 53.872,
+     "d": 0.2439,
+     "ci": 859
+    },
+    {
+     "text": "the",
+     "t": 54.126,
+     "d": 0.0813,
+     "ci": 866
+    },
+    {
+     "text": "catch",
+     "t": 54.2175,
+     "d": 0.4776,
+     "ci": 870
+    },
+    {
+     "text": "Rebalancing",
+     "t": 55.3963,
+     "d": 0.7012,
+     "ci": 877
+    },
+    {
+     "text": "is",
+     "t": 56.1077,
+     "d": 0.0915,
+     "ci": 889
+    },
+    {
+     "text": "not",
+     "t": 56.2093,
+     "d": 0.1931,
+     "ci": 892
+    },
+    {
+     "text": "free",
+     "t": 56.4126,
+     "d": 0.1931,
+     "ci": 896
+    },
+    {
+     "text": "money",
+     "t": 56.6158,
+     "d": 0.3557,
+     "ci": 901
+    },
+    {
+     "text": "In",
+     "t": 57.6728,
+     "d": 0.122,
+     "ci": 908
+    },
+    {
+     "text": "a",
+     "t": 57.8049,
+     "d": 0.0508,
+     "ci": 911
+    },
+    {
+     "text": "trending",
+     "t": 57.8658,
+     "d": 0.3557,
+     "ci": 913
+    },
+    {
+     "text": "market",
+     "t": 58.2317,
+     "d": 0.3252,
+     "ci": 922
+    },
+    {
+     "text": "the",
+     "t": 58.75,
+     "d": 0.0915,
+     "ci": 930
+    },
+    {
+     "text": "cash",
+     "t": 58.8516,
+     "d": 0.3252,
+     "ci": 934
+    },
+    {
+     "text": "sleeve",
+     "t": 59.187,
+     "d": 0.2845,
+     "ci": 939
+    },
+    {
+     "text": "drags",
+     "t": 59.4817,
+     "d": 0.3252,
+     "ci": 946
+    },
+    {
+     "text": "you",
+     "t": 59.8171,
+     "d": 0.0711,
+     "ci": 952
+    },
+    {
+     "text": "down",
+     "t": 59.8984,
+     "d": 0.3658,
+     "ci": 956
+    },
+    {
+     "text": "Take",
+     "t": 60.9655,
+     "d": 0.1931,
+     "ci": 962
+    },
+    {
+     "text": "an",
+     "t": 61.1687,
+     "d": 0.1016,
+     "ci": 967
+    },
+    {
+     "text": "asset",
+     "t": 61.2805,
+     "d": 0.3557,
+     "ci": 970
+    },
+    {
+     "text": "that",
+     "t": 61.6463,
+     "d": 0.122,
+     "ci": 976
+    },
+    {
+     "text": "climbs",
+     "t": 61.7785,
+     "d": 0.3354,
+     "ci": 981
+    },
+    {
+     "text": "twenty-five",
+     "t": 62.124,
+     "d": 0.4675,
+     "ci": 988
+    },
+    {
+     "text": "percent",
+     "t": 62.6016,
+     "d": 0.3963,
+     "ci": 1000
+    },
+    {
+     "text": "and",
+     "t": 63.0081,
+     "d": 0.0915,
+     "ci": 1008
+    },
+    {
+     "text": "dips",
+     "t": 63.1097,
+     "d": 0.2439,
+     "ci": 1012
+    },
+    {
+     "text": "ten",
+     "t": 63.3638,
+     "d": 0.3252,
+     "ci": 1017
+    },
+    {
+     "text": "All",
+     "t": 64.3902,
+     "d": 0.2439,
+     "ci": 1022
+    },
+    {
+     "text": "in",
+     "t": 64.6443,
+     "d": 0.1931,
+     "ci": 1026
+    },
+    {
+     "text": "one",
+     "t": 65.0915,
+     "d": 0.1321,
+     "ci": 1030
+    },
+    {
+     "text": "hundred",
+     "t": 65.2338,
+     "d": 0.2338,
+     "ci": 1034
+    },
+    {
+     "text": "and",
+     "t": 65.4776,
+     "d": 0.0915,
+     "ci": 1042
+    },
+    {
+     "text": "five",
+     "t": 65.5793,
+     "d": 0.2744,
+     "ci": 1046
+    },
+    {
+     "text": "thousand",
+     "t": 65.8638,
+     "d": 0.5081,
+     "ci": 1051
+    },
+    {
+     "text": "Rebalanced",
+     "t": 67.0732,
+     "d": 0.6402,
+     "ci": 1061
+    },
+    {
+     "text": "about",
+     "t": 67.9268,
+     "d": 0.2338,
+     "ci": 1073
+    },
+    {
+     "text": "thirty-seven",
+     "t": 68.1707,
+     "d": 0.559,
+     "ci": 1079
+    },
+    {
+     "text": "thousand",
+     "t": 68.7398,
+     "d": 0.4065,
+     "ci": 1092
+    },
+    {
+     "text": "eight",
+     "t": 69.1565,
+     "d": 0.122,
+     "ci": 1101
+    },
+    {
+     "text": "hundred",
+     "t": 69.2886,
+     "d": 0.4065,
+     "ci": 1107
+    },
+    {
+     "text": "You",
+     "t": 70.3963,
+     "d": 0.1727,
+     "ci": 1116
+    },
+    {
+     "text": "lag",
+     "t": 70.5793,
+     "d": 0.2947,
+     "ci": 1120
+    },
+    {
+     "text": "by",
+     "t": 70.8841,
+     "d": 0.1118,
+     "ci": 1124
+    },
+    {
+     "text": "sixty-four",
+     "t": 71.0061,
+     "d": 0.5183,
+     "ci": 1127
+    },
+    {
+     "text": "percent",
+     "t": 71.5345,
+     "d": 0.4776,
+     "ci": 1138
+    },
+    {
+     "text": "And",
+     "t": 72.7134,
+     "d": 0.1423,
+     "ci": 1147
+    },
+    {
+     "text": "frequency",
+     "t": 72.8658,
+     "d": 0.4675,
+     "ci": 1151
+    },
+    {
+     "text": "matters",
+     "t": 73.3435,
+     "d": 0.3557,
+     "ci": 1161
+    },
+    {
+     "text": "too",
+     "t": 73.7093,
+     "d": 0.3354,
+     "ci": 1169
+    },
+    {
+     "text": "Rebalance",
+     "t": 74.7459,
+     "d": 0.559,
+     "ci": 1174
+    },
+    {
+     "text": "every",
+     "t": 75.315,
+     "d": 0.2134,
+     "ci": 1184
+    },
+    {
+     "text": "round",
+     "t": 75.5386,
+     "d": 0.3252,
+     "ci": 1190
+    },
+    {
+     "text": "and",
+     "t": 76.0468,
+     "d": 0.1016,
+     "ci": 1197
+    },
+    {
+     "text": "the",
+     "t": 76.1585,
+     "d": 0.0508,
+     "ci": 1201
+    },
+    {
+     "text": "median",
+     "t": 76.2195,
+     "d": 0.3658,
+     "ci": 1205
+    },
+    {
+     "text": "is",
+     "t": 76.5955,
+     "d": 0.1118,
+     "ci": 1212
+    },
+    {
+     "text": "one",
+     "t": 76.7175,
+     "d": 0.1525,
+     "ci": 1215
+    },
+    {
+     "text": "hundred",
+     "t": 76.8801,
+     "d": 0.2236,
+     "ci": 1219
+    },
+    {
+     "text": "and",
+     "t": 77.1138,
+     "d": 0.0813,
+     "ci": 1227
+    },
+    {
+     "text": "five",
+     "t": 77.2053,
+     "d": 0.2744,
+     "ci": 1231
+    },
+    {
+     "text": "thousand",
+     "t": 77.4898,
+     "d": 0.498,
+     "ci": 1236
+    },
+    {
+     "text": "Every",
+     "t": 78.689,
+     "d": 0.2845,
+     "ci": 1246
+    },
+    {
+     "text": "four",
+     "t": 78.9838,
+     "d": 0.2744,
+     "ci": 1252
+    },
+    {
+     "text": "rounds",
+     "t": 79.2683,
+     "d": 0.4065,
+     "ci": 1257
+    },
+    {
+     "text": "about",
+     "t": 79.8374,
+     "d": 0.2338,
+     "ci": 1265
+    },
+    {
+     "text": "sixty-nine",
+     "t": 80.0813,
+     "d": 0.5386,
+     "ci": 1271
+    },
+    {
+     "text": "thousand",
+     "t": 80.6301,
+     "d": 0.5081,
+     "ci": 1282
+    },
+    {
+     "text": "Every",
+     "t": 81.8394,
+     "d": 0.2845,
+     "ci": 1292
+    },
+    {
+     "text": "ten",
+     "t": 82.1341,
+     "d": 0.2642,
+     "ci": 1298
+    },
+    {
+     "text": "rounds",
+     "t": 82.4085,
+     "d": 0.3963,
+     "ci": 1302
+    },
+    {
+     "text": "about",
+     "t": 82.9776,
+     "d": 0.2439,
+     "ci": 1310
+    },
+    {
+     "text": "thirty-nine",
+     "t": 83.2317,
+     "d": 0.4573,
+     "ci": 1316
+    },
+    {
+     "text": "thousand",
+     "t": 83.6992,
+     "d": 0.5081,
+     "ci": 1328
+    },
+    {
+     "text": "Never",
+     "t": 84.9085,
+     "d": 0.376,
+     "ci": 1338
+    },
+    {
+     "text": "ten",
+     "t": 85.5285,
+     "d": 0.2134,
+     "ci": 1345
+    },
+    {
+     "text": "thousand",
+     "t": 85.752,
+     "d": 0.5285,
+     "ci": 1349
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "text": "So, three rules. One: use this on assets that swing hard and don't trend. Two: keep it cheap. Fees and taxes are the only things that can kill it. Three: don't over-trade. In this model, rebalancing every round is ideal. In real life, pick a schedule or a threshold and stick to it. A threshold just means you trade when one sleeve drifts too far. Which one do you use? Tell me in the comments: calendar rebalancing, or threshold rebalancing? One honest warning: this is a toy model. Real markets trend, and real costs bite. Next episode, we go back to the coin that pays plus fifty percent and minus forty. And we fix it with one number: the Kelly bet size, twenty-five percent. Subscribe so you don't miss it.",
+   "audio_s": 52.104,
+   "vo_at": 403.794,
+   "boundaries": [
+    {
+     "text": "So",
+     "t": 0.0963,
+     "d": 0.4745,
+     "ci": 0
+    },
+    {
+     "text": "three",
+     "t": 0.756,
+     "d": 0.2662,
+     "ci": 4
+    },
+    {
+     "text": "rules",
+     "t": 1.0338,
+     "d": 0.5787,
+     "ci": 10
+    },
+    {
+     "text": "One",
+     "t": 2.4074,
+     "d": 0.3472,
+     "ci": 17
+    },
+    {
+     "text": "use",
+     "t": 2.9745,
+     "d": 0.243,
+     "ci": 22
+    },
+    {
+     "text": "this",
+     "t": 3.2292,
+     "d": 0.1736,
+     "ci": 26
+    },
+    {
+     "text": "on",
+     "t": 3.4143,
+     "d": 0.162,
+     "ci": 31
+    },
+    {
+     "text": "assets",
+     "t": 3.588,
+     "d": 0.4745,
+     "ci": 34
+    },
+    {
+     "text": "that",
+     "t": 4.0741,
+     "d": 0.1389,
+     "ci": 41
+    },
+    {
+     "text": "swing",
+     "t": 4.2245,
+     "d": 0.3009,
+     "ci": 46
+    },
+    {
+     "text": "hard",
+     "t": 4.537,
+     "d": 0.3125,
+     "ci": 52
+    },
+    {
+     "text": "and",
+     "t": 4.8611,
+     "d": 0.1158,
+     "ci": 57
+    },
+    {
+     "text": "don't",
+     "t": 4.9884,
+     "d": 0.2083,
+     "ci": 61
+    },
+    {
+     "text": "trend",
+     "t": 5.2083,
+     "d": 0.4745,
+     "ci": 67
+    },
+    {
+     "text": "Two",
+     "t": 6.4815,
+     "d": 0.3472,
+     "ci": 74
+    },
+    {
+     "text": "keep",
+     "t": 7.0833,
+     "d": 0.2083,
+     "ci": 79
+    },
+    {
+     "text": "it",
+     "t": 7.3033,
+     "d": 0.1158,
+     "ci": 84
+    },
+    {
+     "text": "cheap",
+     "t": 7.4305,
+     "d": 0.4167,
+     "ci": 87
+    },
+    {
+     "text": "Fees",
+     "t": 8.6458,
+     "d": 0.4283,
+     "ci": 94
+    },
+    {
+     "text": "and",
+     "t": 9.0857,
+     "d": 0.1042,
+     "ci": 99
+    },
+    {
+     "text": "taxes",
+     "t": 9.2014,
+     "d": 0.4514,
+     "ci": 103
+    },
+    {
+     "text": "are",
+     "t": 9.6643,
+     "d": 0.1042,
+     "ci": 109
+    },
+    {
+     "text": "the",
+     "t": 9.7801,
+     "d": 0.0926,
+     "ci": 113
+    },
+    {
+     "text": "only",
+     "t": 9.8842,
+     "d": 0.2546,
+     "ci": 117
+    },
+    {
+     "text": "things",
+     "t": 10.1505,
+     "d": 0.3241,
+     "ci": 122
+    },
+    {
+     "text": "that",
+     "t": 10.4861,
+     "d": 0.1158,
+     "ci": 129
+    },
+    {
+     "text": "can",
+     "t": 10.6134,
+     "d": 0.162,
+     "ci": 134
+    },
+    {
+     "text": "kill",
+     "t": 10.787,
+     "d": 0.2315,
+     "ci": 138
+    },
+    {
+     "text": "it",
+     "t": 11.0301,
+     "d": 0.1852,
+     "ci": 143
+    },
+    {
+     "text": "Three",
+     "t": 12.0139,
+     "d": 0.4283,
+     "ci": 147
+    },
+    {
+     "text": "don't",
+     "t": 12.6505,
+     "d": 0.243,
+     "ci": 154
+    },
+    {
+     "text": "over-trade",
+     "t": 12.9051,
+     "d": 0.6713,
+     "ci": 160
+    },
+    {
+     "text": "In",
+     "t": 14.375,
+     "d": 0.162,
+     "ci": 172
+    },
+    {
+     "text": "this",
+     "t": 14.5486,
+     "d": 0.1736,
+     "ci": 175
+    },
+    {
+     "text": "model",
+     "t": 14.7338,
+     "d": 0.3704,
+     "ci": 180
+    },
+    {
+     "text": "rebalancing",
+     "t": 15.3357,
+     "d": 0.6829,
+     "ci": 187
+    },
+    {
+     "text": "every",
+     "t": 16.0301,
+     "d": 0.2315,
+     "ci": 199
+    },
+    {
+     "text": "round",
+     "t": 16.2732,
+     "d": 0.2893,
+     "ci": 205
+    },
+    {
+     "text": "is",
+     "t": 16.5741,
+     "d": 0.1158,
+     "ci": 211
+    },
+    {
+     "text": "ideal",
+     "t": 16.7014,
+     "d": 0.544,
+     "ci": 214
+    },
+    {
+     "text": "In",
+     "t": 18.044,
+     "d": 0.1852,
+     "ci": 221
+    },
+    {
+     "text": "real",
+     "t": 18.2407,
+     "d": 0.2083,
+     "ci": 224
+    },
+    {
+     "text": "life",
+     "t": 18.4607,
+     "d": 0.3472,
+     "ci": 229
+    },
+    {
+     "text": "pick",
+     "t": 19.0278,
+     "d": 0.1736,
+     "ci": 235
+    },
+    {
+     "text": "a",
+     "t": 19.213,
+     "d": 0.0695,
+     "ci": 240
+    },
+    {
+     "text": "schedule",
+     "t": 19.294,
+     "d": 0.5324,
+     "ci": 242
+    },
+    {
+     "text": "or",
+     "t": 19.838,
+     "d": 0.1389,
+     "ci": 251
+    },
+    {
+     "text": "a",
+     "t": 19.9884,
+     "d": 0.0463,
+     "ci": 254
+    },
+    {
+     "text": "threshold",
+     "t": 20.0463,
+     "d": 0.5787,
+     "ci": 256
+    },
+    {
+     "text": "and",
+     "t": 20.6366,
+     "d": 0.1158,
+     "ci": 266
+    },
+    {
+     "text": "stick",
+     "t": 20.7639,
+     "d": 0.2778,
+     "ci": 270
+    },
+    {
+     "text": "to",
+     "t": 21.0532,
+     "d": 0.1505,
+     "ci": 276
+    },
+    {
+     "text": "it",
+     "t": 21.2153,
+     "d": 0.1968,
+     "ci": 279
+    },
+    {
+     "text": "A",
+     "t": 22.2107,
+     "d": 0.1158,
+     "ci": 283
+    },
+    {
+     "text": "threshold",
+     "t": 22.338,
+     "d": 0.5208,
+     "ci": 285
+    },
+    {
+     "text": "just",
+     "t": 22.8704,
+     "d": 0.2199,
+     "ci": 295
+    },
+    {
+     "text": "means",
+     "t": 23.1018,
+     "d": 0.2546,
+     "ci": 300
+    },
+    {
+     "text": "you",
+     "t": 23.368,
+     "d": 0.081,
+     "ci": 306
+    },
+    {
+     "text": "trade",
+     "t": 23.4607,
+     "d": 0.3704,
+     "ci": 310
+    },
+    {
+     "text": "when",
+     "t": 23.8426,
+     "d": 0.162,
+     "ci": 316
+    },
+    {
+     "text": "one",
+     "t": 24.0162,
+     "d": 0.2546,
+     "ci": 321
+    },
+    {
+     "text": "sleeve",
+     "t": 24.2824,
+     "d": 0.3704,
+     "ci": 325
+    },
+    {
+     "text": "drifts",
+     "t": 24.6643,
+     "d": 0.3472,
+     "ci": 332
+    },
+    {
+     "text": "too",
+     "t": 25.0232,
+     "d": 0.1968,
+     "ci": 339
+    },
+    {
+     "text": "far",
+     "t": 25.2315,
+     "d": 0.4167,
+     "ci": 343
+    },
+    {
+     "text": "Which",
+     "t": 26.4468,
+     "d": 0.2315,
+     "ci": 348
+    },
+    {
+     "text": "one",
+     "t": 26.6898,
+     "d": 0.1273,
+     "ci": 354
+    },
+    {
+     "text": "do",
+     "t": 26.8287,
+     "d": 0.0695,
+     "ci": 358
+    },
+    {
+     "text": "you",
+     "t": 26.9097,
+     "d": 0.1273,
+     "ci": 361
+    },
+    {
+     "text": "use",
+     "t": 27.0486,
+     "d": 0.4514,
+     "ci": 365
+    },
+    {
+     "text": "Tell",
+     "t": 28.2986,
+     "d": 0.2083,
+     "ci": 370
+    },
+    {
+     "text": "me",
+     "t": 28.5185,
+     "d": 0.1158,
+     "ci": 375
+    },
+    {
+     "text": "in",
+     "t": 28.6458,
+     "d": 0.081,
+     "ci": 378
+    },
+    {
+     "text": "the",
+     "t": 28.7384,
+     "d": 0.0695,
+     "ci": 381
+    },
+    {
+     "text": "comments",
+     "t": 28.8195,
+     "d": 0.5555,
+     "ci": 385
+    },
+    {
+     "text": "calendar",
+     "t": 29.5833,
+     "d": 0.4398,
+     "ci": 395
+    },
+    {
+     "text": "rebalancing",
+     "t": 30.0347,
+     "d": 0.7176,
+     "ci": 404
+    },
+    {
+     "text": "or",
+     "t": 30.9491,
+     "d": 0.1389,
+     "ci": 417
+    },
+    {
+     "text": "threshold",
+     "t": 31.0995,
+     "d": 0.4861,
+     "ci": 420
+    },
+    {
+     "text": "rebalancing",
+     "t": 31.5972,
+     "d": 0.7292,
+     "ci": 430
+    },
+    {
+     "text": "One",
+     "t": 33.125,
+     "d": 0.2893,
+     "ci": 443
+    },
+    {
+     "text": "honest",
+     "t": 33.4259,
+     "d": 0.3472,
+     "ci": 447
+    },
+    {
+     "text": "warning",
+     "t": 33.7847,
+     "d": 0.3704,
+     "ci": 454
+    },
+    {
+     "text": "this",
+     "t": 34.4213,
+     "d": 0.1736,
+     "ci": 463
+    },
+    {
+     "text": "is",
+     "t": 34.6065,
+     "d": 0.0926,
+     "ci": 468
+    },
+    {
+     "text": "a",
+     "t": 34.7107,
+     "d": 0.0695,
+     "ci": 471
+    },
+    {
+     "text": "toy",
+     "t": 34.7917,
+     "d": 0.2199,
+     "ci": 473
+    },
+    {
+     "text": "model",
+     "t": 35.0232,
+     "d": 0.4283,
+     "ci": 477
+    },
+    {
+     "text": "Real",
+     "t": 36.25,
+     "d": 0.3125,
+     "ci": 484
+    },
+    {
+     "text": "markets",
+     "t": 36.5741,
+     "d": 0.3935,
+     "ci": 489
+    },
+    {
+     "text": "trend",
+     "t": 36.9792,
+     "d": 0.4051,
+     "ci": 497
+    },
+    {
+     "text": "and",
+     "t": 37.5926,
+     "d": 0.1852,
+     "ci": 504
+    },
+    {
+     "text": "real",
+     "t": 37.7893,
+     "d": 0.243,
+     "ci": 508
+    },
+    {
+     "text": "costs",
+     "t": 38.044,
+     "d": 0.4283,
+     "ci": 513
+    },
+    {
+     "text": "bite",
+     "t": 38.4838,
+     "d": 0.3588,
+     "ci": 519
+    },
+    {
+     "text": "Next",
+     "t": 39.6412,
+     "d": 0.3588,
+     "ci": 525
+    },
+    {
+     "text": "episode",
+     "t": 40.0116,
+     "d": 0.4745,
+     "ci": 530
+    },
+    {
+     "text": "we",
+     "t": 40.7176,
+     "d": 0.1158,
+     "ci": 539
+    },
+    {
+     "text": "go",
+     "t": 40.8449,
+     "d": 0.1389,
+     "ci": 542
+    },
+    {
+     "text": "back",
+     "t": 40.9954,
+     "d": 0.2199,
+     "ci": 545
+    },
+    {
+     "text": "to",
+     "t": 41.2268,
+     "d": 0.0695,
+     "ci": 550
+    },
+    {
+     "text": "the",
+     "t": 41.3079,
+     "d": 0.0926,
+     "ci": 553
+    },
+    {
+     "text": "coin",
+     "t": 41.412,
+     "d": 0.3241,
+     "ci": 557
+    },
+    {
+     "text": "that",
+     "t": 41.7477,
+     "d": 0.1505,
+     "ci": 562
+    },
+    {
+     "text": "pays",
+     "t": 41.9097,
+     "d": 0.2893,
+     "ci": 567
+    },
+    {
+     "text": "plus",
+     "t": 42.2107,
+     "d": 0.2893,
+     "ci": 572
+    },
+    {
+     "text": "fifty",
+     "t": 42.5116,
+     "d": 0.3009,
+     "ci": 577
+    },
+    {
+     "text": "percent",
+     "t": 42.8241,
+     "d": 0.463,
+     "ci": 583
+    },
+    {
+     "text": "and",
+     "t": 43.2986,
+     "d": 0.1042,
+     "ci": 591
+    },
+    {
+     "text": "minus",
+     "t": 43.4143,
+     "d": 0.3357,
+     "ci": 595
+    },
+    {
+     "text": "forty",
+     "t": 43.7616,
+     "d": 0.3935,
+     "ci": 601
+    },
+    {
+     "text": "And",
+     "t": 44.9537,
+     "d": 0.1736,
+     "ci": 608
+    },
+    {
+     "text": "we",
+     "t": 45.1389,
+     "d": 0.1273,
+     "ci": 612
+    },
+    {
+     "text": "fix",
+     "t": 45.2778,
+     "d": 0.3009,
+     "ci": 615
+    },
+    {
+     "text": "it",
+     "t": 45.5903,
+     "d": 0.0926,
+     "ci": 619
+    },
+    {
+     "text": "with",
+     "t": 45.6945,
+     "d": 0.1273,
+     "ci": 622
+    },
+    {
+     "text": "one",
+     "t": 45.8333,
+     "d": 0.2199,
+     "ci": 627
+    },
+    {
+     "text": "number",
+     "t": 46.0648,
+     "d": 0.3241,
+     "ci": 631
+    },
+    {
+     "text": "the",
+     "t": 46.632,
+     "d": 0.1042,
+     "ci": 639
+    },
+    {
+     "text": "Kelly",
+     "t": 46.7477,
+     "d": 0.2893,
+     "ci": 643
+    },
+    {
+     "text": "bet",
+     "t": 47.0486,
+     "d": 0.2083,
+     "ci": 649
+    },
+    {
+     "text": "size",
+     "t": 47.2685,
+     "d": 0.463,
+     "ci": 653
+    },
+    {
+     "text": "twenty-five",
+     "t": 47.8704,
+     "d": 0.5208,
+     "ci": 659
+    },
+    {
+     "text": "percent",
+     "t": 48.4028,
+     "d": 0.5324,
+     "ci": 671
+    },
+    {
+     "text": "Subscribe",
+     "t": 49.7338,
+     "d": 0.625,
+     "ci": 680
+    },
+    {
+     "text": "so",
+     "t": 50.3704,
+     "d": 0.1273,
+     "ci": 690
+    },
+    {
+     "text": "you",
+     "t": 50.5093,
+     "d": 0.1158,
+     "ci": 693
+    },
+    {
+     "text": "don't",
+     "t": 50.6366,
+     "d": 0.2083,
+     "ci": 697
+    },
+    {
+     "text": "miss",
+     "t": 50.8565,
+     "d": 0.2199,
+     "ci": 703
+    },
+    {
+     "text": "it",
+     "t": 51.088,
+     "d": 0.2083,
+     "ci": 708
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "voice": "en-US-ChristopherNeural",
+ "total": 38.948,
+ "scenes": [
+  {
+   "id": 1,
+   "text": "Two investments. Both return zero. Watch what happens when you split them.",
+   "audio_s": 4.632,
+   "vo_at": 0.25,
+   "boundaries": [
+    {
+     "text": "Two",
+     "t": 0.0833,
+     "d": 0.2083,
+     "ci": 0
+    },
+    {
+     "text": "investments",
+     "t": 0.3,
+     "d": 0.5583,
+     "ci": 4
+    },
+    {
+     "text": "Both",
+     "t": 1.4167,
+     "d": 0.1917,
+     "ci": 17
+    },
+    {
+     "text": "return",
+     "t": 1.6167,
+     "d": 0.275,
+     "ci": 22
+    },
+    {
+     "text": "zero",
+     "t": 1.9,
+     "d": 0.35,
+     "ci": 29
+    },
+    {
+     "text": "Watch",
+     "t": 2.825,
+     "d": 0.2333,
+     "ci": 35
+    },
+    {
+     "text": "what",
+     "t": 3.0667,
+     "d": 0.0917,
+     "ci": 41
+    },
+    {
+     "text": "happens",
+     "t": 3.1667,
+     "d": 0.2833,
+     "ci": 46
+    },
+    {
+     "text": "when",
+     "t": 3.4583,
+     "d": 0.0667,
+     "ci": 54
+    },
+    {
+     "text": "you",
+     "t": 3.5333,
+     "d": 0.0583,
+     "ci": 59
+    },
+    {
+     "text": "split",
+     "t": 3.6,
+     "d": 0.225,
+     "ci": 63
+    },
+    {
+     "text": "them",
+     "t": 3.8333,
+     "d": 0.2,
+     "ci": 69
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "text": "Ten thousand dollars, fifty-fifty, and you rebalance after every move. Round one: the risky one doubles, so you sell twenty-five hundred. Round two: it halves, so you buy back eighteen seventy-five. Sell high, buy low, on repeat.",
+   "audio_s": 13.872,
+   "vo_at": 5.382,
+   "boundaries": [
+    {
+     "text": "Ten",
+     "t": 0.0873,
+     "d": 0.2052,
+     "ci": 0
+    },
+    {
+     "text": "thousand",
+     "t": 0.3019,
+     "d": 0.2985,
+     "ci": 4
+    },
+    {
+     "text": "dollars",
+     "t": 0.6097,
+     "d": 0.3545,
+     "ci": 13
+    },
+    {
+     "text": "fifty-fifty",
+     "t": 1.0855,
+     "d": 0.597,
+     "ci": 22
+    },
+    {
+     "text": "and",
+     "t": 1.8317,
+     "d": 0.1212,
+     "ci": 35
+    },
+    {
+     "text": "you",
+     "t": 1.9623,
+     "d": 0.112,
+     "ci": 39
+    },
+    {
+     "text": "rebalance",
+     "t": 2.0836,
+     "d": 0.4384,
+     "ci": 43
+    },
+    {
+     "text": "after",
+     "t": 2.5313,
+     "d": 0.2519,
+     "ci": 53
+    },
+    {
+     "text": "every",
+     "t": 2.7925,
+     "d": 0.1679,
+     "ci": 59
+    },
+    {
+     "text": "move",
+     "t": 2.9698,
+     "d": 0.3545,
+     "ci": 65
+    },
+    {
+     "text": "Round",
+     "t": 3.9552,
+     "d": 0.2985,
+     "ci": 71
+    },
+    {
+     "text": "one",
+     "t": 4.263,
+     "d": 0.2332,
+     "ci": 77
+    },
+    {
+     "text": "the",
+     "t": 4.6828,
+     "d": 0.0746,
+     "ci": 82
+    },
+    {
+     "text": "risky",
+     "t": 4.7668,
+     "d": 0.2892,
+     "ci": 86
+    },
+    {
+     "text": "one",
+     "t": 5.0653,
+     "d": 0.2052,
+     "ci": 92
+    },
+    {
+     "text": "doubles",
+     "t": 5.2798,
+     "d": 0.3172,
+     "ci": 96
+    },
+    {
+     "text": "so",
+     "t": 5.7649,
+     "d": 0.1026,
+     "ci": 105
+    },
+    {
+     "text": "you",
+     "t": 5.8769,
+     "d": 0.112,
+     "ci": 108
+    },
+    {
+     "text": "sell",
+     "t": 5.9981,
+     "d": 0.2239,
+     "ci": 112
+    },
+    {
+     "text": "twenty-five",
+     "t": 6.2313,
+     "d": 0.4198,
+     "ci": 117
+    },
+    {
+     "text": "hundred",
+     "t": 6.6605,
+     "d": 0.3172,
+     "ci": 129
+    },
+    {
+     "text": "Round",
+     "t": 7.6212,
+     "d": 0.3172,
+     "ci": 138
+    },
+    {
+     "text": "two",
+     "t": 7.9478,
+     "d": 0.2519,
+     "ci": 144
+    },
+    {
+     "text": "it",
+     "t": 8.4422,
+     "d": 0.0933,
+     "ci": 149
+    },
+    {
+     "text": "halves",
+     "t": 8.5448,
+     "d": 0.3638,
+     "ci": 152
+    },
+    {
+     "text": "so",
+     "t": 9.0672,
+     "d": 0.112,
+     "ci": 160
+    },
+    {
+     "text": "you",
+     "t": 9.1884,
+     "d": 0.1306,
+     "ci": 163
+    },
+    {
+     "text": "buy",
+     "t": 9.3284,
+     "d": 0.1306,
+     "ci": 167
+    },
+    {
+     "text": "back",
+     "t": 9.4683,
+     "d": 0.2332,
+     "ci": 171
+    },
+    {
+     "text": "eighteen",
+     "t": 9.7108,
+     "d": 0.3358,
+     "ci": 176
+    },
+    {
+     "text": "seventy-five",
+     "t": 10.056,
+     "d": 0.653,
+     "ci": 185
+    },
+    {
+     "text": "Sell",
+     "t": 11.3526,
+     "d": 0.2705,
+     "ci": 199
+    },
+    {
+     "text": "high",
+     "t": 11.6325,
+     "d": 0.2425,
+     "ci": 204
+    },
+    {
+     "text": "buy",
+     "t": 12.0523,
+     "d": 0.1306,
+     "ci": 210
+    },
+    {
+     "text": "low",
+     "t": 12.1922,
+     "d": 0.3172,
+     "ci": 214
+    },
+    {
+     "text": "on",
+     "t": 12.6679,
+     "d": 0.1399,
+     "ci": 219
+    },
+    {
+     "text": "repeat",
+     "t": 12.8172,
+     "d": 0.3918,
+     "ci": 222
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "text": "Forty rounds later, the price is exactly where it started. Your account? One hundred and five thousand, four hundred fifty-one dollars. That's volatility harvesting.",
+   "audio_s": 9.024,
+   "vo_at": 19.754,
+   "boundaries": [
+    {
+     "text": "Forty",
+     "t": 0.0847,
+     "d": 0.2865,
+     "ci": 0
+    },
+    {
+     "text": "rounds",
+     "t": 0.3799,
+     "d": 0.2344,
+     "ci": 6
+    },
+    {
+     "text": "later",
+     "t": 0.6229,
+     "d": 0.243,
+     "ci": 13
+    },
+    {
+     "text": "the",
+     "t": 1.0222,
+     "d": 0.0695,
+     "ci": 20
+    },
+    {
+     "text": "price",
+     "t": 1.1003,
+     "d": 0.2517,
+     "ci": 24
+    },
+    {
+     "text": "is",
+     "t": 1.3607,
+     "d": 0.0868,
+     "ci": 30
+    },
+    {
+     "text": "exactly",
+     "t": 1.4563,
+     "d": 0.3733,
+     "ci": 33
+    },
+    {
+     "text": "where",
+     "t": 1.8382,
+     "d": 0.1042,
+     "ci": 41
+    },
+    {
+     "text": "it",
+     "t": 1.951,
+     "d": 0.0521,
+     "ci": 47
+    },
+    {
+     "text": "started",
+     "t": 2.0118,
+     "d": 0.382,
+     "ci": 50
+    },
+    {
+     "text": "Your",
+     "t": 2.9774,
+     "d": 0.1389,
+     "ci": 59
+    },
+    {
+     "text": "account",
+     "t": 3.125,
+     "d": 0.3733,
+     "ci": 64
+    },
+    {
+     "text": "One",
+     "t": 4.0972,
+     "d": 0.1736,
+     "ci": 73
+    },
+    {
+     "text": "hundred",
+     "t": 4.2795,
+     "d": 0.217,
+     "ci": 77
+    },
+    {
+     "text": "and",
+     "t": 4.5052,
+     "d": 0.0781,
+     "ci": 85
+    },
+    {
+     "text": "five",
+     "t": 4.592,
+     "d": 0.243,
+     "ci": 89
+    },
+    {
+     "text": "thousand",
+     "t": 4.8438,
+     "d": 0.382,
+     "ci": 94
+    },
+    {
+     "text": "four",
+     "t": 5.3993,
+     "d": 0.1736,
+     "ci": 104
+    },
+    {
+     "text": "hundred",
+     "t": 5.5816,
+     "d": 0.2083,
+     "ci": 109
+    },
+    {
+     "text": "fifty-one",
+     "t": 5.7986,
+     "d": 0.3993,
+     "ci": 117
+    },
+    {
+     "text": "dollars",
+     "t": 6.2066,
+     "d": 0.408,
+     "ci": 127
+    },
+    {
+     "text": "That's",
+     "t": 7.2135,
+     "d": 0.1997,
+     "ci": 136
+    },
+    {
+     "text": "volatility",
+     "t": 7.4219,
+     "d": 0.4861,
+     "ci": 143
+    },
+    {
+     "text": "harvesting",
+     "t": 7.9167,
+     "d": 0.4948,
+     "ci": 154
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "text": "The full breakdown, plus the fees and taxes that can kill it, is in the long video. Tap the link below.",
+   "audio_s": 7.92,
+   "vo_at": 29.278,
+   "boundaries": [
+    {
+     "text": "The",
+     "t": 0.1,
+     "d": 0.1375,
+     "ci": 0
+    },
+    {
+     "text": "full",
+     "t": 0.25,
+     "d": 0.2875,
+     "ci": 4
+    },
+    {
+     "text": "breakdown",
+     "t": 0.55,
+     "d": 0.6125,
+     "ci": 9
+    },
+    {
+     "text": "plus",
+     "t": 1.375,
+     "d": 0.2875,
+     "ci": 20
+    },
+    {
+     "text": "the",
+     "t": 1.675,
+     "d": 0.1125,
+     "ci": 25
+    },
+    {
+     "text": "fees",
+     "t": 1.8,
+     "d": 0.375,
+     "ci": 29
+    },
+    {
+     "text": "and",
+     "t": 2.1875,
+     "d": 0.1125,
+     "ci": 34
+    },
+    {
+     "text": "taxes",
+     "t": 2.3125,
+     "d": 0.4875,
+     "ci": 38
+    },
+    {
+     "text": "that",
+     "t": 2.8125,
+     "d": 0.1375,
+     "ci": 44
+    },
+    {
+     "text": "can",
+     "t": 2.9625,
+     "d": 0.175,
+     "ci": 49
+    },
+    {
+     "text": "kill",
+     "t": 3.15,
+     "d": 0.25,
+     "ci": 53
+    },
+    {
+     "text": "it",
+     "t": 3.4125,
+     "d": 0.125,
+     "ci": 58
+    },
+    {
+     "text": "is",
+     "t": 3.85,
+     "d": 0.1625,
+     "ci": 62
+    },
+    {
+     "text": "in",
+     "t": 4.025,
+     "d": 0.0875,
+     "ci": 65
+    },
+    {
+     "text": "the",
+     "t": 4.125,
+     "d": 0.075,
+     "ci": 68
+    },
+    {
+     "text": "long",
+     "t": 4.2125,
+     "d": 0.275,
+     "ci": 72
+    },
+    {
+     "text": "video",
+     "t": 4.5,
+     "d": 0.5,
+     "ci": 77
+    },
+    {
+     "text": "Tap",
+     "t": 5.8625,
+     "d": 0.3,
+     "ci": 84
+    },
+    {
+     "text": "the",
+     "t": 6.175,
+     "d": 0.1,
+     "ci": 88
+    },
+    {
+     "text": "link",
+     "t": 6.2875,
+     "d": 0.2625,
+     "ci": 92
+    },
+    {
+     "text": "below",
+     "t": 6.5625,
+     "d": 0.475,
+     "ci": 97
+    }
+   ]
+  }
+ ]
+}

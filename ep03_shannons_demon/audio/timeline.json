@@ -1,0 +1,470 @@
+{
+ "total": 458.648,
+ "voice": "en-US-ChristopherNeural",
+ "target_wpm": 150.0,
+ "gap": 1.5,
+ "tail": 2.0,
+ "source": "scripts/build_voiceover.py",
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Cold Open",
+   "start": 0.0,
+   "end": 26.196,
+   "authored_dur": 26.196,
+   "vo_at": 0.75,
+   "words": 62,
+   "rate": 16,
+   "audio_s": 24.696,
+   "wpm": 150.6,
+   "cues": {
+    "open_lines": {
+     "t": 0.843,
+     "sfx": null
+    },
+    "open_same": {
+     "t": 5.308,
+     "sfx": null
+    },
+    "open_split": {
+     "t": 10.578,
+     "sfx": null
+    },
+    "open_boom": {
+     "t": 13.961,
+     "sfx": null
+    },
+    "open_tag": {
+     "t": 17.215,
+     "sfx": null
+    },
+    "open_warn": {
+     "t": 22.916,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 2,
+   "title": "The Control Test",
+   "start": 26.196,
+   "end": 74.16,
+   "authored_dur": 47.964,
+   "vo_at": 26.946,
+   "words": 116,
+   "rate": 31,
+   "audio_s": 46.464,
+   "wpm": 149.8,
+   "cues": {
+    "setup": {
+     "t": 27.034,
+     "sfx": null
+    },
+    "setup_cash": {
+     "t": 36.23,
+     "sfx": null
+    },
+    "control": {
+     "t": 42.194,
+     "sfx": null
+    },
+    "a_run": {
+     "t": 47.786,
+     "sfx": null
+    },
+    "price_walk": {
+     "t": 55.467,
+     "sfx": null
+    },
+    "a_end": {
+     "t": 58.959,
+     "sfx": null
+    },
+    "cash_line": {
+     "t": 63.454,
+     "sfx": null
+    },
+    "question": {
+     "t": 69.026,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 3,
+   "title": "The First Four Rounds",
+   "start": 74.16,
+   "end": 150.06,
+   "authored_dur": 75.9,
+   "vo_at": 74.91,
+   "words": 186,
+   "rate": 22,
+   "audio_s": 74.4,
+   "wpm": 150.0,
+   "cues": {
+    "rebal_on": {
+     "t": 75.001,
+     "sfx": null
+    },
+    "r1_up": {
+     "t": 82.195,
+     "sfx": null
+    },
+    "r1_sell": {
+     "t": 90.853,
+     "sfx": null
+    },
+    "r2_down": {
+     "t": 98.445,
+     "sfx": null
+    },
+    "r2_buy": {
+     "t": 106.785,
+     "sfx": null
+    },
+    "r3": {
+     "t": 111.437,
+     "sfx": null
+    },
+    "r4": {
+     "t": 115.617,
+     "sfx": null
+    },
+    "r4_total": {
+     "t": 119.326,
+     "sfx": null
+    },
+    "pattern": {
+     "t": 122.912,
+     "sfx": null
+    },
+    "reverse": {
+     "t": 131.765,
+     "sfx": null
+    },
+    "mech": {
+     "t": 135.719,
+     "sfx": null
+    },
+    "ff": {
+     "t": 139.613,
+     "sfx": null
+    },
+    "final": {
+     "t": 145.638,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 4,
+   "title": "The Allocation Curve",
+   "start": 150.06,
+   "end": 198.744,
+   "authored_dur": 48.684,
+   "vo_at": 150.81,
+   "words": 118,
+   "rate": 17,
+   "audio_s": 47.184,
+   "wpm": 150.1,
+   "cues": {
+    "sweep": {
+     "t": 150.903,
+     "sfx": null
+    },
+    "w0": {
+     "t": 155.436,
+     "sfx": null
+    },
+    "w25": {
+     "t": 158.363,
+     "sfx": null
+    },
+    "w50": {
+     "t": 161.43,
+     "sfx": null
+    },
+    "w75": {
+     "t": 164.656,
+     "sfx": null
+    },
+    "w100": {
+     "t": 167.765,
+     "sfx": null
+    },
+    "hill": {
+     "t": 170.693,
+     "sfx": null
+    },
+    "peak": {
+     "t": 173.022,
+     "sfx": null
+    },
+    "tenx": {
+     "t": 176.141,
+     "sfx": null
+    },
+    "sym": {
+     "t": 179.923,
+     "sfx": null
+    },
+    "arith": {
+     "t": 185.18,
+     "sfx": null
+    },
+    "edges": {
+     "t": 192.21,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 5,
+   "title": "Why It Works",
+   "start": 198.744,
+   "end": 260.892,
+   "authored_dur": 62.148,
+   "vo_at": 199.494,
+   "words": 152,
+   "rate": 6,
+   "audio_s": 60.648,
+   "wpm": 150.4,
+   "cues": {
+    "pair": {
+     "t": 199.591,
+     "sfx": null
+    },
+    "up": {
+     "t": 203.834,
+     "sfx": null
+    },
+    "down": {
+     "t": 210.166,
+     "sfx": null
+    },
+    "mult": {
+     "t": 216.334,
+     "sfx": null
+    },
+    "perpair": {
+     "t": 222.018,
+     "sfx": null
+    },
+    "geo": {
+     "t": 226.416,
+     "sfx": null
+    },
+    "twentypairs": {
+     "t": 229.848,
+     "sfx": null
+    },
+    "cashfrom": {
+     "t": 234.376,
+     "sfx": null
+    },
+    "ep2": {
+     "t": 245.65,
+     "sfx": null
+    },
+    "name": {
+     "t": 253.138,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 6,
+   "title": "One Thousand Random Paths",
+   "start": 260.892,
+   "end": 314.568,
+   "authored_dur": 53.676,
+   "vo_at": 261.642,
+   "words": 131,
+   "rate": 21,
+   "audio_s": 52.176,
+   "wpm": 150.6,
+   "cues": {
+    "doubt": {
+     "t": 261.733,
+     "sfx": null
+    },
+    "mc_run": {
+     "t": 267.272,
+     "sfx": null
+    },
+    "sameodds": {
+     "t": 274.349,
+     "sfx": null
+    },
+    "spread": {
+     "t": 277.386,
+     "sfx": null
+    },
+    "median": {
+     "t": 278.904,
+     "sfx": null
+    },
+    "winrate": {
+     "t": 286.487,
+     "sfx": null
+    },
+    "loserate": {
+     "t": 290.402,
+     "sfx": null
+    },
+    "tail": {
+     "t": 297.179,
+     "sfx": null
+    },
+    "worst": {
+     "t": 303.46,
+     "sfx": null
+    },
+    "notaccident": {
+     "t": 308.347,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 7,
+   "title": "Reality Check",
+   "start": 314.568,
+   "end": 403.044,
+   "authored_dur": 88.476,
+   "vo_at": 315.318,
+   "words": 218,
+   "rate": 23,
+   "audio_s": 86.976,
+   "wpm": 150.4,
+   "cues": {
+    "real_intro": {
+     "t": 315.409,
+     "sfx": null
+    },
+    "real_asset": {
+     "t": 319.668,
+     "sfx": null
+    },
+    "real_allin": {
+     "t": 327.838,
+     "sfx": null
+    },
+    "real_rebal": {
+     "t": 330.979,
+     "sfx": null
+    },
+    "fee_intro": {
+     "t": 338.194,
+     "sfx": null
+    },
+    "fee_low": {
+     "t": 342.208,
+     "sfx": null
+    },
+    "fee_half": {
+     "t": 345.613,
+     "sfx": null
+    },
+    "fee_mid": {
+     "t": 349.109,
+     "sfx": null
+    },
+    "fee_high": {
+     "t": 352.767,
+     "sfx": null
+    },
+    "breakeven": {
+     "t": 356.344,
+     "sfx": null
+    },
+    "tax": {
+     "t": 360.592,
+     "sfx": null
+    },
+    "catch": {
+     "t": 369.058,
+     "sfx": null
+    },
+    "trend": {
+     "t": 372.991,
+     "sfx": null
+    },
+    "trend_num": {
+     "t": 379.708,
+     "sfx": null
+    },
+    "trend_lag": {
+     "t": 385.714,
+     "sfx": null
+    },
+    "freq": {
+     "t": 388.031,
+     "sfx": null
+    },
+    "freq4": {
+     "t": 394.007,
+     "sfx": null
+    },
+    "freq10": {
+     "t": 397.157,
+     "sfx": null
+    },
+    "freq0": {
+     "t": 400.227,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 8,
+   "title": "Three Rules, One Question, Next Time",
+   "start": 403.044,
+   "end": 458.648,
+   "authored_dur": 55.604,
+   "vo_at": 403.794,
+   "words": 130,
+   "rate": 8,
+   "audio_s": 52.104,
+   "wpm": 149.7,
+   "cues": {
+    "rules": {
+     "t": 403.89,
+     "sfx": null
+    },
+    "rule1": {
+     "t": 406.201,
+     "sfx": null
+    },
+    "rule2": {
+     "t": 410.275,
+     "sfx": null
+    },
+    "rule3": {
+     "t": 415.808,
+     "sfx": null
+    },
+    "threshold": {
+     "t": 426.005,
+     "sfx": null
+    },
+    "cta": {
+     "t": 430.241,
+     "sfx": null
+    },
+    "warn": {
+     "t": 436.919,
+     "sfx": null
+    },
+    "teaser": {
+     "t": 443.435,
+     "sfx": null
+    },
+    "sub": {
+     "t": 453.528,
+     "sfx": null
+    }
+   }
+  }
+ ]
+}

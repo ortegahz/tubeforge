@@ -1,0 +1,110 @@
+{
+ "total": 38.948,
+ "voice": "en-US-ChristopherNeural",
+ "target_wpm": 160.0,
+ "gap": 0.5,
+ "tail": 1.5,
+ "source": "scripts/build_voiceover.py",
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Two Zeros",
+   "start": 0.0,
+   "end": 5.132,
+   "authored_dur": 5.132,
+   "vo_at": 0.25,
+   "words": 12,
+   "rate": 50,
+   "audio_s": 4.632,
+   "wpm": 155.4,
+   "cues": {
+    "s_lines": {
+     "t": 0.333,
+     "sfx": null
+    },
+    "s_split": {
+     "t": 3.075,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 2,
+   "title": "The First Two Rounds",
+   "start": 5.132,
+   "end": 19.504,
+   "authored_dur": 14.372,
+   "vo_at": 5.382,
+   "words": 37,
+   "rate": 34,
+   "audio_s": 13.872,
+   "wpm": 160.0,
+   "cues": {
+    "s_setup": {
+     "t": 5.469,
+     "sfx": null
+    },
+    "s_r1": {
+     "t": 9.337,
+     "sfx": null
+    },
+    "s_r2": {
+     "t": 13.003,
+     "sfx": null
+    },
+    "s_pattern": {
+     "t": 16.735,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 3,
+   "title": "The Punchline",
+   "start": 19.504,
+   "end": 29.028,
+   "authored_dur": 9.524,
+   "vo_at": 19.754,
+   "words": 24,
+   "rate": 44,
+   "audio_s": 9.024,
+   "wpm": 159.6,
+   "cues": {
+    "s_ff": {
+     "t": 19.839,
+     "sfx": null
+    },
+    "s_boom": {
+     "t": 22.731,
+     "sfx": null
+    },
+    "s_name": {
+     "t": 26.967,
+     "sfx": null
+    }
+   }
+  },
+  {
+   "id": 4,
+   "title": "The Ask",
+   "start": 29.028,
+   "end": 38.948,
+   "authored_dur": 9.92,
+   "vo_at": 29.278,
+   "words": 21,
+   "rate": 0,
+   "audio_s": 7.92,
+   "wpm": 159.1,
+   "cues": {
+    "s_cta": {
+     "t": 29.378,
+     "sfx": null
+    },
+    "s_link": {
+     "t": 35.14,
+     "sfx": null
+    }
+   }
+  }
+ ]
+}

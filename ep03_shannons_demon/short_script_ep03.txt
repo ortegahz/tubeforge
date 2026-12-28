@@ -1,0 +1,11 @@
+[SCENE 1 | Two Zeros]
+[[cue:s_lines]]Two investments. Both return zero. [[cue:s_split]]Watch what happens when you split them.
+
+[SCENE 2 | The First Two Rounds]
+[[cue:s_setup]]Ten thousand dollars, fifty-fifty, and you rebalance after every move. [[cue:s_r1]]Round one: the risky one doubles, so you sell twenty-five hundred. [[cue:s_r2]]Round two: it halves, so you buy back eighteen seventy-five. [[cue:s_pattern]]Sell high, buy low, on repeat.
+
+[SCENE 3 | The Punchline]
+[[cue:s_ff]]Forty rounds later, the price is exactly where it started. [[cue:s_boom]]Your account? One hundred and five thousand, four hundred fifty-one dollars. [[cue:s_name]]That's volatility harvesting.
+
+[SCENE 4 | The Ask]
+[[cue:s_cta]]The full breakdown, plus the fees and taxes that can kill it, is in the long video. [[cue:s_link]]Tap the link below.

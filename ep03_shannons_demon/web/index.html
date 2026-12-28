@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EP03 - How Two 0% Return Investments Turn $10,000 Into $105,451</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+  #pv { position: fixed; left: 0; right: 0; bottom: 0; padding: 8px 12px; background: rgba(0,0,0,.72);
+        font: 14px monospace; color: #9fb; display: none; }
+  body.preview #pv { display: block; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1920" height="1080"></canvas>
+<div id="pv">
+  <span id="pvT">0.00s</span>
+  <input id="pvR" type="range" min="0" max="460" step="0.01" value="0" style="width:70%">
+  <span id="pvS">S1</span>
+</div>
+<script src="kit.js"></script>
+<script src="engine.js"></script>
+<script>
+/* 预览条只在 ?preview=1 下出现；抓帧时页面里没有任何随机源 / rAF。 */
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (q.get('preview') !== '1') return;
+  document.body.classList.add('preview');
+  var r = document.getElementById('pvR'), t = document.getElementById('pvT'), s = document.getElementById('pvS');
+  function sync() {
+    var v = parseFloat(r.value);
+    if (window.__setTime) window.__setTime(v);
+    t.textContent = v.toFixed(2) + 's';
+    s.textContent = 'S' + (window.__sceneAt ? window.__sceneAt(v) : '?');
+  }
+  r.addEventListener('input', sync);
+  window.addEventListener('load', function () {
+    setTimeout(function () { r.max = String(window.__total || 460); sync(); }, 300);
+  });
+})();
+</script>
+</body>
+</html>
